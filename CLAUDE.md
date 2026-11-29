@@ -124,6 +124,7 @@ take two runs.
 - **28 Nov 2026 run:** nothing to make (only ASK jobs: WW2, Vice City and Rome kits still need their video IDs). The YouTube refresh
   token for @SmokeAndBorders is expired (Google says invalid_grant; Testing-mode tokens die after 7 days), so the 5 queued first
   comments cannot post. Owner: make a new token and put it in YT_REFRESH_TOKEN_SMOKE, and publish the OAuth app so it stops expiring.
+- **29 Nov 2026 run:** nothing due again; token still expired (comments still blocked). Berlin Wall WRITE starts on the 30 Nov run.
 - Trial review on 5 Dec 2026.
 
 ## Map of the repo
