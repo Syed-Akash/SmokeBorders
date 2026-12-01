@@ -1,0 +1,705 @@
+{
+ "brand": "smoke",
+ "narrator": "bm_george",
+ "era": "1960",
+ "musicEra": "modern",
+ "places": {
+  "Berlin": [
+   13.4,
+   52.52
+  ],
+  "Leipzig": [
+   12.37,
+   51.34
+  ],
+  "Prague": [
+   14.42,
+   50.09
+  ],
+  "Budapest": [
+   19.04,
+   47.5
+  ],
+  "Vienna": [
+   16.37,
+   48.21
+  ],
+  "Bonn": [
+   7.1,
+   50.73
+  ]
+ },
+ "cast": {
+  "SCHAB": {
+   "preset": "sed_official",
+   "name": "Günter Schabowski"
+  },
+  "JOUR": {
+   "preset": "reporter",
+   "name": "A journalist"
+  },
+  "JOUR2": {
+   "preset": "reporter",
+   "name": "A reporter",
+   "spec": {
+    "female": 0,
+    "hairStyle": "short",
+    "hair": "#3a2a1a"
+   }
+  },
+  "JOUR3": {
+   "preset": "reporter",
+   "name": "Another reporter",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "CLERK": {
+   "preset": "clerk",
+   "name": "A hospital clerk"
+  },
+  "CLERK2": {
+   "preset": "clerk",
+   "name": "Another clerk",
+   "spec": {
+    "glasses": 0
+   }
+  },
+  "ULB": {
+   "preset": "sed_official",
+   "name": "Walter Ulbricht",
+   "spec": {
+    "beard": "goatee",
+    "hair": "#3a3028",
+    "glasses": 1
+   }
+  },
+  "JFK": {
+   "preset": "politician",
+   "name": "John F. Kennedy",
+   "spec": {
+    "hair": "#8a5a32"
+   }
+  },
+  "SCHU": {
+   "preset": "vopo61",
+   "name": "Conrad Schumann"
+  },
+  "VOPO2": {
+   "preset": "vopo61",
+   "name": "Another young policeman",
+   "spec": {
+    "hair": "#c8a060"
+   }
+  },
+  "WOMAN": {
+   "preset": "berlinerin",
+   "name": "A young woman in East Berlin"
+  },
+  "GREN": {
+   "preset": "grenzer",
+   "name": "An East German guard"
+  },
+  "LIGHT": {
+   "preset": "politician",
+   "name": "Allan Lightner, US diplomat",
+   "spec": {
+    "hair": "#5a4030"
+   }
+  },
+  "GI": {
+   "preset": "us_soldier61",
+   "name": "An American tank crewman"
+  },
+  "GI2": {
+   "preset": "us_soldier61",
+   "name": "Another crewman",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "HELM": {
+   "preset": "worker",
+   "name": "Helmut Kulbeik"
+  },
+  "PETER": {
+   "preset": "worker",
+   "name": "Peter Fechter",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "DIG1": {
+   "preset": "berliner89",
+   "name": "A tunnel digger"
+  },
+  "DIG2": {
+   "preset": "berliner89",
+   "name": "Another digger",
+   "spec": {
+    "hair": "#c8a060",
+    "hairStyle": "short"
+   }
+  },
+  "STASI": {
+   "preset": "passport_officer",
+   "name": "A Stasi officer"
+  },
+  "STASI2": {
+   "preset": "passport_officer",
+   "name": "Another officer",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "REAGAN": {
+   "preset": "politician",
+   "name": "Ronald Reagan",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "CHRIS": {
+   "preset": "berliner89",
+   "name": "Chris Gueffroy",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "CHRISF": {
+   "preset": "berliner89",
+   "name": "Christian Gaudian",
+   "spec": {
+    "hair": "#8a6a3a"
+   }
+  },
+  "FDJ": {
+   "preset": "berliner89",
+   "name": "A young marcher",
+   "spec": {
+    "coat": "#2a5aa8"
+   }
+  },
+  "FDJ2": {
+   "preset": "berlinerin",
+   "name": "Another marcher",
+   "spec": {
+    "coat": "#2a5aa8"
+   }
+  },
+  "HON": {
+   "preset": "sed_official",
+   "name": "Erich Honecker",
+   "spec": {
+    "glasses": 1,
+    "hair": "#d8d3cb"
+   }
+  },
+  "GORB": {
+   "preset": "politician",
+   "name": "Mikhail Gorbachev",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "KRENZ": {
+   "preset": "sed_official",
+   "name": "Egon Krenz",
+   "spec": {
+    "hair": "#3a3028"
+   }
+  },
+  "CROWD1": {
+   "preset": "berliner89",
+   "name": "An East Berliner"
+  },
+  "CROWD2": {
+   "preset": "berlinerin",
+   "name": "Another East Berliner"
+  },
+  "GREN2": {
+   "preset": "grenzer",
+   "name": "A young guard",
+   "spec": {
+    "hair": "#c8a060"
+   }
+  },
+  "GREN3": {
+   "preset": "grenzer",
+   "name": "Another guard",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "JAGER": {
+   "preset": "passport_officer",
+   "name": "Harald Jäger"
+  },
+  "BOSS": {
+   "preset": "passport_officer",
+   "name": "His superior, on the phone",
+   "spec": {
+    "hair": "#a8a49a"
+   }
+  },
+  "PECK1": {
+   "preset": "berliner89",
+   "name": "A wall woodpecker"
+  },
+  "PECK2": {
+   "preset": "berlinerin",
+   "name": "Another wall woodpecker"
+  }
+ },
+ "voices": {
+  "SCHAB": "bm_george",
+  "JOUR": "af_sarah",
+  "JOUR2": "am_michael",
+  "JOUR3": "bf_emma",
+  "CLERK": "bm_lewis",
+  "CLERK2": "bm_daniel",
+  "ULB": "am_fenrir",
+  "JFK": "am_adam",
+  "SCHU": "am_puck",
+  "VOPO2": "bm_lewis",
+  "WOMAN": "bf_emma",
+  "GREN": "am_fenrir",
+  "LIGHT": "am_michael",
+  "GI": "am_adam",
+  "GI2": "am_puck",
+  "HELM": "bm_daniel",
+  "PETER": "am_puck",
+  "DIG1": "bm_lewis",
+  "DIG2": "am_michael",
+  "STASI": "am_fenrir",
+  "STASI2": "bm_daniel",
+  "REAGAN": "am_michael",
+  "CHRIS": "am_puck",
+  "CHRISF": "bm_lewis",
+  "FDJ": "am_adam",
+  "FDJ2": "af_sarah",
+  "HON": "am_fenrir",
+  "GORB": "bm_daniel",
+  "KRENZ": "am_adam",
+  "CROWD1": "am_michael",
+  "CROWD2": "af_sarah",
+  "GREN2": "am_puck",
+  "GREN3": "bm_lewis",
+  "JAGER": "bm_fable",
+  "BOSS": "am_fenrir",
+  "PECK1": "bm_lewis",
+  "PECK2": "bf_emma"
+ },
+ "photos": {
+  "schabowski": [
+   "File:Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg",
+   false
+  ],
+  "zettel": [
+   "File:Schabowski-notizzettel.jpg",
+   true
+  ],
+  "ulbricht": [
+   "File:Bundesarchiv Bild 183-83911-0002, Berlin, Pressekonferenz Ulbricht.jpg",
+   false
+  ],
+  "kampfgruppen": [
+   "File:Bundesarchiv Bild 183-85458-0002, Berlin, Mauerbau, Kampfgruppen am Brandenburger Tor.jpg",
+   false
+  ],
+  "masons": [
+   "File:East German Masons - Flickr - The Central Intelligence Agency.jpg",
+   false
+  ],
+  "schumann": [
+   "File:CIA, Conrad Schumanns Sprung in die Freiheit, August 1961.jpg",
+   false
+  ],
+  "bernauer": [
+   "File:Bundesarchiv Bild 183-33809-0001, Berlin, Bernauer Straße, Grenze.jpg",
+   true
+  ],
+  "ustanks": [
+   "File:U. S. Tanks at Checkpoint Charlie - Flickr - The Central Intelligence Agency.jpg",
+   true
+  ],
+  "sovtanks": [
+   "File:Soviet Tanks near Checkpoint Charlie - Flickr - The Central Intelligence Agency.jpg",
+   true
+  ],
+  "sovtanksleave": [
+   "File:Soviet Tanks Leave Checkpoint Charlie - Flickr - The Central Intelligence Agency.jpg",
+   true
+  ],
+  "fechtercross": [
+   "File:Gedenkstein Zimmerstr 26 (Kreuz) Peter Fechter.jpg",
+   true
+  ],
+  "tunnel": [
+   "File:Fluchttunnel57.jpg",
+   true
+  ],
+  "kennedy": [
+   "File:JFK speech Ich bin ein berliner 1.jpg",
+   false
+  ],
+  "strip84": [
+   "File:East Berlin Death Strip seen from Axel Springer Building 1984.jpg",
+   true
+  ],
+  "reagan": [
+   "File:Reagan Berlin Tear Wall Down.jpg",
+   false
+  ],
+  "gueffroy": [
+   "File:Chris Gueffroy Stele Berlin.jpg",
+   true
+  ],
+  "gorby": [
+   "File:Bundesarchiv Bild 183-1989-1006-410, Berlin, Ankunft Gorbatschows.jpg",
+   false
+  ],
+  "leipzig": [
+   "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg",
+   true
+  ],
+  "bornholmer": [
+   "File:Bundesarchiv Bild 183-1989-1118-017, Berlin, Grenzübergang Bornholmer Straße.jpg",
+   false
+  ],
+  "bgate89": [
+   "File:West and East Germans at the Brandenburg Gate in 1989.jpg",
+   false
+  ],
+  "peckers": [
+   "File:Mauerspecht.jpg",
+   false
+  ]
+ },
+ "talkNote": "Dialogue scenes are dramatized; every fact comes from the sources below. Real quotations are spoken by the people who said them; other lines belong to unnamed roles.",
+ "balls": {},
+ "id": "sb-berlin-wall-short1",
+ "short": true,
+ "film": true,
+ "photosFrom": "sb-berlin-wall",
+ "title": "Do You Know the Man Who Opened the Berlin Wall Nearly CHOKED First? #shorts",
+ "intro": {
+  "mood": "tension",
+  "beats": [
+   {
+    "say": "Do you know the officer who opened the Berlin Wall almost choked on a sandwich first?",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "room",
+       "flag": null,
+       "window": 0.45,
+       "night": true,
+       "depth": 0.3,
+       "seed": 279,
+       "wall": "#4e5248"
+      },
+      {
+       "type": "table",
+       "lamp": 1,
+       "candles": 0,
+       "papers": 2,
+       "w": 700,
+       "depth": 0.6,
+       "seed": 280
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "passport_officer",
+         "x": 0.45,
+         "pose": "idle",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95,
+         "mood": "shock"
+        },
+        {
+         "preset": "grenzer",
+         "x": 0.62,
+         "pose": "hold",
+         "facing": -1,
+         "h": 0.62,
+         "y": 0.95
+        }
+       ],
+       "depth": 0.88
+      }
+     ]
+    }
+   },
+   {
+    "say": "Ninth of November 1989. Harald Jäger runs passport control at the Bornholmer Street crossing in East Berlin.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "town",
+       "y": 0.64,
+       "n": 12,
+       "gap": 130,
+       "h": 200,
+       "col": "#3e3c3a",
+       "depth": 0.35,
+       "seed": 281
+      },
+      {
+       "type": "land",
+       "kind": "street",
+       "y": 0.82,
+       "depth": 0.55
+      },
+      {
+       "type": "tower",
+       "x": 0.9,
+       "y": 0.74,
+       "s": 0.55,
+       "light": true,
+       "seed": 282,
+       "depth": 0.4
+      },
+      {
+       "type": "checkpoint",
+       "x": 0.45,
+       "y": 0.84,
+       "night": true,
+       "open": 0,
+       "depth": 0.6
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "passport_officer",
+         "x": 0.5,
+         "pose": "idle",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95
+        }
+       ],
+       "depth": 0.88
+      }
+     ]
+    }
+   },
+   {
+    "say": "He is eating in the break room when a party official says on television that East Germans can cross the border immediately. Nobody had warned him. One of his men has to save him from choking.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "room",
+       "flag": null,
+       "window": 0.2,
+       "night": true,
+       "depth": 0.3,
+       "seed": 283,
+       "wall": "#3a3430"
+      },
+      {
+       "type": "tv",
+       "x": 0.62,
+       "y": 0.5,
+       "w": 560,
+       "depth": 0.5
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "passport_officer",
+         "x": 0.35,
+         "pose": "idle",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95,
+         "mood": "shock"
+        }
+       ],
+       "depth": 0.88
+      }
+     ]
+    }
+   },
+   {
+    "talk": [
+     {
+      "who": "GREN2",
+      "text": "Sir? Sir! Breathe!"
+     },
+     {
+      "who": "JAGER",
+      "text": "Did he just say immediately?",
+      "mood": "shock"
+     }
+    ],
+    "bg": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "room",
+       "flag": null,
+       "window": 0.45,
+       "night": true,
+       "depth": 0.3,
+       "seed": 284,
+       "wall": "#3e4238"
+      },
+      {
+       "type": "table",
+       "lamp": 1,
+       "candles": 0,
+       "papers": 2,
+       "w": 700,
+       "depth": 0.6,
+       "seed": 285
+      }
+     ]
+    }
+   },
+   {
+    "say": "By eleven thirty that night, thousands are at his gate. Nobody will give him an order. So he gives his own.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "town",
+       "y": 0.64,
+       "n": 12,
+       "gap": 130,
+       "h": 200,
+       "col": "#3e3c3a",
+       "depth": 0.35,
+       "seed": 286
+      },
+      {
+       "type": "land",
+       "kind": "street",
+       "y": 0.82,
+       "depth": 0.55
+      },
+      {
+       "type": "tower",
+       "x": 0.9,
+       "y": 0.74,
+       "s": 0.55,
+       "light": true,
+       "seed": 287,
+       "depth": 0.4
+      },
+      {
+       "type": "checkpoint",
+       "x": 0.45,
+       "y": 0.84,
+       "night": true,
+       "open": 0,
+       "depth": 0.6
+      },
+      {
+       "type": "crowd",
+       "y": 0.98,
+       "n": 160,
+       "hats": false,
+       "depth": 0.85
+      }
+     ]
+    }
+   },
+   {
+    "say": "He opens it. About twenty thousand people cross in the next hour.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "town",
+       "y": 0.64,
+       "n": 12,
+       "gap": 130,
+       "h": 200,
+       "col": "#3e3c3a",
+       "depth": 0.35,
+       "seed": 288
+      },
+      {
+       "type": "land",
+       "kind": "street",
+       "y": 0.82,
+       "depth": 0.55
+      },
+      {
+       "type": "tower",
+       "x": 0.9,
+       "y": 0.74,
+       "s": 0.55,
+       "light": true,
+       "seed": 289,
+       "depth": 0.4
+      },
+      {
+       "type": "checkpoint",
+       "x": 0.45,
+       "y": 0.84,
+       "night": true,
+       "open": 0,
+       "depth": 0.6,
+       "raise": [
+        0,
+        2
+       ]
+      },
+      {
+       "type": "crowd",
+       "y": 0.98,
+       "n": 180,
+       "hats": false,
+       "depth": 0.85
+      }
+     ]
+    },
+    "do": [
+     {
+      "on": "twenty",
+      "card": {
+       "kind": "big",
+       "text": "≈ 20,000 IN ONE HOUR",
+       "dur": 3
+      }
+     }
+    ]
+   },
+   {
+    "say": "Later, he ran a newspaper shop in Berlin. And he wrote a book. The Man Who Opened the Berlin Wall.",
+    "scene": {
+     "shot": "doc",
+     "kind": "letter",
+     "header": "Harald Jäger's book",
+     "lines": [
+      "The Man Who Opened",
+      "the Berlin Wall"
+     ],
+     "hl": 0
+    }
+   }
+  ]
+ },
+ "chapters": [],
+ "sources": [
+  "Wikipedia, Harald Jäger (born 1943, Bautzen, stoves, border police 1961, Stasi, major 1981 and thesis title, sandwich, order of the day from Major Manfred Sens, calls to his superior, 23:30, unemployed, newspaper shop 1997, book): https://en.wikipedia.org/wiki/Harald_J%C3%A4ger",
+  "Wikipedia, Bornholmer Straße border crossing (railway lines, Bösebrücke, 21:20 first people out, passports stamped invalid, 23:30, about 20,000 in the following hour): https://en.wikipedia.org/wiki/Bornholmer_Stra%C3%9Fe_border_crossing",
+  "Wikipedia, Günter Schabowski (aged 60, editor career, note from Krenz, cigarette break, 'speak German and read a text', 'As far as I know... immediately', Brokaw, expelled, Wendehals, 1997 conviction, served a year, pardoned, died 2015 aged 86): https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
+ ]
+}

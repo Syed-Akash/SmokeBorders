@@ -186,6 +186,16 @@
     poilu: { coat: '#7d93b0', coat2: '#6a7f9a', hat: 'adrian', hatCol: '#6f86a3', trim: '#3a4a5a', hairStyle: 'short', hair: '#2a1d12', beard: 'full' },   // French soldier, horizon blue
     doughboy: { coat: '#7a7044', coat2: '#6a6038', hat: 'brodie', hatCol: '#5e5a3a', trim: '#4a4028', hairStyle: 'short', hair: '#8a5a32' },
     nurse_ww1: { coat: '#e9e6df', coat2: '#2a3a6a', trim: '#c8102e', hairStyle: 'flowing', hair: '#5a3b22', female: 1 },
+    // Berlin Wall (1 Dec 2026): East German border police 1961 (steel helmet), border troops and passport control (stone grey, peaked cap),
+    // party officials in grey suits, Berliners of 1961 and 1989, a US soldier of 1961
+    vopo61: { coat: '#5e6452', coat2: '#4e5444', hat: 'stahlhelm', hatCol: '#4e5446', trim: '#2a3a2a', hairStyle: 'short', hair: '#6b4a2a' },
+    grenzer: { coat: '#6a6e5c', coat2: '#585c4a', hat: 'kepi', hatCol: '#5a5e4c', trim: '#2a6a3a', hairStyle: 'short', hair: '#4a3626' },
+    passport_officer: { coat: '#5e6a5a', coat2: '#e3dccb', hat: 'kepi', hatCol: '#4e5a4a', trim: '#c8a24a', hairStyle: 'short', hair: '#5a4a3a', epaulettes: 1 },
+    sed_official: { coat: '#4a4c50', coat2: '#e9e2d0', trim: '#7a2a2a', hairStyle: 'short', hair: '#bdb8ae' },
+    berliner61: { coat: '#55524a', coat2: '#e3dccb', hat: 'fedora', hatCol: '#3a3a36', trim: '#5a5448', hairStyle: 'short', hair: '#3b2a1a' },
+    berlinerin: { coat: '#7a4a4a', coat2: '#e8dccb', trim: '#a88a6a', hairStyle: 'flowing', hair: '#5a3b22', female: 1 },
+    berliner89: { coat: '#4a6a9a', coat2: '#e8e0d0', trim: '#3a5a8a', hairStyle: 'long', hair: '#6b4a2a' },
+    us_soldier61: { coat: '#5a6040', coat2: '#4a5034', hat: 'helmet', hatCol: '#4a5236', trim: '#3a3e2a', hairStyle: 'short', hair: '#8a5a32' },
     kim: { coat: '#4a4a52', coat2: '#d8d1c0', hairStyle: 'short', hair: '#1c1a1a', skin: '#efc49c', hat: 'none' }
   };
 })(typeof window !== 'undefined' ? window : globalThis);

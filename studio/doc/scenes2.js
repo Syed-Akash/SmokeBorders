@@ -519,6 +519,52 @@
       for (let i = 0; i < 14; i++) { const bw = w / 18, bh = h * (.15 + rnd(i + 5) * .35), bx = x - w / 2 + i * w / 14; c.fillStyle = '#1a1028'; c.fillRect(bx, y + h * .06 - bh, bw, bh) }
       for (let i = 0; i < 5; i++) { const px = x - w / 2 + (i + .5) * w / 5 + Math.sin(u + i) * 4; c.strokeStyle = '#0c1a14'; c.lineWidth = 6; c.beginPath(); c.moveTo(px, y + h / 2); c.lineTo(px + 8, y + h * .1); c.stroke() }
       c.restore(); glow(c, x, y, w * .9, '255,120,180', .25); c.fillStyle = '#0c0c10'; c.fillRect(x - 40, y + h / 2 + 24, 80, H) },
+    bwall: (c, W, H, u, p) => {   // the Berlin Wall (Berlin Wall episode, 1 Dec 2026): gen 1975 = grey L-slabs with the round pipe on top (p.graffiti paints the
+      // west face), gen 1961 = breeze blocks topped with barbed wire; p.y foot line, p.h height, p.x0/p.x1 extent, p.gap a hole (x 0-1) for 1989
+      const y = H * (p.y || .8), h = p.h || 300, x0 = W * (p.x0 != null ? p.x0 : -.1), x1 = W * (p.x1 != null ? p.x1 : 1.1), old = p.gen === 1961, sd = p.seed || 1;
+      const sw = old ? 60 : 150; let i = 0;
+      for (let x = x0; x < x1; x += sw, i++) {
+        if (p.gap != null && Math.abs(x + sw / 2 - W * p.gap) < 130) continue;
+        if (old) { for (let r = 0; r < h / 40; r++) { c.fillStyle = (r + i) % 3 ? '#a8a49a' : '#9a968c'; c.fillRect(x + (r % 2) * 30 - 30, y - (r + 1) * 40, sw - 3, 37) } }
+        else { const g = c.createLinearGradient(x, 0, x + sw, 0); g.addColorStop(0, '#b8b6ae'); g.addColorStop(1, '#9e9c94'); c.fillStyle = g; c.fillRect(x, y - h, sw - 4, h);
+          c.fillStyle = 'rgba(0,0,0,.18)'; c.fillRect(x + sw - 8, y - h, 4, h);
+          if (p.graffiti) { const cols = ['#e8302a', '#2a8ae8', '#f0c020', '#30b060', '#e860b0', '#ffffff'];
+            for (let k = 0; k < 4; k++) { c.strokeStyle = cols[Math.floor(rnd(i * 7 + k + sd) * 6)]; c.lineWidth = 8 + rnd(i + k) * 10; c.beginPath(); const yy = y - h * (.2 + rnd(i * 3 + k + sd) * .6);
+              c.moveTo(x + 10, yy); c.bezierCurveTo(x + sw * .3, yy - 50, x + sw * .7, yy + 50, x + sw - 14, yy - 10); c.stroke() } } }
+      }
+      if (old) { c.strokeStyle = '#2a2622'; c.lineWidth = 3; for (const f of [0, 1]) { c.beginPath(); c.moveTo(x0, y - h - 20 - f * 18); for (let x = x0; x < x1; x += 16) c.lineTo(x, y - h - 20 - f * 18 + (x % 32 ? 6 : -6)); c.stroke() }
+        for (let x = x0; x < x1; x += 120) { c.fillStyle = '#3a3630'; c.fillRect(x, y - h - 50, 6, 52) } }
+      else { c.fillStyle = '#c8c6be'; for (let x = x0; x < x1; x += sw) { if (p.gap != null && Math.abs(x + sw / 2 - W * p.gap) < 130) continue; c.beginPath(); c.roundRect(x - 2, y - h - 26, sw, 30, 15); c.fill() } }
+      if (p.strip) { c.fillStyle = '#d8ccb0'; c.fillRect(-300, y, W + 600, H); c.strokeStyle = 'rgba(120,100,70,.35)'; c.lineWidth = 2; for (let k = 0; k < 30; k++) { c.beginPath(); c.moveTo(-300, y + 12 + k * 14); c.lineTo(W + 300, y + 12 + k * 14); c.stroke() }
+        for (let x = 120; x < W; x += 420) { c.fillStyle = '#3a3a36'; c.fillRect(x, y - h - 160, 8, h + 200); c.fillRect(x - 40, y - h - 166, 60, 10); if (p.night) glow(c, x - 10, y - h - 150, 180, '255,240,200', .6) } } },
+    tower: (c, W, H, u, p) => {   // a concrete border watchtower with a searchlight (p.light sweeps at night)
+      const x = W * (p.x || .7), y = H * (p.y || .8), s = p.s || 1; c.save(); c.translate(x, y); c.scale(s, s);
+      c.fillStyle = '#a8a69e'; c.fillRect(-40, -420, 80, 420); c.fillStyle = 'rgba(0,0,0,.2)'; c.fillRect(20, -420, 20, 420);
+      c.fillStyle = '#b8b6ae'; c.fillRect(-80, -560, 160, 140); c.fillStyle = '#1a2028'; c.fillRect(-70, -540, 140, 60); c.fillStyle = '#6a6a64'; c.fillRect(-90, -572, 180, 16);
+      c.fillStyle = '#2a2a2a'; c.fillRect(-14, -600, 28, 30); c.restore();
+      if (p.light) { const a = Math.sin(u * .9 + (p.seed || 0)) * .6; c.save(); c.globalCompositeOperation = 'lighter'; c.translate(x, y - 590 * s); c.rotate(a + Math.PI / 2);
+        const g = c.createLinearGradient(0, 0, 1400, 0); g.addColorStop(0, 'rgba(255,250,220,.55)'); g.addColorStop(1, 'rgba(255,250,220,0)'); c.fillStyle = g; c.beginPath(); c.moveTo(0, 0); c.lineTo(1400, -160); c.lineTo(1400, 160); c.closePath(); c.fill(); c.restore() } },
+    checkpoint: (c, W, H, u, p) => {   // a border crossing: booth, striped boom barrier (p.open 0-1 or p.raise [t0, t1]), a sign (p.sign, '|' breaks lines)
+      const y = H * (p.y || .82), x = W * (p.x || .5); let up = p.open || 0; if (p.raise) up = clamp((u - p.raise[0]) / Math.max(.1, p.raise[1] - p.raise[0]), 0, 1);
+      c.fillStyle = '#d8d4c8'; c.fillRect(x - 520, y - 300, 220, 300); c.fillStyle = '#2a3440'; c.fillRect(x - 500, y - 270, 180, 110); c.fillStyle = '#6a6a64'; c.fillRect(x - 540, y - 318, 260, 22);
+      if (p.night) glow(c, x - 410, y - 215, 160, '255,230,170', .55);
+      c.fillStyle = '#3a3a36'; c.fillRect(x - 290, y - 150, 40, 150); c.save(); c.translate(x - 270, y - 130); c.rotate(-io(up) * Math.PI * .45);
+      for (let k = 0; k < 10; k++) { c.fillStyle = k % 2 ? '#c8102e' : '#f4f2ea'; c.fillRect(k * 70, -12, 70, 24) } c.restore();
+      if (p.sign) { const ls = String(p.sign).split('|'); c.fillStyle = '#f4f2ea'; c.fillRect(x + 160, y - 420, 560, 70 + ls.length * 46); c.strokeStyle = '#111'; c.lineWidth = 4; c.strokeRect(x + 160, y - 420, 560, 70 + ls.length * 46);
+        c.fillStyle = '#111'; c.font = `700 34px ${BODY}`; c.textAlign = 'center'; ls.forEach((l, i) => c.fillText(l, x + 440, y - 365 + i * 46)); c.fillStyle = '#3a3a36'; c.fillRect(x + 430, y - 350 + ls.length * 46, 20, 400) } },
+    tank: (c, W, H, u, p) => {   // a 1960s tank, side-on (p.col, p.facing, p.n in a row, p.drive [x0, x1, t0, t1])
+      const y = H * (p.y || .84), s = p.s || .8, n = p.n || 1; let x = W * (p.x || .5); if (p.drive) { const [a, b, t0, t1] = p.drive, f = clamp((u - t0) / Math.max(.1, t1 - t0), 0, 1); x = W * lerp(a, b, io(f)) }
+      for (let k = 0; k < n; k++) { c.save(); c.translate(x - k * 520 * s * (p.facing || 1), y); c.scale(s * (p.facing || 1), s); const col = p.col || '#4a5236';
+        c.fillStyle = 'rgba(0,0,0,.35)'; c.beginPath(); c.ellipse(0, 6, 300, 20, 0, 0, 7); c.fill();
+        c.fillStyle = '#1c1c1a'; c.beginPath(); c.roundRect(-290, -80, 580, 80, 40); c.fill(); c.fillStyle = '#3a3a36'; for (let w = -230; w <= 230; w += 76) { c.beginPath(); c.arc(w, -40, 30, 0, 7); c.fill() }
+        c.fillStyle = col; c.beginPath(); c.moveTo(-300, -80); c.lineTo(-260, -150); c.lineTo(270, -150); c.lineTo(310, -80); c.closePath(); c.fill();
+        c.beginPath(); c.ellipse(-10, -170, 150, 60, 0, Math.PI, 0); c.fill(); c.fillRect(-160, -172, 300, 24); c.fillRect(120, -200, 360, 22); if (p.star) { c.fillStyle = p.star; c.font = '700 54px sans-serif'; c.textAlign = 'center'; c.fillText('★', -150, -100) }
+        c.restore() } },
+    bgate: (c, W, H, u, p) => {   // the Brandenburg Gate: six Doric columns, attic, the quadriga
+      const x = W * (p.x || .5), y = H * (p.y || .8), s = p.s || 1; c.save(); c.translate(x, y); c.scale(s, s); const st = p.col || '#d8ccb0';
+      c.fillStyle = st; c.fillRect(-520, -60, 1040, 60); for (let k = 0; k < 6; k++) { const cx = -450 + k * 180; c.fillRect(cx - 28, -480, 56, 420); c.fillStyle = 'rgba(0,0,0,.12)'; c.fillRect(cx + 10, -480, 18, 420); c.fillStyle = st }
+      c.fillRect(-540, -560, 1080, 80); c.fillRect(-300, -640, 600, 80); c.fillStyle = '#4a5a48'; c.beginPath(); c.moveTo(-80, -640); c.lineTo(-60, -720); c.lineTo(60, -720); c.lineTo(90, -640); c.fill(); c.fillRect(-6, -780, 12, 70);
+      c.restore() },
     shopfront: (c, W, H, u, p) => {   // a store front in a shopping centre, its sign lettered on (e.g. CROWN LIQUORS)
       const y = H * (p.y || .82), x = W * (p.x || .5), w = p.w || 1100, h = p.h || 480; c.fillStyle = p.col || '#d8d0c0'; c.fillRect(x - w / 2, y - h, w, h);
       c.fillStyle = '#2a3440'; c.fillRect(x - w / 2 + 40, y - h + 150, w - 80, h - 150); c.fillStyle = 'rgba(200,220,240,.18)'; c.fillRect(x - w / 2 + 40, y - h + 150, w - 80, 40);

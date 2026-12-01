@@ -1,0 +1,688 @@
+{
+ "brand": "smoke",
+ "narrator": "bm_george",
+ "era": "1960",
+ "musicEra": "modern",
+ "places": {
+  "Berlin": [
+   13.4,
+   52.52
+  ],
+  "Leipzig": [
+   12.37,
+   51.34
+  ],
+  "Prague": [
+   14.42,
+   50.09
+  ],
+  "Budapest": [
+   19.04,
+   47.5
+  ],
+  "Vienna": [
+   16.37,
+   48.21
+  ],
+  "Bonn": [
+   7.1,
+   50.73
+  ]
+ },
+ "cast": {
+  "SCHAB": {
+   "preset": "sed_official",
+   "name": "Günter Schabowski"
+  },
+  "JOUR": {
+   "preset": "reporter",
+   "name": "A journalist"
+  },
+  "JOUR2": {
+   "preset": "reporter",
+   "name": "A reporter",
+   "spec": {
+    "female": 0,
+    "hairStyle": "short",
+    "hair": "#3a2a1a"
+   }
+  },
+  "JOUR3": {
+   "preset": "reporter",
+   "name": "Another reporter",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "CLERK": {
+   "preset": "clerk",
+   "name": "A hospital clerk"
+  },
+  "CLERK2": {
+   "preset": "clerk",
+   "name": "Another clerk",
+   "spec": {
+    "glasses": 0
+   }
+  },
+  "ULB": {
+   "preset": "sed_official",
+   "name": "Walter Ulbricht",
+   "spec": {
+    "beard": "goatee",
+    "hair": "#3a3028",
+    "glasses": 1
+   }
+  },
+  "JFK": {
+   "preset": "politician",
+   "name": "John F. Kennedy",
+   "spec": {
+    "hair": "#8a5a32"
+   }
+  },
+  "SCHU": {
+   "preset": "vopo61",
+   "name": "Conrad Schumann"
+  },
+  "VOPO2": {
+   "preset": "vopo61",
+   "name": "Another young policeman",
+   "spec": {
+    "hair": "#c8a060"
+   }
+  },
+  "WOMAN": {
+   "preset": "berlinerin",
+   "name": "A young woman in East Berlin"
+  },
+  "GREN": {
+   "preset": "grenzer",
+   "name": "An East German guard"
+  },
+  "LIGHT": {
+   "preset": "politician",
+   "name": "Allan Lightner, US diplomat",
+   "spec": {
+    "hair": "#5a4030"
+   }
+  },
+  "GI": {
+   "preset": "us_soldier61",
+   "name": "An American tank crewman"
+  },
+  "GI2": {
+   "preset": "us_soldier61",
+   "name": "Another crewman",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "HELM": {
+   "preset": "worker",
+   "name": "Helmut Kulbeik"
+  },
+  "PETER": {
+   "preset": "worker",
+   "name": "Peter Fechter",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "DIG1": {
+   "preset": "berliner89",
+   "name": "A tunnel digger"
+  },
+  "DIG2": {
+   "preset": "berliner89",
+   "name": "Another digger",
+   "spec": {
+    "hair": "#c8a060",
+    "hairStyle": "short"
+   }
+  },
+  "STASI": {
+   "preset": "passport_officer",
+   "name": "A Stasi officer"
+  },
+  "STASI2": {
+   "preset": "passport_officer",
+   "name": "Another officer",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "REAGAN": {
+   "preset": "politician",
+   "name": "Ronald Reagan",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "CHRIS": {
+   "preset": "berliner89",
+   "name": "Chris Gueffroy",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "CHRISF": {
+   "preset": "berliner89",
+   "name": "Christian Gaudian",
+   "spec": {
+    "hair": "#8a6a3a"
+   }
+  },
+  "FDJ": {
+   "preset": "berliner89",
+   "name": "A young marcher",
+   "spec": {
+    "coat": "#2a5aa8"
+   }
+  },
+  "FDJ2": {
+   "preset": "berlinerin",
+   "name": "Another marcher",
+   "spec": {
+    "coat": "#2a5aa8"
+   }
+  },
+  "HON": {
+   "preset": "sed_official",
+   "name": "Erich Honecker",
+   "spec": {
+    "glasses": 1,
+    "hair": "#d8d3cb"
+   }
+  },
+  "GORB": {
+   "preset": "politician",
+   "name": "Mikhail Gorbachev",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "KRENZ": {
+   "preset": "sed_official",
+   "name": "Egon Krenz",
+   "spec": {
+    "hair": "#3a3028"
+   }
+  },
+  "CROWD1": {
+   "preset": "berliner89",
+   "name": "An East Berliner"
+  },
+  "CROWD2": {
+   "preset": "berlinerin",
+   "name": "Another East Berliner"
+  },
+  "GREN2": {
+   "preset": "grenzer",
+   "name": "A young guard",
+   "spec": {
+    "hair": "#c8a060"
+   }
+  },
+  "GREN3": {
+   "preset": "grenzer",
+   "name": "Another guard",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "JAGER": {
+   "preset": "passport_officer",
+   "name": "Harald Jäger"
+  },
+  "BOSS": {
+   "preset": "passport_officer",
+   "name": "His superior, on the phone",
+   "spec": {
+    "hair": "#a8a49a"
+   }
+  },
+  "PECK1": {
+   "preset": "berliner89",
+   "name": "A wall woodpecker"
+  },
+  "PECK2": {
+   "preset": "berlinerin",
+   "name": "Another wall woodpecker"
+  }
+ },
+ "voices": {
+  "SCHAB": "bm_george",
+  "JOUR": "af_sarah",
+  "JOUR2": "am_michael",
+  "JOUR3": "bf_emma",
+  "CLERK": "bm_lewis",
+  "CLERK2": "bm_daniel",
+  "ULB": "am_fenrir",
+  "JFK": "am_adam",
+  "SCHU": "am_puck",
+  "VOPO2": "bm_lewis",
+  "WOMAN": "bf_emma",
+  "GREN": "am_fenrir",
+  "LIGHT": "am_michael",
+  "GI": "am_adam",
+  "GI2": "am_puck",
+  "HELM": "bm_daniel",
+  "PETER": "am_puck",
+  "DIG1": "bm_lewis",
+  "DIG2": "am_michael",
+  "STASI": "am_fenrir",
+  "STASI2": "bm_daniel",
+  "REAGAN": "am_michael",
+  "CHRIS": "am_puck",
+  "CHRISF": "bm_lewis",
+  "FDJ": "am_adam",
+  "FDJ2": "af_sarah",
+  "HON": "am_fenrir",
+  "GORB": "bm_daniel",
+  "KRENZ": "am_adam",
+  "CROWD1": "am_michael",
+  "CROWD2": "af_sarah",
+  "GREN2": "am_puck",
+  "GREN3": "bm_lewis",
+  "JAGER": "bm_fable",
+  "BOSS": "am_fenrir",
+  "PECK1": "bm_lewis",
+  "PECK2": "bf_emma"
+ },
+ "photos": {
+  "schabowski": [
+   "File:Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg",
+   false
+  ],
+  "zettel": [
+   "File:Schabowski-notizzettel.jpg",
+   true
+  ],
+  "ulbricht": [
+   "File:Bundesarchiv Bild 183-83911-0002, Berlin, Pressekonferenz Ulbricht.jpg",
+   false
+  ],
+  "kampfgruppen": [
+   "File:Bundesarchiv Bild 183-85458-0002, Berlin, Mauerbau, Kampfgruppen am Brandenburger Tor.jpg",
+   false
+  ],
+  "masons": [
+   "File:East German Masons - Flickr - The Central Intelligence Agency.jpg",
+   false
+  ],
+  "schumann": [
+   "File:CIA, Conrad Schumanns Sprung in die Freiheit, August 1961.jpg",
+   false
+  ],
+  "bernauer": [
+   "File:Bundesarchiv Bild 183-33809-0001, Berlin, Bernauer Straße, Grenze.jpg",
+   true
+  ],
+  "ustanks": [
+   "File:U. S. Tanks at Checkpoint Charlie - Flickr - The Central Intelligence Agency.jpg",
+   true
+  ],
+  "sovtanks": [
+   "File:Soviet Tanks near Checkpoint Charlie - Flickr - The Central Intelligence Agency.jpg",
+   true
+  ],
+  "sovtanksleave": [
+   "File:Soviet Tanks Leave Checkpoint Charlie - Flickr - The Central Intelligence Agency.jpg",
+   true
+  ],
+  "fechtercross": [
+   "File:Gedenkstein Zimmerstr 26 (Kreuz) Peter Fechter.jpg",
+   true
+  ],
+  "tunnel": [
+   "File:Fluchttunnel57.jpg",
+   true
+  ],
+  "kennedy": [
+   "File:JFK speech Ich bin ein berliner 1.jpg",
+   false
+  ],
+  "strip84": [
+   "File:East Berlin Death Strip seen from Axel Springer Building 1984.jpg",
+   true
+  ],
+  "reagan": [
+   "File:Reagan Berlin Tear Wall Down.jpg",
+   false
+  ],
+  "gueffroy": [
+   "File:Chris Gueffroy Stele Berlin.jpg",
+   true
+  ],
+  "gorby": [
+   "File:Bundesarchiv Bild 183-1989-1006-410, Berlin, Ankunft Gorbatschows.jpg",
+   false
+  ],
+  "leipzig": [
+   "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg",
+   true
+  ],
+  "bornholmer": [
+   "File:Bundesarchiv Bild 183-1989-1118-017, Berlin, Grenzübergang Bornholmer Straße.jpg",
+   false
+  ],
+  "bgate89": [
+   "File:West and East Germans at the Brandenburg Gate in 1989.jpg",
+   false
+  ],
+  "peckers": [
+   "File:Mauerspecht.jpg",
+   false
+  ]
+ },
+ "talkNote": "Dialogue scenes are dramatized; every fact comes from the sources below. Real quotations are spoken by the people who said them; other lines belong to unnamed roles.",
+ "balls": {},
+ "id": "sb-berlin-wall-short2",
+ "short": true,
+ "film": true,
+ "photosFrom": "sb-berlin-wall",
+ "title": "Do You Know an OPERA Trip Nearly Started a War in Berlin? #shorts",
+ "intro": {
+  "mood": "tension",
+  "beats": [
+   {
+    "say": "Do you know American and Soviet tanks once faced each other in Berlin, because a diplomat wanted to see an opera?",
+    "scene": {
+     "shot": "photo",
+     "img": "sovtanks",
+     "move": "in",
+     "caption": "Soviet tanks near Checkpoint Charlie, October 1961",
+     "fallback": {
+      "shot": "set",
+      "time": "day",
+      "parts": [
+       {
+        "type": "town",
+        "y": 0.66,
+        "n": 12,
+        "gap": 130,
+        "h": 220,
+        "col": "#5e5a54",
+        "depth": 0.35,
+        "seed": 290
+       },
+       {
+        "type": "land",
+        "kind": "street",
+        "y": 0.8,
+        "depth": 0.55
+       },
+       {
+        "type": "tank",
+        "x": 0.3,
+        "y": 0.86,
+        "s": 0.6,
+        "n": 2,
+        "col": "#3e4a34",
+        "facing": -1,
+        "depth": 0.65,
+        "star": "#c8102e"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "say": "October 1961. The Berlin Wall is two months old. An American diplomat, Allan Lightner, goes to Checkpoint Charlie. He has opera tickets in East Berlin.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "town",
+       "y": 0.64,
+       "n": 12,
+       "gap": 130,
+       "h": 200,
+       "col": "#3e3c3a",
+       "depth": 0.35,
+       "seed": 291
+      },
+      {
+       "type": "land",
+       "kind": "street",
+       "y": 0.82,
+       "depth": 0.55
+      },
+      {
+       "type": "checkpoint",
+       "x": 0.45,
+       "y": 0.84,
+       "night": true,
+       "open": 0,
+       "depth": 0.6,
+       "sign": "YOU ARE LEAVING|THE AMERICAN SECTOR"
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "politician",
+         "x": 0.35,
+         "pose": "hold",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95,
+         "prop": "paper"
+        }
+       ],
+       "depth": 0.88
+      }
+     ]
+    }
+   },
+   {
+    "say": "East German guards want to see his papers. The Americans say only the Soviets may ask.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "town",
+       "y": 0.64,
+       "n": 12,
+       "gap": 130,
+       "h": 200,
+       "col": "#3e3c3a",
+       "depth": 0.35,
+       "seed": 292
+      },
+      {
+       "type": "land",
+       "kind": "street",
+       "y": 0.82,
+       "depth": 0.55
+      },
+      {
+       "type": "checkpoint",
+       "x": 0.45,
+       "y": 0.84,
+       "night": true,
+       "open": 0,
+       "depth": 0.6
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "politician",
+         "x": 0.38,
+         "pose": "cross",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95
+        },
+        {
+         "preset": "grenzer",
+         "x": 0.6,
+         "pose": "hips",
+         "facing": -1,
+         "h": 0.62,
+         "y": 0.95
+        }
+       ],
+       "depth": 0.88
+      }
+     ]
+    }
+   },
+   {
+    "talk": [
+     {
+      "who": "GREN",
+      "text": "Papers, please."
+     },
+     {
+      "who": "LIGHT",
+      "text": "Not to you."
+     }
+    ],
+    "bg": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "town",
+       "y": 0.64,
+       "n": 12,
+       "gap": 130,
+       "h": 200,
+       "col": "#3e3c3a",
+       "depth": 0.35,
+       "seed": 293
+      },
+      {
+       "type": "land",
+       "kind": "street",
+       "y": 0.82,
+       "depth": 0.55
+      },
+      {
+       "type": "checkpoint",
+       "x": 0.45,
+       "y": 0.84,
+       "night": true,
+       "open": 0,
+       "depth": 0.6
+      }
+     ]
+    }
+   },
+   {
+    "say": "So the Americans bring tanks. Then the Soviets bring tanks. On the twenty seventh of October, ten and ten, about a hundred yards apart.",
+    "scene": {
+     "shot": "photo",
+     "img": "ustanks",
+     "move": "in",
+     "caption": "US tanks at Checkpoint Charlie, October 1961",
+     "fallback": {
+      "shot": "set",
+      "time": "day",
+      "parts": [
+       {
+        "type": "town",
+        "y": 0.66,
+        "n": 12,
+        "gap": 130,
+        "h": 220,
+        "col": "#5e5a54",
+        "depth": 0.35,
+        "seed": 294
+       },
+       {
+        "type": "land",
+        "kind": "street",
+        "y": 0.8,
+        "depth": 0.55
+       },
+       {
+        "type": "tank",
+        "x": 0.7,
+        "y": 0.86,
+        "s": 0.6,
+        "n": 2,
+        "col": "#4a5236",
+        "facing": 1,
+        "depth": 0.65
+       }
+      ]
+     }
+    },
+    "do": [
+     {
+      "on": "ten",
+      "card": {
+       "kind": "big",
+       "text": "10 vs 10 TANKS",
+       "dur": 3
+      }
+     }
+    ]
+   },
+   {
+    "say": "A Soviet colonel puts it simply. We have tanks too.",
+    "scene": {
+     "shot": "doc",
+     "kind": "letter",
+     "header": "Colonel Solovyev, October 1961",
+     "lines": [
+      "We have tanks too."
+     ],
+     "hl": 0
+    }
+   },
+   {
+    "say": "After secret talks, they pulled back the next day. No shot was fired. Nobody remembers if he ever saw the opera.",
+    "scene": {
+     "shot": "photo",
+     "img": "sovtanksleave",
+     "move": "in",
+     "caption": "Soviet tanks leave Checkpoint Charlie, 28 October 1961",
+     "fallback": {
+      "shot": "set",
+      "time": "day",
+      "parts": [
+       {
+        "type": "town",
+        "y": 0.66,
+        "n": 12,
+        "gap": 130,
+        "h": 220,
+        "col": "#5e5a54",
+        "depth": 0.35,
+        "seed": 295
+       },
+       {
+        "type": "land",
+        "kind": "street",
+        "y": 0.8,
+        "depth": 0.55
+       },
+       {
+        "type": "tank",
+        "x": 0.7,
+        "y": 0.86,
+        "s": 0.6,
+        "n": 2,
+        "col": "#3e4a34",
+        "facing": 1,
+        "depth": 0.65,
+        "star": "#c8102e"
+       }
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "chapters": [],
+ "sources": [
+  "Wikipedia, Checkpoint Charlie and Berlin Crisis of 1961 (Lightner and the opera, 22-28 October 1961, ten tanks each 100 yards apart, Solovyev 'We have tanks too', 33 T-54 tanks at the Brandenburg Gate, Vern Pike and the Red Army newspaper, Robert Kennedy and Bolshakov): https://en.wikipedia.org/wiki/Checkpoint_Charlie and https://en.wikipedia.org/wiki/Berlin_Crisis_of_1961"
+ ]
+}
