@@ -652,11 +652,66 @@
     {
      "say": "To understand the night the Wall fell, you have to see the city before it was built. 1945. Germany has lost the war, and the winners cut it into four zones.",
      "scene": {
-      "shot": "off"
+      "shot": "set",
+      "time": "dawn",
+      "parts": [
+       {
+        "type": "town",
+        "y": 0.74,
+        "n": 14,
+        "gap": 130,
+        "h": 220,
+        "col": "#5a5048",
+        "depth": 0.35,
+        "seed": 19
+       },
+       {
+        "type": "land",
+        "kind": "street",
+        "y": 0.8,
+        "depth": 0.55
+       },
+       {
+        "type": "fire",
+        "x": 0.7,
+        "y": 0.66,
+        "r": 160,
+        "depth": 0.4
+       },
+       {
+        "type": "actors",
+        "list": [
+         {
+          "preset": "soviet_officer",
+          "x": 0.35,
+          "pose": "idle",
+          "facing": 1,
+          "h": 0.62,
+          "y": 0.95
+         },
+         {
+          "preset": "us_soldier61",
+          "x": 0.6,
+          "pose": "idle",
+          "facing": -1,
+          "h": 0.62,
+          "y": 0.95
+         }
+        ],
+        "depth": 0.88
+       }
+      ],
+      "fx": [
+       "smoke",
+       "dust"
+      ]
      },
      "do": [
       {
        "on": "four",
+       "scene": {
+        "shot": "off"
+       },
        "hl": [
         "East Germany"
        ],
@@ -683,7 +738,7 @@
         "h": 200,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 19
+        "seed": 20
        },
        {
         "type": "land",
@@ -748,7 +803,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 20,
+        "seed": 21,
         "wall": "#6a4a40"
        },
        {
@@ -758,7 +813,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 21
+        "seed": 22
        },
        {
         "type": "actors",
@@ -812,7 +867,7 @@
         "h": 200,
         "col": "#5a5650",
         "depth": 0.35,
-        "seed": 22
+        "seed": 23
        },
        {
         "type": "land",
@@ -865,7 +920,7 @@
           "h": 200,
           "col": "#4e4a44",
           "depth": 0.35,
-          "seed": 23
+          "seed": 24
          },
          {
           "type": "land",
@@ -926,7 +981,7 @@
         "h": 200,
         "col": "#5a5650",
         "depth": 0.35,
-        "seed": 24
+        "seed": 25
        },
        {
         "type": "land",
@@ -1013,7 +1068,7 @@
         "h": 200,
         "col": "#5a5650",
         "depth": 0.35,
-        "seed": 25
+        "seed": 26
        },
        {
         "type": "land",
@@ -1098,7 +1153,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 26,
+        "seed": 27,
         "wall": "#5a5a50"
        },
        {
@@ -1108,7 +1163,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 27
+        "seed": 28
        }
       ]
      }
@@ -1130,7 +1185,7 @@
          "window": 0,
          "night": false,
          "depth": 0.3,
-         "seed": 28,
+         "seed": 29,
          "wall": "#6a5a4a"
         },
         {
@@ -1140,7 +1195,7 @@
          "papers": 4,
          "w": 1000,
          "depth": 0.5,
-         "seed": 29
+         "seed": 30
         },
         {
          "type": "actors",
@@ -1201,7 +1256,7 @@
         "window": 0,
         "night": false,
         "depth": 0.3,
-        "seed": 30,
+        "seed": 31,
         "wall": "#6a5a4a"
        },
        {
@@ -1211,7 +1266,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.5,
-        "seed": 31
+        "seed": 32
        },
        {
         "type": "crowd",
@@ -1261,7 +1316,7 @@
         "type": "forest",
         "y": 0.66,
         "n": 40,
-        "seed": 32,
+        "seed": 33,
         "h": 170,
         "depth": 0.4
        },
@@ -1333,7 +1388,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 33,
+        "seed": 34,
         "wall": "#4a3a30"
        },
        {
@@ -1343,7 +1398,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 34
+        "seed": 35
        },
        {
         "type": "actors",
@@ -1406,7 +1461,7 @@
           "h": 200,
           "col": "#3a3834",
           "depth": 0.35,
-          "seed": 35
+          "seed": 36
          },
          {
           "type": "land",
@@ -1466,7 +1521,7 @@
            "h": 230,
            "col": "#6a6258",
            "depth": 0.35,
-           "seed": 36
+           "seed": 37
           },
           {
            "type": "land",
@@ -1479,7 +1534,7 @@
            "gen": 1961,
            "y": 0.82,
            "h": 150,
-           "seed": 37,
+           "seed": 38,
            "depth": 0.6
           },
           {
@@ -1516,7 +1571,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 38
+        "seed": 39
        },
        {
         "type": "land",
@@ -1529,7 +1584,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 60,
-        "seed": 39,
+        "seed": 40,
         "depth": 0.6
        },
        {
@@ -1585,7 +1640,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 40
+        "seed": 41
        },
        {
         "type": "land",
@@ -1598,7 +1653,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 40,
-        "seed": 41,
+        "seed": 42,
         "depth": 0.6
        },
        {
@@ -1640,7 +1695,7 @@
          "h": 230,
          "col": "#6a6258",
          "depth": 0.35,
-         "seed": 42
+         "seed": 43
         },
         {
          "type": "land",
@@ -1653,7 +1708,7 @@
          "gen": 1961,
          "y": 0.82,
          "h": 150,
-         "seed": 43,
+         "seed": 44,
          "depth": 0.6
         },
         {
@@ -1749,7 +1804,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 44,
+        "seed": 45,
         "wall": "#5a6a7a"
        },
        {
@@ -1759,7 +1814,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 45
+        "seed": 46
        },
        {
         "type": "actors",
@@ -1802,7 +1857,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 46,
+        "seed": 47,
         "wall": "#4a5a6a"
        },
        {
@@ -1812,7 +1867,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 47
+        "seed": 48
        }
       ]
      }
@@ -1831,7 +1886,7 @@
         "h": 180,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 48
+        "seed": 49
        },
        {
         "type": "land",
@@ -1890,7 +1945,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 49
+        "seed": 50
        },
        {
         "type": "land",
@@ -1904,7 +1959,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 50,
+        "seed": 51,
         "depth": 0.4
        },
        {
@@ -1963,7 +2018,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 51
+        "seed": 52
        },
        {
         "type": "land",
@@ -1976,7 +2031,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 50,
-        "seed": 52,
+        "seed": 53,
         "depth": 0.6
        },
        {
@@ -2029,7 +2084,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 53
+        "seed": 54
        },
        {
         "type": "land",
@@ -2042,7 +2097,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 50,
-        "seed": 54,
+        "seed": 55,
         "depth": 0.6
        },
        {
@@ -2097,7 +2152,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 55
+        "seed": 56
        },
        {
         "type": "land",
@@ -2110,7 +2165,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 50,
-        "seed": 56,
+        "seed": 57,
         "depth": 0.6
        }
       ]
@@ -2130,7 +2185,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 57
+        "seed": 58
        },
        {
         "type": "land",
@@ -2143,7 +2198,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 50,
-        "seed": 58,
+        "seed": 59,
         "depth": 0.6
        },
        {
@@ -2189,7 +2244,7 @@
           "h": 230,
           "col": "#6a6258",
           "depth": 0.35,
-          "seed": 59
+          "seed": 60
          },
          {
           "type": "land",
@@ -2202,7 +2257,7 @@
           "gen": 1961,
           "y": 0.82,
           "h": 50,
-          "seed": 60,
+          "seed": 61,
           "depth": 0.6
          },
          {
@@ -2256,7 +2311,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 61
+        "seed": 62
        },
        {
         "type": "land",
@@ -2269,7 +2324,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 50,
-        "seed": 62,
+        "seed": 63,
         "depth": 0.6
        }
       ]
@@ -2289,7 +2344,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 63
+        "seed": 64
        },
        {
         "type": "land",
@@ -2302,7 +2357,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 50,
-        "seed": 64,
+        "seed": 65,
         "depth": 0.6
        },
        {
@@ -2337,7 +2392,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 65
+        "seed": 66
        },
        {
         "type": "land",
@@ -2350,7 +2405,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 50,
-        "seed": 66,
+        "seed": 67,
         "depth": 0.6
        },
        {
@@ -2395,7 +2450,7 @@
           "h": 230,
           "col": "#6a6258",
           "depth": 0.35,
-          "seed": 67
+          "seed": 68
          },
          {
           "type": "land",
@@ -2408,7 +2463,7 @@
           "gen": 1961,
           "y": 0.82,
           "h": 30,
-          "seed": 68,
+          "seed": 69,
           "depth": 0.6
          },
          {
@@ -2454,7 +2509,7 @@
         "h": 230,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 69
+        "seed": 70
        },
        {
         "type": "land",
@@ -2467,7 +2522,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 30,
-        "seed": 70,
+        "seed": 71,
         "depth": 0.6
        }
       ]
@@ -2492,7 +2547,7 @@
          "h": 230,
          "col": "#6a6258",
          "depth": 0.35,
-         "seed": 71
+         "seed": 72
         },
         {
          "type": "land",
@@ -2505,7 +2560,7 @@
          "gen": 1961,
          "y": 0.82,
          "h": 30,
-         "seed": 72,
+         "seed": 73,
          "depth": 0.6
         },
         {
@@ -2552,7 +2607,7 @@
           "h": 200,
           "col": "#5a5650",
           "depth": 0.35,
-          "seed": 73
+          "seed": 74
          },
          {
           "type": "land",
@@ -2612,7 +2667,7 @@
          "h": 230,
          "col": "#6a6258",
          "depth": 0.35,
-         "seed": 74
+         "seed": 75
         },
         {
          "type": "land",
@@ -2625,7 +2680,7 @@
          "gen": 1961,
          "y": 0.82,
          "h": 30,
-         "seed": 75,
+         "seed": 76,
          "depth": 0.6
         }
        ]
@@ -2662,7 +2717,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 76
+        "seed": 77
        },
        {
         "type": "land",
@@ -2716,7 +2771,7 @@
         "h": 200,
         "col": "#7a6e60",
         "depth": 0.35,
-        "seed": 77
+        "seed": 78
        },
        {
         "type": "land",
@@ -2773,7 +2828,7 @@
         "h": 200,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 78
+        "seed": 79
        },
        {
         "type": "land",
@@ -2825,7 +2880,7 @@
            "h": 200,
            "col": "#6a6258",
            "depth": 0.35,
-           "seed": 79
+           "seed": 80
           },
           {
            "type": "land",
@@ -2867,7 +2922,7 @@
         "h": 200,
         "col": "#7a6e60",
         "depth": 0.35,
-        "seed": 80
+        "seed": 81
        },
        {
         "type": "land",
@@ -2920,7 +2975,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 81,
+        "seed": 82,
         "wall": "#6a5a4a"
        },
        {
@@ -2930,7 +2985,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 82
+        "seed": 83
        },
        {
         "type": "actors",
@@ -2977,7 +3032,7 @@
         "h": 200,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 83
+        "seed": 84
        },
        {
         "type": "land",
@@ -3033,7 +3088,7 @@
           "h": 200,
           "col": "#5a5048",
           "depth": 0.35,
-          "seed": 84
+          "seed": 85
          },
          {
           "type": "land",
@@ -3075,7 +3130,7 @@
         "h": 200,
         "col": "#4a443e",
         "depth": 0.35,
-        "seed": 85
+        "seed": 86
        },
        {
         "type": "land",
@@ -3102,7 +3157,7 @@
         "h": 200,
         "col": "#4a4844",
         "depth": 0.35,
-        "seed": 86
+        "seed": 87
        },
        {
         "type": "sea",
@@ -3151,7 +3206,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 87
+        "seed": 88
        },
        {
         "type": "sea",
@@ -3194,7 +3249,7 @@
         "h": 200,
         "col": "#3a3834",
         "depth": 0.35,
-        "seed": 88
+        "seed": 89
        },
        {
         "type": "land",
@@ -3236,7 +3291,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 89
+        "seed": 90
        },
        {
         "type": "land",
@@ -3313,7 +3368,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 90
+        "seed": 91
        },
        {
         "type": "land",
@@ -3382,7 +3437,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 91
+        "seed": 92
        },
        {
         "type": "land",
@@ -3421,7 +3476,7 @@
          "h": 220,
          "col": "#5e5a54",
          "depth": 0.35,
-         "seed": 92
+         "seed": 93
         },
         {
          "type": "land",
@@ -3431,9 +3486,9 @@
         },
         {
          "type": "tank",
-         "x": 0.7,
-         "y": 0.86,
-         "s": 0.6,
+         "x": 0.78,
+         "y": 0.9,
+         "s": 1.05,
          "n": 2,
          "col": "#4a5236",
          "facing": 1,
@@ -3478,9 +3533,9 @@
        },
        {
         "type": "tank",
-        "x": 0.55,
-        "y": 0.88,
-        "s": 0.55,
+        "x": 0.75,
+        "y": 0.92,
+        "s": 0.8,
         "n": 3,
         "col": "#3e4a34",
         "facing": -1,
@@ -3504,7 +3559,7 @@
           "h": 220,
           "col": "#5e5a54",
           "depth": 0.35,
-          "seed": 93
+          "seed": 94
          },
          {
           "type": "land",
@@ -3514,9 +3569,9 @@
          },
          {
           "type": "tank",
-          "x": 0.3,
-          "y": 0.86,
-          "s": 0.6,
+          "x": 0.22,
+          "y": 0.9,
+          "s": 1.05,
           "n": 2,
           "col": "#3e4a34",
           "facing": -1,
@@ -3570,7 +3625,7 @@
          "h": 220,
          "col": "#5e5a54",
          "depth": 0.35,
-         "seed": 94
+         "seed": 95
         },
         {
          "type": "land",
@@ -3580,9 +3635,9 @@
         },
         {
          "type": "tank",
-         "x": 0.3,
-         "y": 0.86,
-         "s": 0.6,
+         "x": 0.22,
+         "y": 0.9,
+         "s": 1.05,
          "n": 2,
          "col": "#3e4a34",
          "facing": -1,
@@ -3641,7 +3696,7 @@
         "h": 220,
         "col": "#5e5a54",
         "depth": 0.35,
-        "seed": 95
+        "seed": 96
        },
        {
         "type": "land",
@@ -3651,9 +3706,9 @@
        },
        {
         "type": "tank",
-        "x": 0.7,
-        "y": 0.86,
-        "s": 0.6,
+        "x": 0.78,
+        "y": 0.9,
+        "s": 1.05,
         "n": 2,
         "col": "#4a5236",
         "facing": 1,
@@ -3674,7 +3729,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 96,
+        "seed": 97,
         "wall": "#3a3a40"
        },
        {
@@ -3684,7 +3739,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 97
+        "seed": 98
        },
        {
         "type": "actors",
@@ -3733,7 +3788,7 @@
            "h": 220,
            "col": "#5e5a54",
            "depth": 0.35,
-           "seed": 98
+           "seed": 99
           },
           {
            "type": "land",
@@ -3743,9 +3798,9 @@
           },
           {
            "type": "tank",
-           "x": 0.7,
-           "y": 0.86,
-           "s": 0.6,
+           "x": 0.78,
+           "y": 0.9,
+           "s": 1.05,
            "n": 2,
            "col": "#3e4a34",
            "facing": 1,
@@ -3785,7 +3840,7 @@
         "type": "hills",
         "y": 0.6,
         "n": 2,
-        "seed": 99,
+        "seed": 100,
         "depth": 0.15
        },
        {
@@ -3799,7 +3854,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 160,
-        "seed": 100,
+        "seed": 101,
         "depth": 0.6
        },
        {
@@ -3833,7 +3888,7 @@
           "h": 240,
           "col": "#7a746a",
           "depth": 0.35,
-          "seed": 101
+          "seed": 102
          },
          {
           "type": "tower",
@@ -3841,7 +3896,7 @@
           "y": 0.72,
           "s": 0.7,
           "light": false,
-          "seed": 102,
+          "seed": 103,
           "depth": 0.4
          },
          {
@@ -3857,7 +3912,7 @@
           "graffiti": false,
           "strip": true,
           "night": false,
-          "seed": 103,
+          "seed": 104,
           "depth": 0.6
          }
         ]
@@ -3883,7 +3938,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 104
+        "seed": 105
        },
        {
         "type": "tower",
@@ -3891,7 +3946,7 @@
         "y": 0.72,
         "s": 0.7,
         "light": false,
-        "seed": 105,
+        "seed": 106,
         "depth": 0.4
        },
        {
@@ -3907,7 +3962,7 @@
         "graffiti": false,
         "strip": true,
         "night": false,
-        "seed": 106,
+        "seed": 107,
         "depth": 0.6
        }
       ]
@@ -3928,7 +3983,7 @@
         "h": 200,
         "col": "#6a6258",
         "depth": 0.35,
-        "seed": 107
+        "seed": 108
        },
        {
         "type": "land",
@@ -3979,7 +4034,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 108,
+        "seed": 109,
         "wall": "#6a5a42"
        },
        {
@@ -3989,7 +4044,7 @@
         "papers": 0,
         "w": 700,
         "depth": 0.6,
-        "seed": 109
+        "seed": 110
        },
        {
         "type": "actors",
@@ -4056,7 +4111,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 110,
+        "seed": 111,
         "wall": "#5a4a36"
        },
        {
@@ -4066,7 +4121,7 @@
         "papers": 0,
         "w": 700,
         "depth": 0.6,
-        "seed": 111
+        "seed": 112
        }
       ]
      }
@@ -4085,7 +4140,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 112
+        "seed": 113
        },
        {
         "type": "land",
@@ -4100,7 +4155,7 @@
         "graffiti": false,
         "strip": true,
         "night": false,
-        "seed": 113,
+        "seed": 114,
         "depth": 0.6
        },
        {
@@ -4154,7 +4209,7 @@
           "h": 240,
           "col": "#7a746a",
           "depth": 0.35,
-          "seed": 114
+          "seed": 115
          },
          {
           "type": "tower",
@@ -4162,7 +4217,7 @@
           "y": 0.72,
           "s": 0.7,
           "light": false,
-          "seed": 115,
+          "seed": 116,
           "depth": 0.4
          },
          {
@@ -4178,7 +4233,7 @@
           "graffiti": false,
           "strip": true,
           "night": false,
-          "seed": 116,
+          "seed": 117,
           "depth": 0.6
          },
          {
@@ -4215,7 +4270,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 117
+        "seed": 118
        },
        {
         "type": "land",
@@ -4230,7 +4285,7 @@
         "graffiti": false,
         "strip": true,
         "night": false,
-        "seed": 118,
+        "seed": 119,
         "depth": 0.6
        }
       ],
@@ -4254,7 +4309,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 119
+        "seed": 120
        },
        {
         "type": "land",
@@ -4269,7 +4324,7 @@
         "graffiti": false,
         "strip": false,
         "night": false,
-        "seed": 120,
+        "seed": 121,
         "depth": 0.6
        },
        {
@@ -4328,7 +4383,7 @@
           "h": 240,
           "col": "#7a746a",
           "depth": 0.35,
-          "seed": 121
+          "seed": 122
          },
          {
           "type": "land",
@@ -4343,7 +4398,7 @@
           "graffiti": false,
           "strip": false,
           "night": false,
-          "seed": 122,
+          "seed": 123,
           "depth": 0.6
          },
          {
@@ -4397,7 +4452,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 123
+        "seed": 124
        },
        {
         "type": "land",
@@ -4412,7 +4467,7 @@
         "graffiti": false,
         "strip": true,
         "night": false,
-        "seed": 124,
+        "seed": 125,
         "depth": 0.6
        },
        {
@@ -4459,7 +4514,7 @@
          "h": 240,
          "col": "#7a746a",
          "depth": 0.35,
-         "seed": 125
+         "seed": 126
         },
         {
          "type": "land",
@@ -4474,7 +4529,7 @@
          "graffiti": false,
          "strip": true,
          "night": false,
-         "seed": 126,
+         "seed": 127,
          "depth": 0.6
         }
        ]
@@ -4496,7 +4551,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 127
+        "seed": 128
        },
        {
         "type": "land",
@@ -4511,7 +4566,7 @@
         "graffiti": false,
         "strip": false,
         "night": false,
-        "seed": 128,
+        "seed": 129,
         "depth": 0.6
        },
        {
@@ -4550,7 +4605,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 129,
+        "seed": 130,
         "wall": "#5a5a5a"
        },
        {
@@ -4560,7 +4615,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 130
+        "seed": 131
        },
        {
         "type": "actors",
@@ -4603,7 +4658,7 @@
         "h": 240,
         "col": "#4e4c48",
         "depth": 0.35,
-        "seed": 131
+        "seed": 132
        },
        {
         "type": "tower",
@@ -4611,7 +4666,7 @@
         "y": 0.72,
         "s": 0.7,
         "light": true,
-        "seed": 132,
+        "seed": 133,
         "depth": 0.4
        },
        {
@@ -4627,7 +4682,7 @@
         "graffiti": false,
         "strip": true,
         "night": true,
-        "seed": 133,
+        "seed": 134,
         "depth": 0.6
        }
       ]
@@ -4647,7 +4702,7 @@
         "h": 220,
         "col": "#5e5a54",
         "depth": 0.35,
-        "seed": 134
+        "seed": 135
        },
        {
         "type": "land",
@@ -4657,9 +4712,9 @@
        },
        {
         "type": "tank",
-        "x": 0.7,
-        "y": 0.86,
-        "s": 0.6,
+        "x": 0.78,
+        "y": 0.9,
+        "s": 1.05,
         "n": 2,
         "col": "#3e4a34",
         "facing": 1,
@@ -4690,7 +4745,7 @@
         "type": "hills",
         "y": 0.6,
         "n": 2,
-        "seed": 135,
+        "seed": 136,
         "depth": 0.15
        },
        {
@@ -4704,7 +4759,7 @@
         "gen": 1961,
         "y": 0.82,
         "h": 120,
-        "seed": 136,
+        "seed": 137,
         "depth": 0.6
        },
        {
@@ -4738,7 +4793,7 @@
         "h": 200,
         "col": "#6a665e",
         "depth": 0.35,
-        "seed": 137
+        "seed": 138
        },
        {
         "type": "land",
@@ -4785,7 +4840,7 @@
           "h": 220,
           "col": "#2a2a30",
           "depth": 0.35,
-          "seed": 138
+          "seed": 139
          },
          {
           "type": "fire",
@@ -4814,7 +4869,7 @@
           "h": 200,
           "col": "#6a665e",
           "depth": 0.35,
-          "seed": 139
+          "seed": 140
          },
          {
           "type": "land",
@@ -5012,7 +5067,7 @@
         "h": 200,
         "col": "#2a2a2e",
         "depth": 0.35,
-        "seed": 140
+        "seed": 141
        },
        {
         "type": "land",
@@ -5081,7 +5136,7 @@
         "h": 220,
         "col": "#1e1e22",
         "depth": 0.35,
-        "seed": 141
+        "seed": 142
        },
        {
         "type": "land",
@@ -5162,7 +5217,7 @@
         "h": 200,
         "col": "#7a6e60",
         "depth": 0.35,
-        "seed": 142
+        "seed": 143
        },
        {
         "type": "land",
@@ -5200,7 +5255,7 @@
          "h": 200,
          "col": "#5a5650",
          "depth": 0.35,
-         "seed": 143
+         "seed": 144
         },
         {
          "type": "land",
@@ -5263,7 +5318,7 @@
         "h": 200,
         "col": "#7a7468",
         "depth": 0.35,
-        "seed": 144
+        "seed": 145
        },
        {
         "type": "land",
@@ -5304,7 +5359,7 @@
         "h": 200,
         "col": "#6a665e",
         "depth": 0.35,
-        "seed": 145
+        "seed": 146
        },
        {
         "type": "land",
@@ -5350,7 +5405,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 146
+        "seed": 147
        },
        {
         "type": "land",
@@ -5365,7 +5420,7 @@
         "graffiti": false,
         "strip": false,
         "night": false,
-        "seed": 147,
+        "seed": 148,
         "depth": 0.6
        }
       ]
@@ -5395,7 +5450,7 @@
           "h": 240,
           "col": "#7a746a",
           "depth": 0.35,
-          "seed": 148
+          "seed": 149
          },
          {
           "type": "land",
@@ -5410,7 +5465,7 @@
           "graffiti": false,
           "strip": false,
           "night": false,
-          "seed": 149,
+          "seed": 150,
           "depth": 0.6
          },
          {
@@ -5451,7 +5506,7 @@
          "h": 240,
          "col": "#7a746a",
          "depth": 0.35,
-         "seed": 150
+         "seed": 151
         },
         {
          "type": "tower",
@@ -5459,7 +5514,7 @@
          "y": 0.72,
          "s": 0.7,
          "light": false,
-         "seed": 151,
+         "seed": 152,
          "depth": 0.4
         },
         {
@@ -5475,7 +5530,7 @@
          "graffiti": false,
          "strip": true,
          "night": false,
-         "seed": 152,
+         "seed": 153,
          "depth": 0.6
         }
        ]
@@ -5496,7 +5551,7 @@
           "h": 240,
           "col": "#7a746a",
           "depth": 0.35,
-          "seed": 153
+          "seed": 154
          },
          {
           "type": "land",
@@ -5511,7 +5566,7 @@
           "graffiti": true,
           "strip": false,
           "night": false,
-          "seed": 154,
+          "seed": 155,
           "depth": 0.6
          },
          {
@@ -5545,7 +5600,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 155,
+        "seed": 156,
         "wall": "#5e5a4e"
        },
        {
@@ -5555,7 +5610,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 156
+        "seed": 157
        },
        {
         "type": "actors",
@@ -5614,7 +5669,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 157,
+        "seed": 158,
         "wall": "#4e4a42"
        },
        {
@@ -5624,7 +5679,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 158
+        "seed": 159
        }
       ]
      }
@@ -5712,7 +5767,7 @@
         "y": 0.9,
         "h": 200,
         "depth": 0.5,
-        "seed": 159
+        "seed": 160
        }
       ]
      }
@@ -5731,7 +5786,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 160
+        "seed": 161
        },
        {
         "type": "tower",
@@ -5739,7 +5794,7 @@
         "y": 0.72,
         "s": 0.7,
         "light": false,
-        "seed": 161,
+        "seed": 162,
         "depth": 0.4
        },
        {
@@ -5755,7 +5810,7 @@
         "graffiti": false,
         "strip": true,
         "night": false,
-        "seed": 162,
+        "seed": 163,
         "depth": 0.6
        }
       ]
@@ -5780,7 +5835,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 163,
+        "seed": 164,
         "wall": "#5a4a5a"
        },
        {
@@ -5790,7 +5845,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 164
+        "seed": 165
        },
        {
         "type": "actors",
@@ -5836,7 +5891,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 165,
+        "seed": 166,
         "wall": "#5a5a50"
        },
        {
@@ -5846,7 +5901,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 166
+        "seed": 167
        },
        {
         "type": "actors",
@@ -5885,7 +5940,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 167,
+        "seed": 168,
         "wall": "#4a3e4a"
        },
        {
@@ -5895,7 +5950,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 168
+        "seed": 169
        },
        {
         "type": "actors",
@@ -5961,7 +6016,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 169,
+        "seed": 170,
         "wall": "#3e3440"
        },
        {
@@ -5971,7 +6026,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 170
+        "seed": 171
        }
       ]
      }
@@ -6003,7 +6058,7 @@
         "h": 240,
         "col": "#4e4c48",
         "depth": 0.35,
-        "seed": 171
+        "seed": 172
        },
        {
         "type": "tower",
@@ -6011,7 +6066,7 @@
         "y": 0.72,
         "s": 0.7,
         "light": true,
-        "seed": 172,
+        "seed": 173,
         "depth": 0.4
        },
        {
@@ -6027,7 +6082,7 @@
         "graffiti": false,
         "strip": true,
         "night": true,
-        "seed": 173,
+        "seed": 174,
         "depth": 0.6
        },
        {
@@ -6082,7 +6137,7 @@
         "h": 240,
         "col": "#4e4c48",
         "depth": 0.35,
-        "seed": 174
+        "seed": 175
        },
        {
         "type": "tower",
@@ -6090,7 +6145,7 @@
         "y": 0.72,
         "s": 0.7,
         "light": true,
-        "seed": 175,
+        "seed": 176,
         "depth": 0.4
        },
        {
@@ -6106,7 +6161,7 @@
         "graffiti": false,
         "strip": true,
         "night": true,
-        "seed": 176,
+        "seed": 177,
         "depth": 0.6
        }
       ],
@@ -6147,7 +6202,7 @@
          "h": 240,
          "col": "#7a746a",
          "depth": 0.35,
-         "seed": 177
+         "seed": 178
         },
         {
          "type": "land",
@@ -6162,7 +6217,7 @@
          "graffiti": false,
          "strip": true,
          "night": false,
-         "seed": 178,
+         "seed": 179,
          "depth": 0.6
         }
        ]
@@ -6183,7 +6238,7 @@
           "h": 240,
           "col": "#1e2028",
           "depth": 0.35,
-          "seed": 179
+          "seed": 180
          },
          {
           "type": "fire",
@@ -6219,11 +6274,53 @@
     {
      "say": "The first crack is not in Berlin at all. It is in Hungary. In May 1989, the Hungarians start taking down their fence with Austria.",
      "scene": {
-      "shot": "off"
+      "shot": "set",
+      "time": "day",
+      "parts": [
+       {
+        "type": "hills",
+        "y": 0.56,
+        "n": 3,
+        "seed": 181,
+        "depth": 0.2
+       },
+       {
+        "type": "land",
+        "kind": "grass",
+        "y": 0.72,
+        "depth": 0.6
+       },
+       {
+        "type": "fence",
+        "y": 0.86,
+        "h": 220,
+        "depth": 0.6
+       },
+       {
+        "type": "actors",
+        "list": [
+         {
+          "preset": "grenzer",
+          "x": 0.5,
+          "pose": "rifle",
+          "facing": 1,
+          "h": 0.62,
+          "y": 0.95,
+          "spec": {
+           "coat": "#5a6a4a"
+          }
+         }
+        ],
+        "depth": 0.88
+       }
+      ]
      },
      "do": [
       {
        "on": "Hungary",
+       "scene": {
+        "shot": "off"
+       },
        "hl": [
         "Hungary"
        ],
@@ -6246,7 +6343,7 @@
           "type": "hills",
           "y": 0.56,
           "n": 3,
-          "seed": 180,
+          "seed": 182,
           "depth": 0.2
          },
          {
@@ -6296,7 +6393,7 @@
         "type": "forest",
         "y": 0.66,
         "n": 30,
-        "seed": 181,
+        "seed": 183,
         "h": 150,
         "depth": 0.4
        },
@@ -6377,7 +6474,7 @@
         "h": 260,
         "col": "#6a5e50",
         "depth": 0.35,
-        "seed": 182
+        "seed": 184
        },
        {
         "type": "land",
@@ -6439,7 +6536,7 @@
         "h": 260,
         "col": "#5a5048",
         "depth": 0.35,
-        "seed": 183
+        "seed": 185
        },
        {
         "type": "crowd",
@@ -6479,7 +6576,7 @@
          "h": 200,
          "col": "#5a5650",
          "depth": 0.35,
-         "seed": 184
+         "seed": 186
         },
         {
          "type": "land",
@@ -6547,7 +6644,7 @@
         "h": 200,
         "col": "#3a3834",
         "depth": 0.35,
-        "seed": 185
+        "seed": 187
        },
        {
         "type": "land",
@@ -6577,7 +6674,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 186,
+        "seed": 188,
         "wall": "#6a5a4a"
        },
        {
@@ -6587,7 +6684,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 187
+        "seed": 189
        },
        {
         "type": "actors",
@@ -6653,7 +6750,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 188,
+        "seed": 190,
         "wall": "#5a4a3e"
        },
        {
@@ -6663,7 +6760,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 189
+        "seed": 191
        }
       ]
      }
@@ -6687,7 +6784,7 @@
          "h": 200,
          "col": "#2e2c2a",
          "depth": 0.35,
-         "seed": 190
+         "seed": 192
         },
         {
          "type": "land",
@@ -6733,7 +6830,7 @@
         "h": 200,
         "col": "#5a5650",
         "depth": 0.35,
-        "seed": 191
+        "seed": 193
        },
        {
         "type": "land",
@@ -6806,7 +6903,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 192,
+        "seed": 194,
         "wall": "#4a4a46"
        },
        {
@@ -6816,7 +6913,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 193
+        "seed": 195
        },
        {
         "type": "actors",
@@ -6855,7 +6952,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 194,
+        "seed": 196,
         "wall": "#5a5a52"
        },
        {
@@ -6865,7 +6962,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 195
+        "seed": 197
        },
        {
         "type": "actors",
@@ -6919,7 +7016,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 196,
+        "seed": 198,
         "wall": "#5e544a"
        },
        {
@@ -6929,7 +7026,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 197
+        "seed": 199
        },
        {
         "type": "actors",
@@ -6987,7 +7084,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 198,
+        "seed": 200,
         "wall": "#4e4840"
        },
        {
@@ -6997,7 +7094,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 199
+        "seed": 201
        },
        {
         "type": "actors",
@@ -7069,7 +7166,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 200,
+        "seed": 202,
         "wall": "#4a4438"
        },
        {
@@ -7079,7 +7176,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 201
+        "seed": 203
        }
       ]
      }
@@ -7096,7 +7193,7 @@
         "window": 0,
         "night": false,
         "depth": 0.3,
-        "seed": 202,
+        "seed": 204,
         "wall": "#6a5a4a"
        },
        {
@@ -7106,7 +7203,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.5,
-        "seed": 203
+        "seed": 205
        },
        {
         "type": "actors",
@@ -7153,7 +7250,7 @@
           "window": 0,
           "night": false,
           "depth": 0.3,
-          "seed": 204,
+          "seed": 206,
           "wall": "#6a5a4a"
          },
          {
@@ -7163,7 +7260,7 @@
           "papers": 4,
           "w": 1000,
           "depth": 0.5,
-          "seed": 205
+          "seed": 207
          },
          {
           "type": "actors",
@@ -7212,7 +7309,7 @@
         "window": 0,
         "night": false,
         "depth": 0.3,
-        "seed": 206,
+        "seed": 208,
         "wall": "#6a5a4a"
        },
        {
@@ -7222,7 +7319,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.5,
-        "seed": 207
+        "seed": 209
        },
        {
         "type": "crowd",
@@ -7255,7 +7352,7 @@
           "window": 0,
           "night": false,
           "depth": 0.3,
-          "seed": 208,
+          "seed": 210,
           "wall": "#6a5a4a"
          },
          {
@@ -7265,7 +7362,7 @@
           "papers": 4,
           "w": 1000,
           "depth": 0.5,
-          "seed": 209
+          "seed": 211
          },
          {
           "type": "actors",
@@ -7328,7 +7425,7 @@
         "window": 0,
         "night": false,
         "depth": 0.3,
-        "seed": 210,
+        "seed": 212,
         "wall": "#6a5a4a"
        },
        {
@@ -7338,7 +7435,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.5,
-        "seed": 211
+        "seed": 213
        },
        {
         "type": "actors",
@@ -7406,7 +7503,7 @@
          "window": 0,
          "night": false,
          "depth": 0.3,
-         "seed": 212,
+         "seed": 214,
          "wall": "#6a5a4a"
         },
         {
@@ -7416,7 +7513,7 @@
          "papers": 4,
          "w": 1000,
          "depth": 0.5,
-         "seed": 213
+         "seed": 215
         },
         {
          "type": "actors",
@@ -7465,7 +7562,7 @@
         "window": 0,
         "night": false,
         "depth": 0.3,
-        "seed": 214,
+        "seed": 216,
         "wall": "#6a5a4a"
        },
        {
@@ -7475,7 +7572,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.5,
-        "seed": 215
+        "seed": 217
        },
        {
         "type": "crowd",
@@ -7514,7 +7611,7 @@
         "window": 0,
         "night": false,
         "depth": 0.3,
-        "seed": 216,
+        "seed": 218,
         "wall": "#6a5a4a"
        },
        {
@@ -7524,7 +7621,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.5,
-        "seed": 217
+        "seed": 219
        },
        {
         "type": "actors",
@@ -7574,7 +7671,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 218,
+        "seed": 220,
         "wall": "#5a4a3a"
        },
        {
@@ -7584,7 +7681,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 219
+        "seed": 221
        },
        {
         "type": "actors",
@@ -7626,7 +7723,7 @@
         "window": 0.2,
         "night": true,
         "depth": 0.3,
-        "seed": 220,
+        "seed": 222,
         "wall": "#3a3430"
        },
        {
@@ -7685,7 +7782,7 @@
         "window": 0.2,
         "night": true,
         "depth": 0.3,
-        "seed": 221,
+        "seed": 223,
         "wall": "#3a3430"
        },
        {
@@ -7740,7 +7837,7 @@
           "h": 200,
           "col": "#2e2c2a",
           "depth": 0.35,
-          "seed": 222
+          "seed": 224
          },
          {
           "type": "land",
@@ -7813,7 +7910,7 @@
          "h": 200,
          "col": "#3e3c3a",
          "depth": 0.35,
-         "seed": 223
+         "seed": 225
         },
         {
          "type": "land",
@@ -7827,7 +7924,7 @@
          "y": 0.74,
          "s": 0.55,
          "light": true,
-         "seed": 224,
+         "seed": 226,
          "depth": 0.4
         },
         {
@@ -7895,7 +7992,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 225
+        "seed": 227
        },
        {
         "type": "land",
@@ -7909,7 +8006,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 226,
+        "seed": 228,
         "depth": 0.4
        },
        {
@@ -7958,7 +8055,7 @@
           "h": 200,
           "col": "#3e3c3a",
           "depth": 0.35,
-          "seed": 227
+          "seed": 229
          },
          {
           "type": "land",
@@ -7972,7 +8069,7 @@
           "y": 0.74,
           "s": 0.55,
           "light": true,
-          "seed": 228,
+          "seed": 230,
           "depth": 0.4
          },
          {
@@ -8023,7 +8120,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 229
+        "seed": 231
        },
        {
         "type": "land",
@@ -8037,7 +8134,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 230,
+        "seed": 232,
         "depth": 0.4
        },
        {
@@ -8070,7 +8167,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 231,
+        "seed": 233,
         "wall": "#4a4e44"
        },
        {
@@ -8080,7 +8177,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 232
+        "seed": 234
        },
        {
         "type": "actors",
@@ -8131,7 +8228,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 233,
+        "seed": 235,
         "wall": "#3e4238"
        },
        {
@@ -8141,7 +8238,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 234
+        "seed": 236
        }
       ]
      }
@@ -8169,7 +8266,7 @@
           "h": 200,
           "col": "#3e3c3a",
           "depth": 0.35,
-          "seed": 235
+          "seed": 237
          },
          {
           "type": "land",
@@ -8183,7 +8280,7 @@
           "y": 0.74,
           "s": 0.55,
           "light": true,
-          "seed": 236,
+          "seed": 238,
           "depth": 0.4
          },
          {
@@ -8263,7 +8360,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 237
+        "seed": 239
        },
        {
         "type": "land",
@@ -8277,7 +8374,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 238,
+        "seed": 240,
         "depth": 0.4
        },
        {
@@ -8312,7 +8409,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 239
+        "seed": 241
        },
        {
         "type": "land",
@@ -8326,7 +8423,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 240,
+        "seed": 242,
         "depth": 0.4
        },
        {
@@ -8365,7 +8462,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 241,
+        "seed": 243,
         "wall": "#3a3e36"
        },
        {
@@ -8375,7 +8472,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 242
+        "seed": 244
        },
        {
         "type": "actors",
@@ -8426,7 +8523,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 243
+        "seed": 245
        },
        {
         "type": "land",
@@ -8440,7 +8537,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 244,
+        "seed": 246,
         "depth": 0.4
        },
        {
@@ -8497,7 +8594,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 245
+        "seed": 247
        },
        {
         "type": "land",
@@ -8511,7 +8608,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 246,
+        "seed": 248,
         "depth": 0.4
        },
        {
@@ -8570,7 +8667,7 @@
           "h": 200,
           "col": "#3e3c3a",
           "depth": 0.35,
-          "seed": 247
+          "seed": 249
          },
          {
           "type": "land",
@@ -8584,7 +8681,7 @@
           "y": 0.74,
           "s": 0.55,
           "light": true,
-          "seed": 248,
+          "seed": 250,
           "depth": 0.4
          },
          {
@@ -8639,7 +8736,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 249
+        "seed": 251
        },
        {
         "type": "land",
@@ -8653,7 +8750,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 250,
+        "seed": 252,
         "depth": 0.4
        },
        {
@@ -8688,7 +8785,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 251
+        "seed": 253
        },
        {
         "type": "land",
@@ -8702,7 +8799,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 252,
+        "seed": 254,
         "depth": 0.4
        },
        {
@@ -8752,7 +8849,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 253
+        "seed": 255
        },
        {
         "type": "land",
@@ -8809,7 +8906,7 @@
         "h": 200,
         "col": "#2a2a2e",
         "depth": 0.35,
-        "seed": 254
+        "seed": 256
        },
        {
         "type": "land",
@@ -8869,7 +8966,7 @@
         "window": 0.2,
         "night": true,
         "depth": 0.3,
-        "seed": 255,
+        "seed": 257,
         "wall": "#3a3430"
        },
        {
@@ -8916,7 +9013,7 @@
          "h": 240,
          "col": "#4e4c48",
          "depth": 0.35,
-         "seed": 256
+         "seed": 258
         },
         {
          "type": "bgate",
@@ -8938,7 +9035,7 @@
          "graffiti": true,
          "strip": false,
          "night": true,
-         "seed": 257,
+         "seed": 259,
          "depth": 0.6
         },
         {
@@ -8966,7 +9063,7 @@
           "h": 240,
           "col": "#4e4c48",
           "depth": 0.35,
-          "seed": 258
+          "seed": 260
          },
          {
           "type": "bgate",
@@ -8988,7 +9085,7 @@
           "graffiti": true,
           "strip": false,
           "night": true,
-          "seed": 259,
+          "seed": 261,
           "depth": 0.6
          },
          {
@@ -9044,7 +9141,7 @@
          "h": 240,
          "col": "#7a746a",
          "depth": 0.35,
-         "seed": 260
+         "seed": 262
         },
         {
          "type": "land",
@@ -9059,7 +9156,7 @@
          "graffiti": true,
          "strip": false,
          "night": false,
-         "seed": 261,
+         "seed": 263,
          "depth": 0.6
         },
         {
@@ -9113,7 +9210,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 262
+        "seed": 264
        },
        {
         "type": "land",
@@ -9128,7 +9225,7 @@
         "graffiti": true,
         "strip": false,
         "night": false,
-        "seed": 263,
+        "seed": 265,
         "depth": 0.6,
         "gap": 0.5
        }
@@ -9213,7 +9310,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 264,
+        "seed": 266,
         "wall": "#4a4a5a"
        },
        {
@@ -9223,7 +9320,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 265
+        "seed": 267
        },
        {
         "type": "actors",
@@ -9284,7 +9381,7 @@
         "h": 240,
         "col": "#7a746a",
         "depth": 0.35,
-        "seed": 266
+        "seed": 268
        },
        {
         "type": "land",
@@ -9299,7 +9396,7 @@
         "graffiti": true,
         "strip": false,
         "night": false,
-        "seed": 267,
+        "seed": 269,
         "depth": 0.6,
         "gap": 0.55
        },
@@ -9395,7 +9492,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 268,
+        "seed": 270,
         "wall": "#5a5650"
        },
        {
@@ -9405,7 +9502,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 269
+        "seed": 271
        },
        {
         "type": "actors",
@@ -9449,7 +9546,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 270,
+        "seed": 272,
         "wall": "#4a4a4a"
        },
        {
@@ -9459,7 +9556,7 @@
         "papers": 2,
         "w": 700,
         "depth": 0.6,
-        "seed": 271
+        "seed": 273
        },
        {
         "type": "actors",
@@ -9505,7 +9602,7 @@
         "h": 200,
         "col": "#7a7468",
         "depth": 0.35,
-        "seed": 272
+        "seed": 274
        },
        {
         "type": "shopfront",
@@ -9572,7 +9669,7 @@
         "type": "hills",
         "y": 0.6,
         "n": 2,
-        "seed": 273,
+        "seed": 275,
         "depth": 0.15
        },
        {
@@ -9637,7 +9734,7 @@
         "h": 200,
         "col": "#7a7468",
         "depth": 0.35,
-        "seed": 274
+        "seed": 276
        },
        {
         "type": "land",
@@ -9688,8 +9785,25 @@
        "1989: \"As far as I know...",
        "immediately.\""
       ],
-      "hl": 3
-     }
+      "hl": 1
+     },
+     "do": [
+      {
+       "on": "opened",
+       "scene": {
+        "shot": "doc",
+        "kind": "letter",
+        "header": "Two sentences",
+        "lines": [
+         "1961: \"No one has the intention",
+         "of building a wall.\"",
+         "1989: \"As far as I know...",
+         "immediately.\""
+        ],
+        "hl": 3
+       }
+      }
+     ]
     },
     {
      "say": "But in the end, it was not opened by a sentence. It was opened by a man at a gate, with thousands in front of him and nobody behind him, who chose not to shoot.",
@@ -9705,7 +9819,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 275
+        "seed": 277
        },
        {
         "type": "land",
@@ -9719,7 +9833,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 276,
+        "seed": 278,
         "depth": 0.4
        },
        {
@@ -9753,6 +9867,89 @@
        }
       ]
      },
+     "do": [
+      {
+       "on": "thousands",
+       "scene": {
+        "shot": "set",
+        "time": "night",
+        "parts": [
+         {
+          "type": "town",
+          "y": 0.64,
+          "n": 12,
+          "gap": 130,
+          "h": 200,
+          "col": "#3e3c3a",
+          "depth": 0.35,
+          "seed": 279
+         },
+         {
+          "type": "land",
+          "kind": "street",
+          "y": 0.82,
+          "depth": 0.55
+         },
+         {
+          "type": "checkpoint",
+          "x": 0.45,
+          "y": 0.84,
+          "night": true,
+          "open": 0,
+          "depth": 0.6
+         },
+         {
+          "type": "crowd",
+          "y": 0.98,
+          "n": 200,
+          "hats": false,
+          "depth": 0.85
+         }
+        ]
+       }
+      },
+      {
+       "on": "chose",
+       "scene": {
+        "shot": "set",
+        "time": "night",
+        "parts": [
+         {
+          "type": "room",
+          "flag": null,
+          "window": 0.45,
+          "night": true,
+          "depth": 0.3,
+          "seed": 280,
+          "wall": "#3a3e36"
+         },
+         {
+          "type": "table",
+          "lamp": 1,
+          "candles": 0,
+          "papers": 2,
+          "w": 700,
+          "depth": 0.6,
+          "seed": 281
+         },
+         {
+          "type": "actors",
+          "list": [
+           {
+            "preset": "passport_officer",
+            "x": 0.5,
+            "pose": "think",
+            "facing": 1,
+            "h": 0.62,
+            "y": 0.95
+           }
+          ],
+          "depth": 0.88
+         }
+        ]
+       }
+      }
+     ],
      "pause": 1.2
     },
     {
@@ -9778,7 +9975,7 @@
         "h": 200,
         "col": "#3e3c3a",
         "depth": 0.35,
-        "seed": 277
+        "seed": 282
        },
        {
         "type": "land",
@@ -9792,7 +9989,7 @@
         "y": 0.74,
         "s": 0.55,
         "light": true,
-        "seed": 278,
+        "seed": 283,
         "depth": 0.4
        },
        {

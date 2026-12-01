@@ -56,7 +56,7 @@ def gate(time, *who, raise_=None, open_=0, sign=None, crowd=0, light=True, fx=No
     return S(time, p, fx=fx)
 def tanks(time, col, star=None, facing=1, fx=None, who=()):
     p = [town('#5e5a54', 220, 12, 0.66), {"type": "land", "kind": "street", "y": 0.8, "depth": 0.55},
-         {"type": "tank", "x": 0.7 if facing == 1 else 0.3, "y": 0.86, "s": 0.6, "n": 2, "col": col, "facing": facing, "depth": 0.65, **({"star": star} if star else {})}]
+         {"type": "tank", "x": 0.78 if facing == 1 else 0.22, "y": 0.9, "s": 1.05, "n": 2, "col": col, "facing": facing, "depth": 0.65, **({"star": star} if star else {})}]
     if who: p.append(actors(*who))
     return S(time, p, fx=fx)
 def photo(img, cap, fb, move='in', **k): d = {"shot": "photo", "img": img, "move": move, "caption": cap, "fallback": fb}; d.update(k); return d
@@ -104,8 +104,8 @@ intro = [
 ch = []
 ch.append({"title": "A City With an Open Door", "years": "1945–1961", "mood": "uneasy", "beats": [
  B("To understand the night the Wall fell, you have to see the city before it was built. 1945. Germany has lost the war, and the winners cut it into four zones.",
-   OFF,
-   [on("four", hl=["East Germany"], color="#c8102e")], cam=MAP(11.5, 51.5, 4200)),
+   S('dawn', [town('#5a5048', 220), {"type": "land", "kind": "street", "y": 0.8, "depth": 0.55}, {"type": "fire", "x": 0.7, "y": 0.66, "r": 160, "depth": 0.4}, actors(A('soviet_officer', 0.35, 'idle', 1), A('us_soldier61', 0.6, 'idle', -1))], fx=["smoke", "dust"]),
+   [on("four", scene=OFF, hl=["East Germany"], color="#c8102e")], cam=MAP(11.5, 51.5, 4200)),
  B("Berlin sits deep inside the Soviet zone. But the city itself is cut into four sectors too: American, British, French, and Soviet.",
    street('day', A('us_soldier61', 0.3, 'idle', 1), A('soviet_officer', 0.7, 'idle', -1), col='#6a6258'),
    [on("Berlin", pin="Berlin"), on("sectors", scene=card("4 SECTORS", "ONE CITY", "Berlin, 1945"))], cam=MAP(13.4, 52.52, 9000)),
@@ -240,7 +240,7 @@ ch.append({"title": "Tanks at Checkpoint Charlie", "years": "October 1961", "moo
  B("A Soviet commander warns them in writing. We have tanks too.",
    doc("letter", "Soviet commandant Colonel Solovyev, October 1961", ["Such actions can provoke", "corresponding actions from our side.", "We have tanks too."], hl=2)),
  B("Then thirty three Soviet tanks drive to the Brandenburg Gate. Are they really Soviet? An American lieutenant, Vern Pike, is sent to find out. He climbs into one, and comes out with a Red Army newspaper.",
-   S('day', [{"type": "bgate", "x": 0.5, "y": 0.72, "s": 0.6, "depth": 0.3}, {"type": "land", "kind": "street", "y": 0.78, "depth": 0.55}, {"type": "tank", "x": 0.55, "y": 0.88, "s": 0.55, "n": 3, "col": "#3e4a34", "facing": -1, "star": "#c8102e", "depth": 0.65}]),
+   S('day', [{"type": "bgate", "x": 0.5, "y": 0.72, "s": 0.6, "depth": 0.3}, {"type": "land", "kind": "street", "y": 0.78, "depth": 0.55}, {"type": "tank", "x": 0.75, "y": 0.92, "s": 0.8, "n": 3, "col": "#3e4a34", "facing": -1, "star": "#c8102e", "depth": 0.65}]),
    [on("Pike", scene=tanks('dusk', '#3e4a34', star="#c8102e", facing=-1, who=(A('us_soldier61', 0.75, 'hold', -1, prop='paper'),))),
     on("newspaper", card=BIG("PROOF: A RED ARMY NEWSPAPER"))]),
  B("Friday, the twenty seventh of October. Ten Soviet tanks and ten American tanks face each other, about a hundred yards apart, across a street in the middle of Berlin.",
@@ -381,7 +381,8 @@ ch.append({"title": "The Last Shot", "years": "February 1989", "mood": "grief", 
 
 ch.append({"title": "The Summer the Fence Opened", "years": "May–November 1989", "mood": "clock", "beats": [
  B("The first crack is not in Berlin at all. It is in Hungary. In May 1989, the Hungarians start taking down their fence with Austria.",
-   OFF, [on("Hungary", hl=["Hungary"], color="#2a8a4a"), on("Austria", hl=["Austria"], color="#2a6ab0"),
+   S('day', [{"type": "hills", "y": 0.56, "n": 3, "seed": sd(), "depth": 0.2}, {"type": "land", "kind": "grass", "y": 0.72, "depth": 0.6}, {"type": "fence", "y": 0.86, "h": 220, "depth": 0.6}, actors(A('grenzer', 0.5, 'rifle', 1, spec={"coat": "#5a6a4a"}))]),
+   [on("Hungary", scene=OFF, hl=["Hungary"], color="#2a8a4a"), on("Austria", hl=["Austria"], color="#2a6ab0"),
          on("fence", scene=S('day', [{"type": "hills", "y": 0.56, "n": 3, "seed": sd(), "depth": 0.2}, {"type": "land", "kind": "grass", "y": 0.72, "depth": 0.6}, {"type": "fence", "y": 0.86, "h": 220, "broken": 0.5, "depth": 0.6}, actors(A('worker', 0.4, 'dig', 1))]))],
    cam=MAP(16.5, 48.5, 6000)),
  B("On the nineteenth of August, at a so called Pan European Picnic, a border gate is opened. East Germans on holiday in Hungary start walking through. In September, more than thirteen thousand get out to Austria.",
@@ -553,9 +554,11 @@ ch.append({"title": "What the Wall Remembers", "years": "After 1990", "mood": "g
  B("Some wanted the ninth of November as a national holiday. But it is also the date of Kristallnacht, the Nazi pogrom of 1938. Germany's unity day became the third of October.",
    card("9 NOVEMBER", "1938 · 1989", "two nights, one date", 200)),
  B("A sentence built this Wall. No one has the intention of building a wall. And a sentence opened it. As far as I know, immediately.",
-   doc("letter", "Two sentences", ["1961: \"No one has the intention", "of building a wall.\"", "1989: \"As far as I know...", "immediately.\""], hl=3)),
+   doc("letter", "Two sentences", ["1961: \"No one has the intention", "of building a wall.\"", "1989: \"As far as I know...", "immediately.\""], hl=1),
+   [on("opened", scene=doc("letter", "Two sentences", ["1961: \"No one has the intention", "of building a wall.\"", "1989: \"As far as I know...", "immediately.\""], hl=3))]),
  B("But in the end, it was not opened by a sentence. It was opened by a man at a gate, with thousands in front of him and nobody behind him, who chose not to shoot.",
-   gate('night', A('passport_officer', 0.5, 'idle', 1), open_=1, crowd=60), pause=1.2),
+   gate('night', A('passport_officer', 0.5, 'idle', 1), open_=1, crowd=60),
+   [on("thousands", scene=gate('night', crowd=200, open_=0, light=False)), on("chose", scene=room('night', A('passport_officer', 0.5, 'think', 1), wall='#3a3e36'))], pause=1.2),
  T([("GREN2", "Sir, what do we write in the log?"), ("JAGER", "Write that we opened it.")], gate('night', open_=1, crowd=40)),
 ]})
 
