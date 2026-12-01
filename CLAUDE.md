@@ -125,6 +125,11 @@ take two runs.
   token for @SmokeAndBorders is expired (Google says invalid_grant; Testing-mode tokens die after 7 days), so the 5 queued first
   comments cannot post. Owner: make a new token and put it in YT_REFRESH_TOKEN_SMOKE, and publish the OAuth app so it stops expiring.
 - **29 Nov 2026 run:** nothing due again; token still expired (comments still blocked). Berlin Wall WRITE starts on the 30 Nov run.
+- **1 Dec 2026 run:** Berlin Wall (`sb-berlin-wall`) written and `scripted` (tools/storyboard/berlin_wall.py): 3,600 words + 26 acted scenes,
+  14 chapters, ~31 min with Kokoro timings, hidden person Harald Jäger (Bornholmer Straße) + Schabowski's note; passes the FILM CHECK; 21 photos,
+  thumbnails A/B/C on a Schabowski portrait. Shorts = sb-berlin-wall-short1 (Jäger's sandwich) / short2 (tanks over an opera trip). New parts
+  bwall/tower/checkpoint/tank/bgate and presets vopo61/grenzer/passport_officer/sed_official/berliner61/berlinerin/berliner89/us_soldier61.
+  The kinetic pop-ups read "twenty second" as "20 SECOND" (renderer quirk). Token still expired. RENDER is due on the 2 Dec run.
 - Trial review on 5 Dec 2026.
 
 ## Map of the repo

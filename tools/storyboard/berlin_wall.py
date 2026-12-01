@@ -622,7 +622,7 @@ story = {
   "bornholmer": ["File:Bundesarchiv Bild 183-1989-1118-017, Berlin, Grenzübergang Bornholmer Straße.jpg", False],
   "bgate89": ["File:West and East Germans at the Brandenburg Gate in 1989.jpg", False],
   "peckers": ["File:Mauerspecht.jpg", False]},
- "portraits": {"schabowski": "File:Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg"},
+ "portraits": {"schabowski": "File:Schabowski-portrait.jpg"},
  "sources": [
   "Wikipedia, Fall of the Berlin Wall (Hungary, picnic, Prague embassy and Genscher, Krenz, 6 Nov draft and 'complete trash', Lauter, next-day rules, 18:00 press conference, 18:53 Ehrman, Brinkmann, item 3, Daniel Johnson, 19:00, dpa 19:04, ZDF 19:17, ARD 20:00, Friedrichs, stamps, Waltersdorf, wallpeckers, 22 Dec gate, Kohl, Thatcher and Mitterrand, June 1990 demolition, 1.7 million tonnes, 339 days, 9 November and Kristallnacht): https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
   "Wikipedia, Berlin Wall (four zones, 1949, Wirtschaftswunder, 3.5 million / 20%, 61% working age, Ulbricht 15 June 1961, Döllnsee 12 Aug, midnight, 156 km and 43 km, inside East Berlin, 17 Aug concrete, Kennedy at noon, 'hell of a lot better than a war', second wall 1962, death strip, 45,000 sections 3.6 m, pipe, Siekmann, Litfin, Engels, escape methods, 70 tunnels / 19 / 400, Fechter, Gueffroy and Freudenberg, about 5,000 escaped, at least 140 dead, Kennedy 450,000, Reagan 12 June 1987, September 13,000): https://en.wikipedia.org/wiki/Berlin_Wall",
@@ -645,7 +645,7 @@ story = {
            "layout": "spotlight", "hidden": {"portrait": "smoke/portraits/schabowski.png"}, "hook": ["\"IMMEDIATELY\"", "BY MISTAKE"], "hi": "MISTAKE"},
  "abTest": [{"title": "How the Berlin Wall Fell — Minute by Minute", "thumb": {}},
             {"title": "The 28 Years That Made the Berlin Wall", "thumb": {"layout": "circled", "anchor": {"portrait": "smoke/portraits/reagan.png"}, "hidden": {"portrait": "smoke/portraits/schabowski.png"}, "hook": ["ONE WRONG WORD"], "hi": "WRONG"}},
-            {"title": "How the Berlin Wall Fell — Minute by Minute", "thumb": {"layout": "dossier", "hidden": {"portrait": "smoke/portraits/schabowski.png"}, "hook": ["HE NEVER", "READ IT"], "hi": "NEVER", "caption": "Günter Schabowski, 1989", "stamp": "UNTOLD STORY"}}],
+            {"title": "How the Berlin Wall Fell — Minute by Minute", "thumb": {"layout": "dossier", "hidden": {"portrait": "smoke/portraits/schabowski.png"}, "hook": ["ONE NOTE", "OPENED IT"], "hi": "NOTE", "caption": "Günter Schabowski", "stamp": "UNTOLD STORY"}}],
  "shortsNote": "Shorts are separate 'Do you know' stories: sb-berlin-wall-short1 (Jäger and the sandwich) and -short2 (the tank stand-off over an opera trip).",
 }
 story["localizations"] = {

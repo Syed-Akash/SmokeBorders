@@ -10366,7 +10366,7 @@
   ]
  },
  "portraits": {
-  "schabowski": "File:Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg"
+  "schabowski": "File:Schabowski-portrait.jpg"
  },
  "sources": [
   "Wikipedia, Fall of the Berlin Wall (Hungary, picnic, Prague embassy and Genscher, Krenz, 6 Nov draft and 'complete trash', Lauter, next-day rules, 18:00 press conference, 18:53 Ehrman, Brinkmann, item 3, Daniel Johnson, 19:00, dpa 19:04, ZDF 19:17, ARD 20:00, Friedrichs, stamps, Waltersdorf, wallpeckers, 22 Dec gate, Kohl, Thatcher and Mitterrand, June 1990 demolition, 1.7 million tonnes, 339 days, 9 November and Kristallnacht): https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
@@ -10455,11 +10455,11 @@
      "portrait": "smoke/portraits/schabowski.png"
     },
     "hook": [
-     "HE NEVER",
-     "READ IT"
+     "ONE NOTE",
+     "OPENED IT"
     ],
-    "hi": "NEVER",
-    "caption": "Günter Schabowski, 1989",
+    "hi": "NOTE",
+    "caption": "Günter Schabowski",
     "stamp": "UNTOLD STORY"
    }
   }
