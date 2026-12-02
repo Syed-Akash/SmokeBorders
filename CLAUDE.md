@@ -130,6 +130,9 @@ take two runs.
   thumbnails A/B/C on a Schabowski portrait. Shorts = sb-berlin-wall-short1 (Jäger's sandwich) / short2 (tanks over an opera trip). New parts
   bwall/tower/checkpoint/tank/bgate and presets vopo61/grenzer/passport_officer/sed_official/berliner61/berlinerin/berliner89/us_soldier61.
   The kinetic pop-ups read "twenty second" as "20 SECOND" (renderer quirk). Token still expired. RENDER is due on the 2 Dec run.
+- **2 Dec 2026 run:** Berlin Wall rendered at 27.4 min (Turbo; the render needed one --resume after the 2-hour background limit). Shorts
+  needed a starting `cam` on their first beat (make_doc.py fails with StopIteration without one). Kit sent for 6/7/8 Dec. Token still expired.
+  On a fresh machine run make_thumb_sb.py / cut_shorts.py / make_meta.py / make_kit.py with `studio/py` (plain python3 lacks playwright and fontTools).
 - Trial review on 5 Dec 2026.
 
 ## Map of the repo
