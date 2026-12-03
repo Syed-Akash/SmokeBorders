@@ -166,5 +166,29 @@
   "license": "Public domain",
   "artist": "United States Air Force Photo",
   "credit": "Isham, Marty (2010), U.S. Air Force Interceptors: A Military Photo Logbook 1946-1979, Specialty Pr Pub &amp; Wholesalers ISBN 1580071503 Image source listed as United States Air Force"
+ },
+ "mikoyan": {
+  "title": "File:John F. Kennedy, Anastas Mikoyan.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/John_F._Kennedy%2C_Anastas_Mikoyan.jpg/960px-John_F._Kennedy%2C_Anastas_Mikoyan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_Anastas_Mikoyan.jpg",
+  "license": "Public domain",
+  "artist": "Abbie Rowe",
+  "credit": "JOHN F. KENNEDY PRESIDENTIAL LIBRARY AND MUSEUM"
+ },
+ "sa2": {
+  "title": "File:S-75 Dzwina RB2.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/S-75_Dzwina_RB2.jpg/960px-S-75_Dzwina_RB2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:S-75_Dzwina_RB2.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "credit": ""
+ },
+ "castro_p": {
+  "title": "File:Fidel in Sierra Maestra after Revolution.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Fidel_in_Sierra_Maestra_after_Revolution.jpg/500px-Fidel_in_Sierra_Maestra_after_Revolution.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fidel_in_Sierra_Maestra_after_Revolution.jpg",
+  "license": "Public domain",
+  "artist": "Alberto Korda",
+  "credit": "Fidel Castro Ruz"
  }
 }
