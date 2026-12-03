@@ -196,6 +196,16 @@
     berlinerin: { coat: '#7a4a4a', coat2: '#e8dccb', trim: '#a88a6a', hairStyle: 'flowing', hair: '#5a3b22', female: 1 },
     berliner89: { coat: '#4a6a9a', coat2: '#e8e0d0', trim: '#3a5a8a', hairStyle: 'long', hair: '#6b4a2a' },
     us_soldier61: { coat: '#5a6040', coat2: '#4a5034', hat: 'helmet', hatCol: '#4a5236', trim: '#3a3e2a', hairStyle: 'short', hair: '#8a5a32' },
+    // Cuban Missile Crisis (3 Dec 2026): Soviet submariners (striped vest, navy cap), their officers, US Navy officers in khaki, a U-2 pilot,
+    // Kremlin and White House men in suits, a Soviet missile soldier in civilian disguise (Anadyr), a Cuban militiaman
+    soviet_sub: { coat: '#1a1e2a', coat2: '#e8ecf2', hat: 'sailor', hatCol: '#1a1e2a', trim: '#2a4a9a', hairStyle: 'short', hair: '#4a3626' },
+    sub_officer: { coat: '#161a24', coat2: '#e9e2d0', hat: 'kepi', hatCol: '#161a24', trim: '#d4a72c', hairStyle: 'short', hair: '#3b2a1a', epaulettes: 1 },
+    us_navy62: { coat: '#b8a878', coat2: '#a89868', hat: 'kepi', hatCol: '#b8a878', trim: '#d4a72c', hairStyle: 'short', hair: '#6b4a2a' },
+    us_pilot: { coat: '#6a7058', coat2: '#5a604a', hat: 'helmet', hatCol: '#d8d8d0', trim: '#c8102e', hairStyle: 'short', hair: '#3b2a1a' },
+    kremlin62: { coat: '#3a3c40', coat2: '#e9e2d0', trim: '#5a1a1a', hairStyle: 'short', hair: '#d8d3cb' },
+    whitehouse62: { coat: '#2a2f3a', coat2: '#f2efe6', trim: '#2a3a6a', hairStyle: 'short', hair: '#5a3b22' },
+    soviet_civvy62: { coat: '#c8bca0', coat2: '#e8e0d0', trim: '#8a7a5a', hairStyle: 'short', hair: '#a07a4a' },
+    cuban_militia: { coat: '#4a5a6a', coat2: '#3a4a5a', hat: 'kepi', hatCol: '#3a4a3a', trim: '#2a2a1a', hairStyle: 'short', hair: '#1c1a1a', skin: '#c89060' },
     kim: { coat: '#4a4a52', coat2: '#d8d1c0', hairStyle: 'short', hair: '#1c1a1a', skin: '#efc49c', hat: 'none' }
   };
 })(typeof window !== 'undefined' ? window : globalThis);

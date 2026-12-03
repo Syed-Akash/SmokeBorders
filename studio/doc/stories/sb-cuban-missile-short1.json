@@ -1,0 +1,615 @@
+{
+ "brand": "smoke",
+ "narrator": "bm_george",
+ "era": "1960",
+ "musicEra": "modern",
+ "places": {
+  "Havana": [
+   -82.37,
+   23.11
+  ],
+  "Washington": [
+   -77.04,
+   38.9
+  ],
+  "Moscow": [
+   37.62,
+   55.75
+  ],
+  "Miami": [
+   -80.19,
+   25.76
+  ],
+  "San Cristóbal": [
+   -83.05,
+   22.72
+  ],
+  "Banes": [
+   -75.72,
+   20.96
+  ],
+  "Sagua la Grande": [
+   -80.08,
+   22.81
+  ],
+  "Anadyr": [
+   177.5,
+   64.73
+  ],
+  "Murmansk": [
+   33.08,
+   68.97
+  ],
+  "Mariel": [
+   -82.75,
+   23.01
+  ]
+ },
+ "cast": {
+  "SAV": {
+   "preset": "sub_officer",
+   "name": "Capt. Valentin Savitsky",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "ARKH": {
+   "preset": "sub_officer",
+   "name": "Vasili Arkhipov"
+  },
+  "EXILE": {
+   "preset": "refugee",
+   "name": "A captured exile"
+  },
+  "EXILE2": {
+   "preset": "refugee",
+   "name": "Another prisoner",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "KHRU": {
+   "preset": "kremlin62",
+   "name": "Nikita Khrushchev"
+  },
+  "SOLD": {
+   "preset": "soviet_civvy62",
+   "name": "A Soviet soldier"
+  },
+  "SOLD2": {
+   "preset": "soviet_civvy62",
+   "name": "Another soldier",
+   "spec": {
+    "hair": "#3b2a1a"
+   }
+  },
+  "DRIVER": {
+   "preset": "soviet_civvy62",
+   "name": "A truck driver",
+   "spec": {
+    "coat": "#6a6a5a"
+   }
+  },
+  "DRIVER2": {
+   "preset": "soviet_civvy62",
+   "name": "His mate",
+   "spec": {
+    "hair": "#2a1d12",
+    "coat": "#5a5a4a"
+   }
+  },
+  "AIDE": {
+   "preset": "whitehouse62",
+   "name": "A White House aide",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "AIDE2": {
+   "preset": "whitehouse62",
+   "name": "Another aide",
+   "spec": {
+    "hair": "#8a6a3a",
+    "glasses": 1
+   }
+  },
+  "JFK": {
+   "preset": "whitehouse62",
+   "name": "John F. Kennedy",
+   "spec": {
+    "hair": "#8a5a32"
+   }
+  },
+  "BUNDY": {
+   "preset": "whitehouse62",
+   "name": "McGeorge Bundy",
+   "spec": {
+    "glasses": 1,
+    "hair": "#8a8478"
+   }
+  },
+  "GROM": {
+   "preset": "kremlin62",
+   "name": "Andrei Gromyko",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "RADIO": {
+   "preset": "soviet_sub",
+   "name": "A radio operator on B-59"
+  },
+  "OFFICER2": {
+   "preset": "sub_officer",
+   "name": "A Soviet officer",
+   "spec": {
+    "hair": "#6b4a2a"
+   }
+  },
+  "SONAR": {
+   "preset": "us_sailor",
+   "name": "A US Navy sonar man"
+  },
+  "OFFICER": {
+   "preset": "us_navy62",
+   "name": "A destroyer captain"
+  },
+  "STEV": {
+   "preset": "whitehouse62",
+   "name": "Adlai Stevenson",
+   "spec": {
+    "hair": "#d8d3cb"
+   }
+  },
+  "ZORIN": {
+   "preset": "kremlin62",
+   "name": "Valerian Zorin",
+   "spec": {
+    "hair": "#a8a49a",
+    "glasses": 1
+   }
+  },
+  "PILOT": {
+   "preset": "us_pilot",
+   "name": "A B-52 pilot"
+  },
+  "PILOT2": {
+   "preset": "us_pilot",
+   "name": "His co-pilot",
+   "spec": {
+    "hair": "#8a5a32"
+   }
+  },
+  "FOMIN": {
+   "preset": "kremlin62",
+   "name": "\"Alexander Fomin\" (KGB)",
+   "spec": {
+    "hair": "#3a3028"
+   }
+  },
+  "SCALI": {
+   "preset": "reporter",
+   "name": "John Scali, ABC News",
+   "spec": {
+    "female": 0,
+    "hairStyle": "short",
+    "hair": "#2a1d12",
+    "glasses": 0
+   }
+  },
+  "GEN1": {
+   "preset": "soviet_officer",
+   "name": "A Soviet general in Havana"
+  },
+  "GEN2": {
+   "preset": "soviet_officer",
+   "name": "Another general",
+   "spec": {
+    "hair": "#5a4a3a"
+   }
+  },
+  "SAILOR": {
+   "preset": "soviet_sub",
+   "name": "A sailor on B-59",
+   "spec": {
+    "hair": "#c8a060"
+   }
+  },
+  "SAILOR2": {
+   "preset": "soviet_sub",
+   "name": "Another sailor",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "CLERK": {
+   "preset": "clerk",
+   "name": "A Cuban clerk",
+   "spec": {
+    "skin": "#d8a070"
+   }
+  },
+  "CLERK2": {
+   "preset": "clerk",
+   "name": "Another clerk",
+   "spec": {
+    "glasses": 0,
+    "skin": "#c89060"
+   }
+  },
+  "LEMAY": {
+   "preset": "us_officer",
+   "name": "Gen. Curtis LeMay",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "ADM": {
+   "preset": "soviet_officer",
+   "name": "A Soviet admiral",
+   "spec": {
+    "hair": "#d8d3cb"
+   }
+  }
+ },
+ "voices": {
+  "SAV": "am_fenrir",
+  "ARKH": "bm_fable",
+  "EXILE": "am_puck",
+  "EXILE2": "am_michael",
+  "KHRU": "bm_daniel",
+  "SOLD": "am_puck",
+  "SOLD2": "bm_lewis",
+  "DRIVER": "bm_lewis",
+  "DRIVER2": "am_puck",
+  "AIDE": "am_michael",
+  "AIDE2": "am_adam",
+  "JFK": "am_adam",
+  "BUNDY": "am_michael",
+  "GROM": "am_fenrir",
+  "RADIO": "am_puck",
+  "OFFICER2": "bm_daniel",
+  "SONAR": "am_puck",
+  "OFFICER": "am_michael",
+  "STEV": "bm_lewis",
+  "ZORIN": "bm_daniel",
+  "PILOT": "am_adam",
+  "PILOT2": "am_puck",
+  "FOMIN": "bm_daniel",
+  "SCALI": "am_michael",
+  "GEN1": "am_fenrir",
+  "GEN2": "bm_lewis",
+  "SAILOR": "am_puck",
+  "SAILOR2": "bm_lewis",
+  "CLERK": "bm_lewis",
+  "CLERK2": "am_puck",
+  "LEMAY": "am_fenrir",
+  "ADM": "am_fenrir"
+ },
+ "photos": {
+  "b59": [
+   "File:Soviet b-59 submarine.jpg",
+   false
+  ],
+  "arkhipov": [
+   "File:Vasili Arkhipov.jpg",
+   false
+  ],
+  "u2photo": [
+   "File:Cuba Missiles Crisis U-2 photo.jpg",
+   true
+  ],
+  "u2image": [
+   "File:U2 Image of Cuban Missile Crisis.jpg",
+   true
+  ],
+  "excomm": [
+   "File:EXCOMM meeting, Cuban Missile Crisis, 29 October 1962.jpg",
+   false
+  ],
+  "stevenson": [
+   "File:Adlai Stevenson shows missiles to UN Security Council with David Parker standing.jpg",
+   false
+  ],
+  "quarantine": [
+   "File:President Kennedy signs Cuba quarantine proclamation, 23 October 1962.jpg",
+   false
+  ],
+  "neptune": [
+   "File:P-2H Neptune over Soviet ship Oct 1962.jpg",
+   true
+  ],
+  "jupiter": [
+   "File:Jupiter IRBM.jpg",
+   true
+  ],
+  "vienna": [
+   "File:John F. Kennedy, Nikita Khruchchev 1961.jpg",
+   false
+  ],
+  "khrushchev": [
+   "File:Nikita Khrushchev 1962.jpg",
+   false
+  ],
+  "letter": [
+   "File:Khrushchev letter to kennedy.gif",
+   true
+  ],
+  "lemay": [
+   "File:LeMay Cuban Missile Crisis.jpg",
+   false
+  ],
+  "mcnamara": [
+   "File:McNamara and Kennedy.jpg",
+   false
+  ],
+  "rfk": [
+   "File:Robert F Kennedy crop.jpg",
+   false
+  ],
+  "anderson": [
+   "File:Rudolf Anderson.jpg",
+   false
+  ],
+  "u2plane": [
+   "File:Usaf.u2.750pix.jpg",
+   true
+  ],
+  "wreck": [
+   "File:U2 Wreckage Apr 2002.jpg",
+   true
+  ],
+  "gromyko": [
+   "File:CMC Gromyko.jpg",
+   false
+  ],
+  "bayofpigs": [
+   "File:Brigadistas capturados na Baía dos Porcos 1961.jpg",
+   true
+  ],
+  "f102": [
+   "File:525th Fighter-Interceptor Squadron Convair F-102 Delta Dagger Four-Ship formation.jpg",
+   true
+  ],
+  "mikoyan": [
+   "File:John F. Kennedy, Anastas Mikoyan.jpg",
+   false
+  ],
+  "sa2": [
+   "File:S-75 Dzwina RB2.jpg",
+   true
+  ],
+  "castro_p": [
+   "File:Fidel in Sierra Maestra after Revolution.jpg",
+   false
+  ]
+ },
+ "talkNote": "Dialogue scenes are dramatized; every fact comes from the sources below. Real quotations are spoken by the people who said them; other lines belong to unnamed roles.",
+ "balls": {},
+ "id": "sb-cuban-missile-short1",
+ "short": true,
+ "film": true,
+ "photosFrom": "sb-cuban-missile",
+ "title": "Do You Know One Soviet Officer Said NO to a Nuclear Torpedo? #shorts",
+ "intro": {
+  "mood": "tension",
+  "beats": [
+   {
+    "say": "Do you know that in 1962, one Soviet officer refused to fire a nuclear torpedo... and nobody found out for forty years?",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "subroom",
+       "red": true,
+       "heat": true,
+       "px": 0.5,
+       "depth": 0.3
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "sub_officer",
+         "x": 0.5,
+         "pose": "idle",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95,
+         "mood": "calm"
+        }
+       ],
+       "depth": 0.88
+      }
+     ],
+     "clouds": 0
+    },
+    "cam": {
+     "lon": -70,
+     "lat": 25,
+     "scale": 3000
+    }
+   },
+   {
+    "say": "October 1962, the Cuban Missile Crisis. The Soviet submarine B-59 is hiding near Cuba. American destroyers drop practice depth charges to make it surface.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "sub",
+       "depth": 0.55,
+       "under": true,
+       "x": 0.5,
+       "s": 0.8,
+       "facing": 1,
+       "bursts": [
+        [
+         0.5,
+         0.35,
+         0.25
+        ],
+        [
+         1.6,
+         0.62,
+         0.3
+        ]
+       ]
+      }
+     ],
+     "clouds": 0
+    }
+   },
+   {
+    "say": "Inside, it is unbearably hot. No word from Moscow for days. The captain thinks the war has started, and orders the nuclear torpedo made ready.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "subroom",
+       "red": true,
+       "heat": true,
+       "px": 0.5,
+       "depth": 0.3,
+       "shake": [
+        0.4
+       ]
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "sub_officer",
+         "x": 0.5,
+         "pose": "point",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95,
+         "mood": "angry"
+        }
+       ],
+       "depth": 0.88
+      }
+     ],
+     "clouds": 0
+    }
+   },
+   {
+    "talk": [
+     {
+      "who": "SAV",
+      "text": "We will die, but we will sink them all.",
+      "mood": "angry"
+     }
+    ],
+    "bg": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "subroom",
+       "red": true,
+       "heat": true,
+       "px": 0.5,
+       "depth": 0.3
+      }
+     ],
+     "clouds": 0
+    }
+   },
+   {
+    "say": "But on this boat, three officers must agree. The captain says yes. The political officer says yes. Vasili Arkhipov says no.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "subroom",
+       "red": true,
+       "heat": true,
+       "px": 0.5,
+       "depth": 0.3
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "sub_officer",
+         "x": 0.3,
+         "pose": "point",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95
+        },
+        {
+         "preset": "sub_officer",
+         "x": 0.5,
+         "pose": "idle",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95
+        },
+        {
+         "preset": "sub_officer",
+         "x": 0.7,
+         "pose": "cross",
+         "facing": -1,
+         "h": 0.62,
+         "y": 0.95
+        }
+       ],
+       "depth": 0.88
+      }
+     ],
+     "clouds": 0
+    },
+    "do": [
+     {
+      "on": "no",
+      "card": {
+       "kind": "big",
+       "text": "YES · YES · NO",
+       "dur": 3
+      }
+     }
+    ]
+   },
+   {
+    "say": "B-59 surfaces among the American ships. The Americans only learned about the torpedo in 2002. The head of the National Security Archive put it simply: Arkhipov saved the world.",
+    "scene": {
+     "shot": "photo",
+     "img": "b59",
+     "move": "in",
+     "caption": "B-59 on the surface, October 1962",
+     "fallback": {
+      "shot": "set",
+      "time": "night",
+      "parts": [
+       {
+        "type": "sea",
+        "y": 0.62,
+        "depth": 0.3
+       },
+       {
+        "type": "sub",
+        "depth": 0.55,
+        "x": 0.5,
+        "s": 0.7,
+        "y": 0.66,
+        "lights": true,
+        "num": "B-59"
+       }
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "chapters": [],
+ "sources": [
+  "Wikipedia, Vasily Arkhipov (born 1926; K-19 July 1961, seven engineers and their officer, 15 more; B-59 third signature; Savitsky, Maslennikov; persuaded to surface; reprimand 'better if you'd gone down with your ship'; Grechko's glasses; 1997 searchlight testimony; Orlov 2002; McNamara and Schlesinger 2002; Radchenko 2024 and the 2022 documents; rear admiral 1975, Kirov Naval Academy; died 19 August 1998 aged 72, kidney cancer; Olga, newspapers, burnt love letters; Blanton 'saved the world'): https://en.wikipedia.org/wiki/Vasily_Arkhipov",
+  "Wikipedia, Soviet submarine B-59 (1 October from the Kola Peninsula, B-4, B-36, B-130, Mariel, 'the best in the world', 22 torpedoes one nuclear, Sargasso Sea, heard Kennedy's speech, B-130's three engines, 200+ ships, ~200 aircraft, four carrier groups, 85%, hunt to exhaustion, Randolph, Cony and Beale, about four hours, 14 ships, 70 crew + 9, CO2, heat stroke, Savitsky's words via Orlov, controversy, three officers, surfaced late on 27 October, searchlights, contact with Cony, ordered home; Havana 2002): https://en.wikipedia.org/wiki/Soviet_submarine_B-59"
+ ]
+}

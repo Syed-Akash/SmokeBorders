@@ -1,0 +1,693 @@
+{
+ "brand": "smoke",
+ "narrator": "bm_george",
+ "era": "1960",
+ "musicEra": "modern",
+ "places": {
+  "Havana": [
+   -82.37,
+   23.11
+  ],
+  "Washington": [
+   -77.04,
+   38.9
+  ],
+  "Moscow": [
+   37.62,
+   55.75
+  ],
+  "Miami": [
+   -80.19,
+   25.76
+  ],
+  "San Cristóbal": [
+   -83.05,
+   22.72
+  ],
+  "Banes": [
+   -75.72,
+   20.96
+  ],
+  "Sagua la Grande": [
+   -80.08,
+   22.81
+  ],
+  "Anadyr": [
+   177.5,
+   64.73
+  ],
+  "Murmansk": [
+   33.08,
+   68.97
+  ],
+  "Mariel": [
+   -82.75,
+   23.01
+  ]
+ },
+ "cast": {
+  "SAV": {
+   "preset": "sub_officer",
+   "name": "Capt. Valentin Savitsky",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "ARKH": {
+   "preset": "sub_officer",
+   "name": "Vasili Arkhipov"
+  },
+  "EXILE": {
+   "preset": "refugee",
+   "name": "A captured exile"
+  },
+  "EXILE2": {
+   "preset": "refugee",
+   "name": "Another prisoner",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "KHRU": {
+   "preset": "kremlin62",
+   "name": "Nikita Khrushchev"
+  },
+  "SOLD": {
+   "preset": "soviet_civvy62",
+   "name": "A Soviet soldier"
+  },
+  "SOLD2": {
+   "preset": "soviet_civvy62",
+   "name": "Another soldier",
+   "spec": {
+    "hair": "#3b2a1a"
+   }
+  },
+  "DRIVER": {
+   "preset": "soviet_civvy62",
+   "name": "A truck driver",
+   "spec": {
+    "coat": "#6a6a5a"
+   }
+  },
+  "DRIVER2": {
+   "preset": "soviet_civvy62",
+   "name": "His mate",
+   "spec": {
+    "hair": "#2a1d12",
+    "coat": "#5a5a4a"
+   }
+  },
+  "AIDE": {
+   "preset": "whitehouse62",
+   "name": "A White House aide",
+   "spec": {
+    "hair": "#3a2a1a"
+   }
+  },
+  "AIDE2": {
+   "preset": "whitehouse62",
+   "name": "Another aide",
+   "spec": {
+    "hair": "#8a6a3a",
+    "glasses": 1
+   }
+  },
+  "JFK": {
+   "preset": "whitehouse62",
+   "name": "John F. Kennedy",
+   "spec": {
+    "hair": "#8a5a32"
+   }
+  },
+  "BUNDY": {
+   "preset": "whitehouse62",
+   "name": "McGeorge Bundy",
+   "spec": {
+    "glasses": 1,
+    "hair": "#8a8478"
+   }
+  },
+  "GROM": {
+   "preset": "kremlin62",
+   "name": "Andrei Gromyko",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "RADIO": {
+   "preset": "soviet_sub",
+   "name": "A radio operator on B-59"
+  },
+  "OFFICER2": {
+   "preset": "sub_officer",
+   "name": "A Soviet officer",
+   "spec": {
+    "hair": "#6b4a2a"
+   }
+  },
+  "SONAR": {
+   "preset": "us_sailor",
+   "name": "A US Navy sonar man"
+  },
+  "OFFICER": {
+   "preset": "us_navy62",
+   "name": "A destroyer captain"
+  },
+  "STEV": {
+   "preset": "whitehouse62",
+   "name": "Adlai Stevenson",
+   "spec": {
+    "hair": "#d8d3cb"
+   }
+  },
+  "ZORIN": {
+   "preset": "kremlin62",
+   "name": "Valerian Zorin",
+   "spec": {
+    "hair": "#a8a49a",
+    "glasses": 1
+   }
+  },
+  "PILOT": {
+   "preset": "us_pilot",
+   "name": "A B-52 pilot"
+  },
+  "PILOT2": {
+   "preset": "us_pilot",
+   "name": "His co-pilot",
+   "spec": {
+    "hair": "#8a5a32"
+   }
+  },
+  "FOMIN": {
+   "preset": "kremlin62",
+   "name": "\"Alexander Fomin\" (KGB)",
+   "spec": {
+    "hair": "#3a3028"
+   }
+  },
+  "SCALI": {
+   "preset": "reporter",
+   "name": "John Scali, ABC News",
+   "spec": {
+    "female": 0,
+    "hairStyle": "short",
+    "hair": "#2a1d12",
+    "glasses": 0
+   }
+  },
+  "GEN1": {
+   "preset": "soviet_officer",
+   "name": "A Soviet general in Havana"
+  },
+  "GEN2": {
+   "preset": "soviet_officer",
+   "name": "Another general",
+   "spec": {
+    "hair": "#5a4a3a"
+   }
+  },
+  "SAILOR": {
+   "preset": "soviet_sub",
+   "name": "A sailor on B-59",
+   "spec": {
+    "hair": "#c8a060"
+   }
+  },
+  "SAILOR2": {
+   "preset": "soviet_sub",
+   "name": "Another sailor",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "CLERK": {
+   "preset": "clerk",
+   "name": "A Cuban clerk",
+   "spec": {
+    "skin": "#d8a070"
+   }
+  },
+  "CLERK2": {
+   "preset": "clerk",
+   "name": "Another clerk",
+   "spec": {
+    "glasses": 0,
+    "skin": "#c89060"
+   }
+  },
+  "LEMAY": {
+   "preset": "us_officer",
+   "name": "Gen. Curtis LeMay",
+   "spec": {
+    "hair": "#2a1d12"
+   }
+  },
+  "ADM": {
+   "preset": "soviet_officer",
+   "name": "A Soviet admiral",
+   "spec": {
+    "hair": "#d8d3cb"
+   }
+  }
+ },
+ "voices": {
+  "SAV": "am_fenrir",
+  "ARKH": "bm_fable",
+  "EXILE": "am_puck",
+  "EXILE2": "am_michael",
+  "KHRU": "bm_daniel",
+  "SOLD": "am_puck",
+  "SOLD2": "bm_lewis",
+  "DRIVER": "bm_lewis",
+  "DRIVER2": "am_puck",
+  "AIDE": "am_michael",
+  "AIDE2": "am_adam",
+  "JFK": "am_adam",
+  "BUNDY": "am_michael",
+  "GROM": "am_fenrir",
+  "RADIO": "am_puck",
+  "OFFICER2": "bm_daniel",
+  "SONAR": "am_puck",
+  "OFFICER": "am_michael",
+  "STEV": "bm_lewis",
+  "ZORIN": "bm_daniel",
+  "PILOT": "am_adam",
+  "PILOT2": "am_puck",
+  "FOMIN": "bm_daniel",
+  "SCALI": "am_michael",
+  "GEN1": "am_fenrir",
+  "GEN2": "bm_lewis",
+  "SAILOR": "am_puck",
+  "SAILOR2": "bm_lewis",
+  "CLERK": "bm_lewis",
+  "CLERK2": "am_puck",
+  "LEMAY": "am_fenrir",
+  "ADM": "am_fenrir"
+ },
+ "photos": {
+  "b59": [
+   "File:Soviet b-59 submarine.jpg",
+   false
+  ],
+  "arkhipov": [
+   "File:Vasili Arkhipov.jpg",
+   false
+  ],
+  "u2photo": [
+   "File:Cuba Missiles Crisis U-2 photo.jpg",
+   true
+  ],
+  "u2image": [
+   "File:U2 Image of Cuban Missile Crisis.jpg",
+   true
+  ],
+  "excomm": [
+   "File:EXCOMM meeting, Cuban Missile Crisis, 29 October 1962.jpg",
+   false
+  ],
+  "stevenson": [
+   "File:Adlai Stevenson shows missiles to UN Security Council with David Parker standing.jpg",
+   false
+  ],
+  "quarantine": [
+   "File:President Kennedy signs Cuba quarantine proclamation, 23 October 1962.jpg",
+   false
+  ],
+  "neptune": [
+   "File:P-2H Neptune over Soviet ship Oct 1962.jpg",
+   true
+  ],
+  "jupiter": [
+   "File:Jupiter IRBM.jpg",
+   true
+  ],
+  "vienna": [
+   "File:John F. Kennedy, Nikita Khruchchev 1961.jpg",
+   false
+  ],
+  "khrushchev": [
+   "File:Nikita Khrushchev 1962.jpg",
+   false
+  ],
+  "letter": [
+   "File:Khrushchev letter to kennedy.gif",
+   true
+  ],
+  "lemay": [
+   "File:LeMay Cuban Missile Crisis.jpg",
+   false
+  ],
+  "mcnamara": [
+   "File:McNamara and Kennedy.jpg",
+   false
+  ],
+  "rfk": [
+   "File:Robert F Kennedy crop.jpg",
+   false
+  ],
+  "anderson": [
+   "File:Rudolf Anderson.jpg",
+   false
+  ],
+  "u2plane": [
+   "File:Usaf.u2.750pix.jpg",
+   true
+  ],
+  "wreck": [
+   "File:U2 Wreckage Apr 2002.jpg",
+   true
+  ],
+  "gromyko": [
+   "File:CMC Gromyko.jpg",
+   false
+  ],
+  "bayofpigs": [
+   "File:Brigadistas capturados na Baía dos Porcos 1961.jpg",
+   true
+  ],
+  "f102": [
+   "File:525th Fighter-Interceptor Squadron Convair F-102 Delta Dagger Four-Ship formation.jpg",
+   true
+  ],
+  "mikoyan": [
+   "File:John F. Kennedy, Anastas Mikoyan.jpg",
+   false
+  ],
+  "sa2": [
+   "File:S-75 Dzwina RB2.jpg",
+   true
+  ],
+  "castro_p": [
+   "File:Fidel in Sierra Maestra after Revolution.jpg",
+   false
+  ]
+ },
+ "talkNote": "Dialogue scenes are dramatized; every fact comes from the sources below. Real quotations are spoken by the people who said them; other lines belong to unnamed roles.",
+ "balls": {},
+ "id": "sb-cuban-missile-short2",
+ "short": true,
+ "film": true,
+ "photosFrom": "sb-cuban-missile",
+ "title": "Do You Know Soviet Troops Went to CUBA With Ski Boots? #shorts",
+ "intro": {
+  "mood": "tension",
+  "beats": [
+   {
+    "say": "Do you know the Soviet soldiers sent to tropical Cuba in 1962 were handed ski boots?",
+    "scene": {
+     "shot": "set",
+     "time": "dusk",
+     "parts": [
+      {
+       "type": "town",
+       "y": 0.62,
+       "n": 10,
+       "gap": 170,
+       "h": 150,
+       "col": "#4a4a48",
+       "depth": 0.25,
+       "seed": 572
+      },
+      {
+       "type": "sea",
+       "y": 0.64,
+       "depth": 0.3
+      },
+      {
+       "type": "warship",
+       "x": 0.55,
+       "n": 1,
+       "s": 0.5,
+       "facing": 1,
+       "y": 0.68,
+       "depth": 0.5,
+       "cargo": true
+      },
+      {
+       "type": "land",
+       "kind": "street",
+       "y": 0.86,
+       "depth": 0.7
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "soviet_civvy62",
+         "x": 0.4,
+         "pose": "hold",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95,
+         "prop": "paper"
+        },
+        {
+         "preset": "soviet_civvy62",
+         "x": 0.6,
+         "pose": "idle",
+         "facing": -1,
+         "h": 0.62,
+         "y": 0.95,
+         "spec": {
+          "hair": "#4a3626"
+         }
+        }
+       ],
+       "depth": 0.88
+      }
+     ]
+    },
+    "cam": {
+     "lon": -70,
+     "lat": 25,
+     "scale": 3000
+    }
+   },
+   {
+    "say": "It was a trick. Moscow was secretly sending nuclear missiles to Cuba. The operation was named Anadyr, after a river in the frozen far north.",
+    "scene": {
+     "shot": "doc",
+     "kind": "telegram",
+     "header": "Code name",
+     "lines": [
+      "OPERATION ANADYR"
+     ],
+     "hl": 0
+    }
+   },
+   {
+    "say": "So even the troops were told they were going somewhere cold. Ski boots. Fleece lined parkas. Winter kit.",
+    "scene": {
+     "shot": "set",
+     "time": "night",
+     "parts": [
+      {
+       "type": "town",
+       "y": 0.62,
+       "n": 10,
+       "gap": 170,
+       "h": 150,
+       "col": "#4a4a48",
+       "depth": 0.25,
+       "seed": 573
+      },
+      {
+       "type": "sea",
+       "y": 0.64,
+       "depth": 0.3
+      },
+      {
+       "type": "warship",
+       "x": 0.55,
+       "n": 1,
+       "s": 0.5,
+       "facing": 1,
+       "y": 0.68,
+       "depth": 0.5,
+       "cargo": "canvas"
+      },
+      {
+       "type": "land",
+       "kind": "street",
+       "y": 0.86,
+       "depth": 0.7
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "soviet_civvy62",
+         "x": 0.5,
+         "pose": "idle",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95,
+         "mood": "shock"
+        }
+       ],
+       "depth": 0.88
+      }
+     ]
+    }
+   },
+   {
+    "talk": [
+     {
+      "who": "SOLD",
+      "text": "Ski boots. So, Siberia?"
+     },
+     {
+      "who": "SOLD2",
+      "text": "Then why is it getting warmer?",
+      "mood": "worried"
+     }
+    ],
+    "bg": {
+     "shot": "set",
+     "time": "dusk",
+     "parts": [
+      {
+       "type": "town",
+       "y": 0.62,
+       "n": 10,
+       "gap": 170,
+       "h": 150,
+       "col": "#4a4a48",
+       "depth": 0.25,
+       "seed": 574
+      },
+      {
+       "type": "sea",
+       "y": 0.64,
+       "depth": 0.3
+      },
+      {
+       "type": "warship",
+       "x": 0.55,
+       "n": 1,
+       "s": 0.5,
+       "facing": 1,
+       "y": 0.68,
+       "depth": 0.5,
+       "cargo": true
+      },
+      {
+       "type": "land",
+       "kind": "street",
+       "y": 0.86,
+       "depth": 0.7
+      }
+     ]
+    }
+   },
+   {
+    "say": "The plans were written by hand. Ship captains opened sealed orders only at sea. In Cuba, the soldiers wore civilian clothes, posing as farm advisers.",
+    "scene": {
+     "shot": "set",
+     "time": "day",
+     "parts": [
+      {
+       "type": "hills",
+       "y": 0.58,
+       "n": 2,
+       "seed": 575,
+       "depth": 0.15
+      },
+      {
+       "type": "land",
+       "kind": "grass",
+       "y": 0.72,
+       "depth": 0.6
+      },
+      {
+       "type": "palms",
+       "n": 7,
+       "y": 0.74,
+       "wind": 0.15,
+       "h": 380,
+       "seed": 576,
+       "depth": 0.4
+      },
+      {
+       "type": "actors",
+       "list": [
+        {
+         "preset": "soviet_civvy62",
+         "x": 0.35,
+         "pose": "dig",
+         "facing": 1,
+         "h": 0.62,
+         "y": 0.95,
+         "prop": "shovel"
+        },
+        {
+         "preset": "soviet_civvy62",
+         "x": 0.6,
+         "pose": "hold",
+         "facing": -1,
+         "h": 0.62,
+         "y": 0.95
+        }
+       ],
+       "depth": 0.88
+      }
+     ]
+    }
+   },
+   {
+    "say": "It almost worked. Until an American spy plane photographed the missile sites. The Cuban Missile Crisis had begun.",
+    "scene": {
+     "shot": "photo",
+     "img": "u2photo",
+     "move": "in",
+     "caption": "U-2 photo of a missile site, October 1962",
+     "fallback": {
+      "shot": "set",
+      "time": "day",
+      "parts": [
+       {
+        "type": "hills",
+        "y": 0.58,
+        "n": 2,
+        "seed": 577,
+        "depth": 0.15
+       },
+       {
+        "type": "land",
+        "kind": "grass",
+        "y": 0.72,
+        "depth": 0.6
+       },
+       {
+        "type": "palms",
+        "n": 7,
+        "y": 0.74,
+        "wind": 0.15,
+        "h": 380,
+        "seed": 578,
+        "depth": 0.4
+       },
+       {
+        "type": "missile",
+        "x": 0.4,
+        "up": 0,
+        "canvas": true,
+        "n": 1,
+        "s": 0.55,
+        "y": 0.84,
+        "depth": 0.6
+       }
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "chapters": [],
+ "sources": [
+  "Wikipedia, Operation Anadyr (Black Sea beach with Malinovsky, Jupiters ~10 minutes, 'hedgehogs down the Americans' trousers', code name and the Anadyr river, five officers, handwritten plans, 86 ships and 180 voyages, metal sheets and farm machinery, deck only at night, KGB envelopes opened at sea, civilian clothes, 'agricultural assistance'): https://en.wikipedia.org/wiki/Operation_Anadyr",
+  "Wikipedia, Cuban Missile Crisis (13 days, 16-28 October; Jupiters in Italy and Turkey; Bay of Pigs and the sabotage campaign; Mongoose timetable; Eisenhower's warning; 'too weak'; 'make a fuss'; 'like sausages'; 27,000 vs 3,600 warheads; Biryuzov and the palm trees; ski boots and parkas; 43,000 troops; fuses, corrosion, generators; R-12 on 8 September; Dobrynin 7 September; McCone 10 August; Sakhalin and the Taiwanese U-2; 10 September and the Photo Gap; five truck reports; Heyser's 928 pictures, San Cristóbal; NPIC; Bundy at 8:30 pm; ExComm and the tapes; Joint Chiefs; Kennedy's 'They can't...'; McNamara 5,000 vs 300; 'appearances contribute to reality'; Gromyko 18 October; six options; quarantine; 22 October 5 pm and 7 pm; the speech; DEFCON 3; Pope John XXIII; Kislovodsk and GCHQ; 14 ships; 'outright piracy'; Bucharest and Marucla; DEFCON 2, B-52 airborne alert, 1/8 of 1,436 bombers; Burchinal 'froze in place'; 26 October invasion talk and flights every two hours; Scali and Fomin; the 6 pm letter, 2 am Moscow, 'very long and emotional'; Castro's orders and the Armageddon Letter; 6 am CIA report; 9 am Radio Moscow; 'very fair trade'; Bundy; 'ninety-nine miles'; Anderson shot down over Banes, Garbuz and Grechko, Pliyev unreachable; the far-east U-2, MiGs and F-102s; McNamara 'we'd simply attack'; B-59 and the signalling charges; the reply to the first letter, Sorensen and RFK, 45 minutes, 8:05 pm; RFK-Dobrynin; 'stinking double cross'; RFK 'a hope, not an expectation'; 162 warheads; Khrushchev's dacha and Radio Moscow 9 am; 'a pretty good play of his'; 42 missiles, eight ships, 5-9 November; quarantine ended 20 November; Castro not consulted; 100 tactical weapons and Mikoyan's non-existent law, 22 November; Pot Pie, 24 April 1963, secret until 1989; Khrushchev's fall and Dobrynin's 'humiliation'; LeMay 'greatest defeat'; hotline and test ban; casualties; Havana 2002; Kennedy's odds 1 in 3 to even; Castro 2010): https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+ ]
+}
