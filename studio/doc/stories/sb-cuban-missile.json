@@ -1597,20 +1597,6 @@
           "y": 0.66,
           "depth": 0.5,
           "cargo": "canvas"
-         },
-         {
-          "type": "actors",
-          "list": [
-           {
-            "preset": "soviet_civvy62",
-            "x": 0.5,
-            "pose": "idle",
-            "facing": 1,
-            "h": 0.3,
-            "y": 0.6
-           }
-          ],
-          "depth": 0.88
          }
         ]
        }
@@ -2663,7 +2649,7 @@
      "say": "Five reports describe huge trucks, at night, carrying long objects under canvas. Too long to turn a corner in a village street. They have to back up, and try again.",
      "scene": {
       "shot": "set",
-      "time": "night",
+      "time": "dusk",
       "parts": [
        {
         "type": "hills",
@@ -2692,7 +2678,7 @@
         "type": "houses",
         "y": 0.78,
         "n": 5,
-        "night": true,
+        "night": false,
         "seed": 3,
         "depth": 0.45
        }
@@ -3949,6 +3935,41 @@
         "text": "HUNT TO EXHAUSTION",
         "dur": 3
        }
+      },
+      {
+       "on": "batteries",
+       "scene": {
+        "shot": "set",
+        "time": "night",
+        "parts": [
+         {
+          "type": "subroom",
+          "red": true,
+          "heat": true,
+          "px": 0.3,
+          "depth": 0.3,
+          "seed": 500,
+          "bunks": false,
+          "tube": true
+         },
+         {
+          "type": "actors",
+          "list": [
+           {
+            "preset": "soviet_sub",
+            "x": 0.5,
+            "pose": "think",
+            "facing": 1,
+            "h": 0.62,
+            "y": 0.95,
+            "mood": "worried"
+           }
+          ],
+          "depth": 0.88
+         }
+        ],
+        "clouds": 0
+       }
       }
      ]
     }
@@ -4065,7 +4086,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 500,
+        "seed": 501,
         "wall": "#3e4a4a"
        },
        {
@@ -4075,7 +4096,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 501
+        "seed": 502
        },
        {
         "type": "actors",
@@ -4195,7 +4216,7 @@
         "type": "hills",
         "y": 0.58,
         "n": 2,
-        "seed": 502,
+        "seed": 503,
         "depth": 0.15
        },
        {
@@ -4210,7 +4231,7 @@
         "y": 0.74,
         "wind": 0.15,
         "h": 380,
-        "seed": 503,
+        "seed": 504,
         "depth": 0.4
        },
        {
@@ -4263,7 +4284,7 @@
         "window": 0.3,
         "night": true,
         "depth": 0.3,
-        "seed": 504,
+        "seed": 505,
         "wall": "#6a3a30"
        },
        {
@@ -4273,7 +4294,7 @@
         "papers": 3,
         "w": 900,
         "depth": 0.6,
-        "seed": 505
+        "seed": 506
        },
        {
         "type": "actors",
@@ -4320,7 +4341,7 @@
          "window": 0,
          "night": false,
          "depth": 0.3,
-         "seed": 506,
+         "seed": 507,
          "wall": "#5a6a72"
         },
         {
@@ -4330,7 +4351,7 @@
          "papers": 4,
          "w": 1200,
          "depth": 0.5,
-         "seed": 507
+         "seed": 508
         },
         {
          "type": "actors",
@@ -4403,7 +4424,7 @@
         "window": 0,
         "night": false,
         "depth": 0.3,
-        "seed": 508,
+        "seed": 509,
         "wall": "#5a6a72"
        },
        {
@@ -4413,7 +4434,7 @@
         "papers": 4,
         "w": 1200,
         "depth": 0.5,
-        "seed": 509
+        "seed": 510
        },
        {
         "type": "crowd",
@@ -4442,7 +4463,7 @@
          "window": 0,
          "night": false,
          "depth": 0.3,
-         "seed": 510,
+         "seed": 511,
          "wall": "#5a6a72"
         },
         {
@@ -4452,7 +4473,7 @@
          "papers": 4,
          "w": 1200,
          "depth": 0.5,
-         "seed": 511
+         "seed": 512
         },
         {
          "type": "crowd",
@@ -4499,21 +4520,6 @@
         "y": 0.64,
         "depth": 0.5,
         "num": "DD"
-       },
-       {
-        "type": "actors",
-        "list": [
-         {
-          "preset": "us_navy62",
-          "x": 0.5,
-          "pose": "hold",
-          "facing": 1,
-          "h": 0.3,
-          "y": 0.62,
-          "prop": "paper"
-         }
-        ],
-        "depth": 0.88
        }
       ]
      }
@@ -4614,7 +4620,7 @@
         "type": "hills",
         "y": 0.6,
         "n": 3,
-        "seed": 512,
+        "seed": 513,
         "depth": 0.15
        },
        {
@@ -4656,7 +4662,7 @@
         "window": 0.35,
         "night": false,
         "depth": 0.3,
-        "seed": 513,
+        "seed": 514,
         "wall": "#5a6a7a"
        },
        {
@@ -4666,7 +4672,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.6,
-        "seed": 514
+        "seed": 515
        },
        {
         "type": "actors",
@@ -4714,7 +4720,7 @@
           "type": "hills",
           "y": 0.8,
           "n": 2,
-          "seed": 515,
+          "seed": 516,
           "depth": 0.15
          },
          {
@@ -4756,7 +4762,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 516,
+        "seed": 517,
         "wall": "#6a5a48"
        },
        {
@@ -4766,7 +4772,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 517
+        "seed": 518
        },
        {
         "type": "actors",
@@ -4848,7 +4854,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 518,
+        "seed": 519,
         "wall": "#6a5a48"
        },
        {
@@ -4858,7 +4864,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 519
+        "seed": 520
        }
       ]
      }
@@ -4904,7 +4910,7 @@
            "window": 0.45,
            "night": true,
            "depth": 0.3,
-           "seed": 520,
+           "seed": 521,
            "wall": "#4a4a46"
           },
           {
@@ -4914,7 +4920,7 @@
            "papers": 3,
            "w": 760,
            "depth": 0.6,
-           "seed": 521
+           "seed": 522
           },
           {
            "type": "actors",
@@ -4954,7 +4960,7 @@
          "window": 0.35,
          "night": true,
          "depth": 0.3,
-         "seed": 522,
+         "seed": 523,
          "wall": "#5a6a7a"
         },
         {
@@ -4964,7 +4970,7 @@
          "papers": 4,
          "w": 1000,
          "depth": 0.6,
-         "seed": 523
+         "seed": 524
         },
         {
          "type": "actors",
@@ -5037,7 +5043,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 524,
+        "seed": 525,
         "wall": "#4a4a46"
        },
        {
@@ -5047,7 +5053,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 525
+        "seed": 526
        }
       ]
      }
@@ -5064,7 +5070,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 526,
+        "seed": 527,
         "wall": "#3a3a3a"
        },
        {
@@ -5074,7 +5080,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 527
+        "seed": 528
        },
        {
         "type": "actors",
@@ -5111,7 +5117,7 @@
          "type": "hills",
          "y": 0.58,
          "n": 2,
-         "seed": 528,
+         "seed": 529,
          "depth": 0.15
         },
         {
@@ -5126,7 +5132,7 @@
          "y": 0.74,
          "wind": 0.15,
          "h": 380,
-         "seed": 529,
+         "seed": 530,
          "depth": 0.4
         },
         {
@@ -5166,7 +5172,7 @@
           "type": "hills",
           "y": 0.58,
           "n": 2,
-          "seed": 530,
+          "seed": 531,
           "depth": 0.15
          },
          {
@@ -5181,7 +5187,7 @@
           "y": 0.74,
           "wind": 0.15,
           "h": 380,
-          "seed": 531,
+          "seed": 532,
           "depth": 0.4
          },
          {
@@ -5269,7 +5275,7 @@
           "type": "hills",
           "y": 0.58,
           "n": 2,
-          "seed": 532,
+          "seed": 533,
           "depth": 0.15
          },
          {
@@ -5284,7 +5290,7 @@
           "y": 0.74,
           "wind": 0.15,
           "h": 380,
-          "seed": 533,
+          "seed": 534,
           "depth": 0.4
          },
          {
@@ -5329,7 +5335,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 534,
+        "seed": 535,
         "wall": "#6a3a30"
        },
        {
@@ -5339,7 +5345,7 @@
         "papers": 3,
         "w": 900,
         "depth": 0.6,
-        "seed": 535
+        "seed": 536
        },
        {
         "type": "actors",
@@ -5403,7 +5409,7 @@
         "window": 0.35,
         "night": false,
         "depth": 0.3,
-        "seed": 536,
+        "seed": 537,
         "wall": "#5a6a7a"
        },
        {
@@ -5413,7 +5419,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.6,
-        "seed": 537
+        "seed": 538
        },
        {
         "type": "actors",
@@ -5477,7 +5483,7 @@
         "window": 0.35,
         "night": false,
         "depth": 0.3,
-        "seed": 538,
+        "seed": 539,
         "wall": "#5a6a7a"
        },
        {
@@ -5487,7 +5493,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.6,
-        "seed": 539
+        "seed": 540
        }
       ]
      }
@@ -5507,7 +5513,7 @@
          "type": "hills",
          "y": 0.8,
          "n": 2,
-         "seed": 540,
+         "seed": 541,
          "depth": 0.15
         },
         {
@@ -5625,7 +5631,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 541,
+        "seed": 542,
         "wall": "#4a5040"
        },
        {
@@ -5635,7 +5641,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 542
+        "seed": 543
        },
        {
         "type": "actors",
@@ -5691,7 +5697,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 543,
+        "seed": 544,
         "wall": "#4a5040"
        },
        {
@@ -5701,7 +5707,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 544
+        "seed": 545
        }
       ]
      }
@@ -5716,7 +5722,7 @@
         "type": "hills",
         "y": 0.8,
         "n": 2,
-        "seed": 545,
+        "seed": 546,
         "depth": 0.15
        },
        {
@@ -5758,7 +5764,7 @@
            "type": "hills",
            "y": 0.8,
            "n": 2,
-           "seed": 546,
+           "seed": 547,
            "depth": 0.15
           },
           {
@@ -5784,7 +5790,7 @@
         "type": "hills",
         "y": 0.62,
         "n": 2,
-        "seed": 547,
+        "seed": 548,
         "depth": 0.15
        },
        {
@@ -5883,7 +5889,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 548,
+        "seed": 549,
         "wall": "#6a3a30"
        },
        {
@@ -5893,7 +5899,7 @@
         "papers": 3,
         "w": 900,
         "depth": 0.6,
-        "seed": 549
+        "seed": 550
        },
        {
         "type": "actors",
@@ -5922,7 +5928,7 @@
        {
         "type": "sub",
         "depth": 0.55,
-        "seed": 550,
+        "seed": 551,
         "under": true,
         "x": 0.55,
         "s": 0.8,
@@ -6025,20 +6031,6 @@
         "y": 0.64,
         "depth": 0.5,
         "num": "DD"
-       },
-       {
-        "type": "actors",
-        "list": [
-         {
-          "preset": "us_navy62",
-          "x": 0.5,
-          "pose": "point",
-          "facing": 1,
-          "h": 0.3,
-          "y": 0.6
-         }
-        ],
-        "depth": 0.88
        }
       ]
      },
@@ -6090,7 +6082,7 @@
          {
           "type": "sub",
           "depth": 0.55,
-          "seed": 551,
+          "seed": 552,
           "under": true,
           "x": 0.5,
           "s": 0.8,
@@ -6168,8 +6160,8 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 552,
-        "bunks": true,
+        "seed": 553,
+        "bunks": false,
         "tube": false,
         "shake": [
          0.4,
@@ -6213,7 +6205,7 @@
        {
         "type": "sub",
         "depth": 0.55,
-        "seed": 553,
+        "seed": 554,
         "under": true,
         "x": 0.5,
         "s": 0.8,
@@ -6267,9 +6259,9 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 554,
-        "bunks": false,
-        "tube": false
+        "seed": 555,
+        "bunks": true,
+        "tube": true
        },
        {
         "type": "actors",
@@ -6338,9 +6330,9 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 555,
-        "bunks": true,
-        "tube": true
+        "seed": 556,
+        "bunks": false,
+        "tube": false
        },
        {
         "type": "actors",
@@ -6373,7 +6365,7 @@
           "heat": true,
           "px": 0.8,
           "depth": 0.3,
-          "seed": 556,
+          "seed": 557,
           "bunks": false,
           "tube": false
          },
@@ -6425,8 +6417,8 @@
         "heat": true,
         "px": 0.2,
         "depth": 0.3,
-        "seed": 557,
-        "bunks": false,
+        "seed": 558,
+        "bunks": true,
         "tube": false
        }
       ],
@@ -6445,8 +6437,8 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 558,
-        "bunks": true,
+        "seed": 559,
+        "bunks": false,
         "tube": false
        },
        {
@@ -6493,9 +6485,9 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 559,
+        "seed": 560,
         "bunks": false,
-        "tube": false,
+        "tube": true,
         "shake": [
          0.3
         ]
@@ -6542,9 +6534,9 @@
         "heat": true,
         "px": 0.9,
         "depth": 0.3,
-        "seed": 560,
-        "bunks": false,
-        "tube": true
+        "seed": 561,
+        "bunks": true,
+        "tube": false
        },
        {
         "type": "actors",
@@ -6630,8 +6622,8 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 561,
-        "bunks": true,
+        "seed": 562,
+        "bunks": false,
         "tube": false,
         "shake": [
          0.2
@@ -6671,7 +6663,7 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 562,
+        "seed": 563,
         "bunks": false,
         "tube": false
        },
@@ -6735,8 +6727,8 @@
         "heat": true,
         "px": 0.2,
         "depth": 0.3,
-        "seed": 563,
-        "bunks": false,
+        "seed": 564,
+        "bunks": true,
         "tube": false
        },
        {
@@ -6776,9 +6768,9 @@
          "heat": true,
          "px": 0.5,
          "depth": 0.3,
-         "seed": 564,
-         "bunks": true,
-         "tube": false
+         "seed": 565,
+         "bunks": false,
+         "tube": true
         },
         {
          "type": "actors",
@@ -6815,9 +6807,9 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 565,
+        "seed": 566,
         "bunks": false,
-        "tube": true
+        "tube": false
        },
        {
         "type": "actors",
@@ -6873,8 +6865,8 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 566,
-        "bunks": false,
+        "seed": 567,
+        "bunks": true,
         "tube": false
        }
       ],
@@ -6907,8 +6899,8 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 567,
-        "bunks": true,
+        "seed": 568,
+        "bunks": false,
         "tube": false
        },
        {
@@ -6982,7 +6974,7 @@
        {
         "type": "sub",
         "depth": 0.55,
-        "seed": 568,
+        "seed": 569,
         "under": true,
         "x": 0.5,
         "s": 0.85,
@@ -7010,7 +7002,7 @@
        {
         "type": "sub",
         "depth": 0.55,
-        "seed": 569,
+        "seed": 570,
         "under": true,
         "x": 0.5,
         "s": 0.8,
@@ -7051,7 +7043,7 @@
          {
           "type": "sub",
           "depth": 0.55,
-          "seed": 570,
+          "seed": 571,
           "x": 0.55,
           "s": 0.7,
           "y": 0.66,
@@ -7082,7 +7074,7 @@
         {
          "type": "sub",
          "depth": 0.55,
-         "seed": 571,
+         "seed": 572,
          "x": 0.5,
          "s": 0.7,
          "y": 0.66,
@@ -7147,7 +7139,7 @@
          {
           "type": "sub",
           "depth": 0.55,
-          "seed": 572,
+          "seed": 573,
           "x": 0.5,
           "s": 0.7,
           "y": 0.66,
@@ -7189,7 +7181,7 @@
        {
         "type": "sub",
         "depth": 0.55,
-        "seed": 573,
+        "seed": 574,
         "x": 0.5,
         "s": 0.7,
         "y": 0.66,
@@ -7223,7 +7215,7 @@
        {
         "type": "sub",
         "depth": 0.55,
-        "seed": 574,
+        "seed": 575,
         "x": 0.7,
         "s": 0.45,
         "y": 0.66,
@@ -7254,7 +7246,7 @@
         "window": 0.35,
         "night": true,
         "depth": 0.3,
-        "seed": 575,
+        "seed": 576,
         "wall": "#5a6a7a"
        },
        {
@@ -7264,7 +7256,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.6,
-        "seed": 576
+        "seed": 577
        },
        {
         "type": "actors",
@@ -7310,7 +7302,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 577,
+        "seed": 578,
         "wall": "#4a4a46"
        },
        {
@@ -7320,7 +7312,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 578
+        "seed": 579
        },
        {
         "type": "actors",
@@ -7391,7 +7383,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 579,
+        "seed": 580,
         "wall": "#4a4a46"
        },
        {
@@ -7401,7 +7393,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 580
+        "seed": 581
        },
        {
         "type": "actors",
@@ -7461,7 +7453,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 581,
+        "seed": 582,
         "wall": "#4a4038"
        },
        {
@@ -7471,7 +7463,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 582
+        "seed": 583
        },
        {
         "type": "actors",
@@ -7535,7 +7527,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 583,
+        "seed": 584,
         "wall": "#4a4038"
        },
        {
@@ -7545,7 +7537,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 584
+        "seed": 585
        }
       ]
      }
@@ -7584,7 +7576,7 @@
         "window": 0.3,
         "night": true,
         "depth": 0.3,
-        "seed": 585,
+        "seed": 586,
         "wall": "#6a3a30"
        },
        {
@@ -7594,7 +7586,7 @@
         "papers": 3,
         "w": 900,
         "depth": 0.6,
-        "seed": 586
+        "seed": 587
        },
        {
         "type": "actors",
@@ -7635,7 +7627,7 @@
         "window": 0.3,
         "night": true,
         "depth": 0.3,
-        "seed": 587,
+        "seed": 588,
         "wall": "#6a3a30"
        },
        {
@@ -7645,7 +7637,7 @@
         "papers": 3,
         "w": 900,
         "depth": 0.6,
-        "seed": 588
+        "seed": 589
        },
        {
         "type": "actors",
@@ -7683,7 +7675,7 @@
         "type": "forest",
         "y": 0.66,
         "n": 40,
-        "seed": 589,
+        "seed": 590,
         "h": 170,
         "depth": 0.4
        },
@@ -7758,7 +7750,7 @@
         "window": 0.35,
         "night": false,
         "depth": 0.3,
-        "seed": 590,
+        "seed": 591,
         "wall": "#5a6a7a"
        },
        {
@@ -7768,7 +7760,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.6,
-        "seed": 591
+        "seed": 592
        }
       ]
      }
@@ -7854,7 +7846,7 @@
         "type": "hills",
         "y": 0.58,
         "n": 2,
-        "seed": 592,
+        "seed": 593,
         "depth": 0.15
        },
        {
@@ -7869,7 +7861,7 @@
         "y": 0.74,
         "wind": 0.15,
         "h": 380,
-        "seed": 593,
+        "seed": 594,
         "depth": 0.4
        },
        {
@@ -7910,7 +7902,7 @@
         "type": "hills",
         "y": 0.58,
         "n": 2,
-        "seed": 594,
+        "seed": 595,
         "depth": 0.15
        },
        {
@@ -7925,7 +7917,7 @@
         "y": 0.74,
         "wind": 0.15,
         "h": 380,
-        "seed": 595,
+        "seed": 596,
         "depth": 0.4
        },
        {
@@ -7972,7 +7964,7 @@
          "window": 0.45,
          "night": false,
          "depth": 0.3,
-         "seed": 596,
+         "seed": 597,
          "wall": "#6a5a48"
         },
         {
@@ -7982,7 +7974,7 @@
          "papers": 3,
          "w": 760,
          "depth": 0.6,
-         "seed": 597
+         "seed": 598
         },
         {
          "type": "actors",
@@ -8054,7 +8046,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 598,
+        "seed": 599,
         "wall": "#6a5a48"
        },
        {
@@ -8064,7 +8056,7 @@
         "papers": 3,
         "w": 760,
         "depth": 0.6,
-        "seed": 599
+        "seed": 600
        }
       ]
      }
@@ -8084,7 +8076,7 @@
          "type": "hills",
          "y": 0.62,
          "n": 2,
-         "seed": 600,
+         "seed": 601,
          "depth": 0.15
         },
         {
@@ -8147,7 +8139,7 @@
          "type": "hills",
          "y": 0.62,
          "n": 2,
-         "seed": 601,
+         "seed": 602,
          "depth": 0.15
         },
         {
@@ -8212,7 +8204,7 @@
          "window": 0.3,
          "night": false,
          "depth": 0.3,
-         "seed": 602,
+         "seed": 603,
          "wall": "#6a3a30"
         },
         {
@@ -8222,7 +8214,7 @@
          "papers": 3,
          "w": 900,
          "depth": 0.6,
-         "seed": 603
+         "seed": 604
         },
         {
          "type": "actors",
@@ -8265,7 +8257,7 @@
         "window": 0.35,
         "night": false,
         "depth": 0.3,
-        "seed": 604,
+        "seed": 605,
         "wall": "#5a6a7a"
        },
        {
@@ -8275,7 +8267,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.6,
-        "seed": 605
+        "seed": 606
        },
        {
         "type": "actors",
@@ -8313,7 +8305,7 @@
         "window": 0.35,
         "night": false,
         "depth": 0.3,
-        "seed": 606,
+        "seed": 607,
         "wall": "#5a6a7a"
        },
        {
@@ -8323,7 +8315,7 @@
         "papers": 4,
         "w": 1000,
         "depth": 0.6,
-        "seed": 607
+        "seed": 608
        }
       ]
      }
@@ -8340,7 +8332,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 608,
+        "seed": 609,
         "wall": "#4a4a46"
        },
        {
@@ -8350,7 +8342,7 @@
         "papers": 2,
         "w": 760,
         "depth": 0.6,
-        "seed": 609
+        "seed": 610
        },
        {
         "type": "actors",
@@ -8394,7 +8386,7 @@
         "h": 150,
         "col": "#4a4a48",
         "depth": 0.25,
-        "seed": 610
+        "seed": 611
        },
        {
         "type": "sea",
@@ -8478,7 +8470,7 @@
         "h": 150,
         "col": "#4a4a48",
         "depth": 0.25,
-        "seed": 611
+        "seed": 612
        },
        {
         "type": "sea",
@@ -8516,7 +8508,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 612,
+        "seed": 613,
         "wall": "#6a3a30"
        },
        {
@@ -8526,7 +8518,7 @@
         "papers": 3,
         "w": 900,
         "depth": 0.6,
-        "seed": 613
+        "seed": 614
        },
        {
         "type": "actors",
@@ -8564,9 +8556,9 @@
         "heat": true,
         "px": 0.85,
         "depth": 0.3,
-        "seed": 614,
-        "bunks": false,
-        "tube": false
+        "seed": 615,
+        "bunks": true,
+        "tube": true
        },
        {
         "type": "actors",
@@ -8613,7 +8605,7 @@
           "h": 200,
           "col": "#6a6258",
           "depth": 0.35,
-          "seed": 615
+          "seed": 616
          },
          {
           "type": "land",
@@ -8669,7 +8661,7 @@
         "window": 0.3,
         "night": true,
         "depth": 0.3,
-        "seed": 616,
+        "seed": 617,
         "wall": "#4a4038"
        },
        {
@@ -8710,7 +8702,7 @@
         "type": "hills",
         "y": 0.6,
         "n": 2,
-        "seed": 617,
+        "seed": 618,
         "depth": 0.15
        },
        {
@@ -8754,7 +8746,7 @@
         "window": 0,
         "night": false,
         "depth": 0.3,
-        "seed": 618,
+        "seed": 619,
         "wall": "#5a6a72"
        },
        {
@@ -8764,7 +8756,7 @@
         "papers": 4,
         "w": 1200,
         "depth": 0.5,
-        "seed": 619
+        "seed": 620
        },
        {
         "type": "actors",
@@ -8803,7 +8795,7 @@
          {
           "type": "sub",
           "depth": 0.55,
-          "seed": 620,
+          "seed": 621,
           "under": true,
           "x": 0.4,
           "s": 0.7,
@@ -8831,7 +8823,7 @@
            "window": 0,
            "night": false,
            "depth": 0.3,
-           "seed": 621,
+           "seed": 622,
            "wall": "#5a6a72"
           },
           {
@@ -8841,7 +8833,7 @@
            "papers": 4,
            "w": 1200,
            "depth": 0.5,
-           "seed": 622
+           "seed": 623
           },
           {
            "type": "crowd",
@@ -8877,8 +8869,8 @@
         "heat": true,
         "px": 0.15,
         "depth": 0.3,
-        "seed": 623,
-        "bunks": false,
+        "seed": 624,
+        "bunks": true,
         "tube": false
        },
        {
@@ -8917,7 +8909,7 @@
          {
           "type": "sub",
           "depth": 0.55,
-          "seed": 624,
+          "seed": 625,
           "x": 0.5,
           "s": 0.6,
           "y": 0.66,
@@ -8953,7 +8945,7 @@
           "type": "hills",
           "y": 0.58,
           "n": 2,
-          "seed": 625,
+          "seed": 626,
           "depth": 0.15
          },
          {
@@ -8968,7 +8960,7 @@
           "y": 0.74,
           "wind": 0.15,
           "h": 380,
-          "seed": 626,
+          "seed": 627,
           "depth": 0.4
          },
          {
@@ -9030,8 +9022,8 @@
         "heat": true,
         "px": 0.5,
         "depth": 0.3,
-        "seed": 627,
-        "bunks": true,
+        "seed": 628,
+        "bunks": false,
         "tube": false
        },
        {
@@ -9087,7 +9079,7 @@
        {
         "type": "sub",
         "depth": 0.55,
-        "seed": 628,
+        "seed": 629,
         "under": true,
         "x": 0.5,
         "s": 0.9,

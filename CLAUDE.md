@@ -133,6 +133,13 @@ take two runs.
 - **2 Dec 2026 run:** Berlin Wall rendered at 27.4 min (Turbo; the render needed one --resume after the 2-hour background limit). Shorts
   needed a starting `cam` on their first beat (make_doc.py fails with StopIteration without one). Kit sent for 6/7/8 Dec. Token still expired.
   On a fresh machine run make_thumb_sb.py / cut_shorts.py / make_meta.py / make_kit.py with `studio/py` (plain python3 lacks playwright and fontTools).
+- **3 Dec 2026 run:** Cuban Missile Crisis (`sb-cuban-missile`) written and `scripted` (tools/storyboard/cuban_missile.py): 3,939 words + 28 acted
+  scenes, 14 chapters, ~35.6 min with Kokoro timings (Turbo runs shorter), hidden person Vasili Arkhipov (B-59, the third signature), with the
+  historians' doubts (Orlov's account, Radchenko 2024) told in the script; passes the FILM CHECK; 24 photos; thumbnails A/B/C on an Arkhipov
+  portrait (CC BY-SA, credit Olga Arkhipova). Shorts = sb-cuban-missile-short1 (Arkhipov's "no") / short2 (ski boots for Cuba). New parts
+  warship (destroyer, carrier, cargo), sub (surfaced or under water with depth-charge bursts), subroom (control room, seeded), missile (R-12),
+  jet (u2/fighter/bomber, hit) and presets soviet_sub/sub_officer/us_navy62/us_pilot/kremlin62/whitehouse62/soviet_civvy62/cuban_militia.
+  RENDER is due on the 4 Dec run (publish 9 Dec).
 - Trial review on 5 Dec 2026.
 
 ## Map of the repo

@@ -395,7 +395,7 @@
   "mood": "tension",
   "beats": [
    {
-    "say": "Do you know that in 1962, one Soviet officer refused to fire a nuclear torpedo... and nobody found out for forty years?",
+    "say": "Do you know one Soviet officer refused to fire a nuclear torpedo in 1962, and nobody knew for forty years?",
     "scene": {
      "shot": "set",
      "time": "night",
@@ -406,9 +406,9 @@
        "heat": true,
        "px": 0.5,
        "depth": 0.3,
-       "seed": 629,
-       "bunks": false,
-       "tube": false
+       "seed": 630,
+       "bunks": true,
+       "tube": true
       },
       {
        "type": "actors",
@@ -435,7 +435,7 @@
     }
    },
    {
-    "say": "October 1962, the Cuban Missile Crisis. The Soviet submarine B-59 is hiding near Cuba. American destroyers drop practice depth charges to make it surface.",
+    "say": "October 1962. The Soviet submarine B-59 hides near Cuba. American destroyers drop practice depth charges to make it surface.",
     "scene": {
      "shot": "set",
      "time": "night",
@@ -443,7 +443,7 @@
       {
        "type": "sub",
        "depth": 0.55,
-       "seed": 630,
+       "seed": 631,
        "under": true,
        "x": 0.5,
        "s": 0.8,
@@ -463,10 +463,36 @@
       }
      ],
      "clouds": 0
-    }
+    },
+    "do": [
+     {
+      "on": "destroyers",
+      "scene": {
+       "shot": "set",
+       "time": "day",
+       "parts": [
+        {
+         "type": "sea",
+         "y": 0.6,
+         "depth": 0.3
+        },
+        {
+         "type": "warship",
+         "x": 0.5,
+         "n": 1,
+         "s": 0.6,
+         "facing": 1,
+         "y": 0.64,
+         "depth": 0.5,
+         "num": "DD"
+        }
+       ]
+      }
+     }
+    ]
    },
    {
-    "say": "Inside, it is unbearably hot. No word from Moscow for days. The captain thinks the war has started, and orders the nuclear torpedo made ready.",
+    "say": "Inside, it is unbearably hot. No word from Moscow for days. The captain thinks war has started, and orders the nuclear torpedo made ready.",
     "scene": {
      "shot": "set",
      "time": "night",
@@ -477,7 +503,7 @@
        "heat": true,
        "px": 0.5,
        "depth": 0.3,
-       "seed": 631,
+       "seed": 632,
        "bunks": false,
        "tube": false,
        "shake": [
@@ -501,7 +527,78 @@
       }
      ],
      "clouds": 0
-    }
+    },
+    "do": [
+     {
+      "on": "Moscow",
+      "scene": {
+       "shot": "set",
+       "time": "night",
+       "parts": [
+        {
+         "type": "subroom",
+         "red": true,
+         "heat": true,
+         "px": 0.8,
+         "depth": 0.3,
+         "seed": 633,
+         "bunks": true,
+         "tube": false
+        },
+        {
+         "type": "actors",
+         "list": [
+          {
+           "preset": "soviet_sub",
+           "x": 0.5,
+           "pose": "idle",
+           "facing": 1,
+           "h": 0.62,
+           "y": 0.95,
+           "mood": "sad"
+          }
+         ],
+         "depth": 0.88
+        }
+       ],
+       "clouds": 0
+      }
+     },
+     {
+      "on": "torpedo",
+      "scene": {
+       "shot": "set",
+       "time": "night",
+       "parts": [
+        {
+         "type": "subroom",
+         "red": true,
+         "heat": true,
+         "px": 0.9,
+         "depth": 0.3,
+         "seed": 634,
+         "bunks": false,
+         "tube": false
+        },
+        {
+         "type": "actors",
+         "list": [
+          {
+           "preset": "soviet_sub",
+           "x": 0.4,
+           "pose": "dig",
+           "facing": 1,
+           "h": 0.62,
+           "y": 0.95
+          }
+         ],
+         "depth": 0.88
+        }
+       ],
+       "clouds": 0
+      }
+     }
+    ]
    },
    {
     "talk": [
@@ -521,9 +618,9 @@
        "heat": true,
        "px": 0.5,
        "depth": 0.3,
-       "seed": 632,
+       "seed": 635,
        "bunks": false,
-       "tube": false
+       "tube": true
       }
      ],
      "clouds": 0
@@ -541,7 +638,7 @@
        "heat": true,
        "px": 0.5,
        "depth": 0.3,
-       "seed": 633,
+       "seed": 636,
        "bunks": true,
        "tube": false
       },
@@ -590,7 +687,7 @@
     ]
    },
    {
-    "say": "B-59 surfaces among the American ships. The Americans only learned about the torpedo in 2002. The head of the National Security Archive put it simply: Arkhipov saved the world.",
+    "say": "B-59 surfaces among the American ships. The Americans only learned about the torpedo in 2002.",
     "scene": {
      "shot": "photo",
      "img": "b59",
@@ -608,7 +705,7 @@
        {
         "type": "sub",
         "depth": 0.55,
-        "seed": 634,
+        "seed": 637,
         "x": 0.5,
         "s": 0.7,
         "y": 0.66,

@@ -408,7 +408,7 @@
        "h": 150,
        "col": "#4a4a48",
        "depth": 0.25,
-       "seed": 635
+       "seed": 638
       },
       {
        "type": "sea",
@@ -466,7 +466,7 @@
     }
    },
    {
-    "say": "It was a trick. Moscow was secretly sending nuclear missiles to Cuba. The operation was named Anadyr, after a river in the frozen far north.",
+    "say": "It was a trick. Moscow was secretly sending nuclear missiles to Cuba, in an operation named after a frozen river in the far north.",
     "scene": {
      "shot": "doc",
      "kind": "telegram",
@@ -491,7 +491,7 @@
        "h": 150,
        "col": "#4a4a48",
        "depth": 0.25,
-       "seed": 636
+       "seed": 639
       },
       {
        "type": "sea",
@@ -556,7 +556,7 @@
        "h": 150,
        "col": "#4a4a48",
        "depth": 0.25,
-       "seed": 637
+       "seed": 640
       },
       {
        "type": "sea",
@@ -583,7 +583,7 @@
     }
    },
    {
-    "say": "The plans were written by hand. Ship captains opened sealed orders only at sea. In Cuba, the soldiers wore civilian clothes, posing as farm advisers.",
+    "say": "Captains opened sealed orders only at sea. In Cuba, the soldiers wore civilian clothes, like farm advisers.",
     "scene": {
      "shot": "set",
      "time": "day",
@@ -592,7 +592,7 @@
        "type": "hills",
        "y": 0.58,
        "n": 2,
-       "seed": 638,
+       "seed": 641,
        "depth": 0.15
       },
       {
@@ -607,7 +607,7 @@
        "y": 0.74,
        "wind": 0.15,
        "h": 380,
-       "seed": 639,
+       "seed": 642,
        "depth": 0.4
       },
       {
@@ -637,7 +637,7 @@
     }
    },
    {
-    "say": "It almost worked. Until an American spy plane photographed the missile sites. The Cuban Missile Crisis had begun.",
+    "say": "Then an American spy plane photographed the missile sites. The Cuban Missile Crisis had begun.",
     "scene": {
      "shot": "photo",
      "img": "u2photo",
@@ -651,7 +651,7 @@
         "type": "hills",
         "y": 0.58,
         "n": 2,
-        "seed": 640,
+        "seed": 643,
         "depth": 0.15
        },
        {
@@ -666,7 +666,7 @@
         "y": 0.74,
         "wind": 0.15,
         "h": 380,
-        "seed": 641,
+        "seed": 644,
         "depth": 0.4
        },
        {
