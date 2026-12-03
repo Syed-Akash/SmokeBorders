@@ -25,7 +25,7 @@ OFF = {"shot": "off"}
 # ---- parts
 def SEA(y=0.6, col=None): d = {"type": "sea", "y": y, "depth": 0.3}; (col and d.update(col=col)); return d
 def WS(x=0.5, num=None, n=1, s=0.55, facing=1, y=0.64, **k): d = {"type": "warship", "x": x, "n": n, "s": s, "facing": facing, "y": y, "depth": 0.5}; (num and d.update(num=num)); d.update(k); return d
-def SUB(**k): d = {"type": "sub", "depth": 0.55}; d.update(k); return d
+def SUB(**k): d = {"type": "sub", "depth": 0.55, "seed": sd()}; d.update(k); return d
 def JET(kind='u2', x=0.5, y=0.3, s=0.5, facing=1, **k): d = {"type": "jet", "kind": kind, "x": x, "y": y, "s": s, "facing": facing, "depth": 0.45}; d.update(k); return d
 def MIS(x=0.3, up=0, canvas=False, n=1, s=0.55, y=0.84, **k): d = {"type": "missile", "x": x, "up": up, "canvas": canvas, "n": n, "s": s, "y": y, "depth": 0.6}; d.update(k); return d
 def PALMS(n=7, y=0.74, wind=0.15, h=380): return {"type": "palms", "n": n, "y": y, "wind": wind, "h": h, "seed": sd(), "depth": 0.4}
@@ -42,7 +42,7 @@ def under(*bursts, x=0.5, s=0.8, facing=1, drive=None, lights=False):
 def surfaced(time, *extra, x=0.5, s=0.7, lights=False, num="B-59", fx=None):
     return S(time, [SEA(0.62)] + list(extra) + [SUB(x=x, s=s, y=0.66, lights=lights, num=num)], fx=fx)
 def ctrl(*who, red=False, heat=True, shake=None, px=0.5):
-    d = {"type": "subroom", "red": red, "heat": heat, "px": px, "depth": 0.3}
+    d = {"type": "subroom", "red": red, "heat": heat, "px": px, "depth": 0.3, "seed": sd(), "bunks": _seed[0] % 3 == 0, "tube": _seed[0] % 5 == 0}
     if shake: d["shake"] = shake
     return S('night', [d] + ([actors(*who)] if who else []), clouds=0)
 def cabinet(time='day', *who, flag='us', wall='#5a6a7a', lamp=0, papers=4):
@@ -103,7 +103,7 @@ intro = [
  B("This is the Cuban Missile Crisis. Thirteen days in October 1962, when the United States and the Soviet Union came closer to nuclear war than ever before or since.",
    OFF, [on("United", hl=["United States"], color="#2a6ab0"), on("Soviet", hl=["USSR"], color="#c8102e"), on("Thirteen", card=BIG("13 DAYS"))], cam=MAP(-40, 40, 900)),
  B("We will tell it from both sides, minute by minute. And we will keep coming back to one question. What did the man in the submarine say... and why?",
-   under(x=0.5, s=0.9), [on("question", sfx="braam")]),
+   under(x=0.5, s=0.9), [on("question", sfx="braam", scene=ctrl(A('sub_officer', 0.5, 'think', 1), red=True, px=0.8))]),
  {"do": [{"logo": 1}], "pause": 3.6},
 ]
 
@@ -176,7 +176,7 @@ ch.append({"title": "Ski Boots for the Tropics", "years": "May–September 1962"
    [on("Dobrynin", card=NAME("Anatoly Dobrynin", "Soviet ambassador in Washington"))]),
 ]})
 
-ch.append({"title": "The Man From Room K-19", "years": "1961 & 1 October 1962", "mood": "uneasy", "beats": [
+ch.append({"title": "The Man From K-19", "years": "1961 & 1 October 1962", "mood": "uneasy", "beats": [
  B("Monday, the first of October 1962, at night. Four Soviet submarines slip out of their base on the Kola Peninsula, in the Arctic.",
    S('night', [HILLS(0.56, 2), SEA(0.62), SUB(x=0.6, s=0.45, y=0.66, num="B-59")], weather='snow'),
    [on("Kola", pin="Murmansk", scene=OFF, cam=MAP(20, 62, 2200))], date="1 OCTOBER 1962"),
@@ -540,7 +540,7 @@ ch.append({"title": "What the Sea Remembers", "years": "After 1962", "mood": "gr
    kremlin('day', A('soviet_officer', 0.5, 'hold', 1, mood='angry')), [on("smashes", sfx="braam")]),
  B("Vasili Arkhipov rarely talks about that day. His wife, Olga, says he felt their ordeal was never appreciated. He becomes an admiral, and runs a naval academy.",
    ctrl(A('sub_officer', 0.5, 'idle', 1, mood='calm', spec={"hair": "#a8a49a"}), px=0.85),
-   [on("Olga", card=NAME("Olga Arkhipova", "his wife"))]),
+   [on("Olga", card=NAME("Olga Arkhipova", "his wife")), on("admiral", scene=S('day', [{"type": "town", "y": 0.7, "n": 12, "gap": 150, "h": 200, "col": "#6a6258", "depth": 0.35, "seed": sd()}, {"type": "land", "kind": "street", "y": 0.8, "depth": 0.6}, actors(A('sub_officer', 0.4, 'walk', 1, walk=[0.3, 0.6, 0, 5], spec={"hair": "#a8a49a"}), A('soviet_sub', 0.7, 'idle', -1))]))]),
  B("She remembers a shy, calm, polite man, who hunted for newspapers on holiday. And once, she found him burning their old love letters. Keeping them, he said, would bring bad luck.",
    S('night', [{"type": "room", "flag": None, "window": 0.3, "night": True, "depth": 0.3, "seed": sd(), "wall": "#4a4038"}, {"type": "fire", "x": 0.5, "y": 0.78, "r": 120, "depth": 0.5},
                actors(A('sub_officer', 0.4, 'hold', 1, prop='paper', spec={"hair": "#a8a49a"}))])),
@@ -548,11 +548,13 @@ ch.append({"title": "What the Sea Remembers", "years": "After 1962", "mood": "gr
    S('dusk', [HILLS(0.6, 2), {"type": "land", "kind": "grass", "y": 0.76, "depth": 0.6}, {"type": "graves", "rows": 1, "n": 1, "y": 0.84, "col": "#c8c2b4", "depth": 0.7}]),
    [on("seventy", card=BIG("1926–1998"))], date="19 AUGUST 1998", pause=1.0),
  B("Four years later, in October 2002, veterans of both sides meet in Havana. That is where the Americans first hear about the torpedo. Robert McNamara says they came very, very close. Closer than we knew at the time.",
-   hall('day', A('whitehouse62', 0.5, 'idle', 1, spec={"hair": "#e8e4dc", "glasses": 1}), n=30), [on("closer", card=BIG("\"CLOSER THAN WE KNEW\""))], date="OCTOBER 2002"),
+   hall('day', A('whitehouse62', 0.5, 'idle', 1, spec={"hair": "#e8e4dc", "glasses": 1}), n=30), [on("torpedo", scene=under(x=0.4, s=0.7)), on("McNamara", scene=photo("mcnamara", "Robert McNamara", hall('day', n=20), move='out')), on("closer", card=BIG("\"CLOSER THAN WE KNEW\""))], date="OCTOBER 2002"),
  B("The head of the National Security Archive, Thomas Blanton, puts it simply. Vasili Arkhipov saved the world.",
-   photo("arkhipov", "Vasili Arkhipov", ctrl(A('sub_officer', 0.5, 'idle', 1)), move='in', focus=[0.5, 0.35])),
+   ctrl(A('sub_officer', 0.5, 'idle', 1, mood='calm', spec={"hair": "#a8a49a"}), px=0.15),
+   [on("saved", scene=surfaced('dawn', x=0.5, s=0.6))]),
  B("Even Castro changed his mind. In 2010, about his call for a nuclear strike, he said: knowing what I know now, it wasn't worth it at all.",
-   doc("letter", "Fidel Castro, 2010", ["\"After I've seen what I've seen,", "and knowing what I know now,", "it wasn't worth it at all.\""], hl=2)),
+   doc("letter", "Fidel Castro, 2010", ["\"After I've seen what I've seen,", "and knowing what I know now,", "it wasn't worth it at all.\""], hl=2),
+   [on("Castro", scene=cuba('dusk', who=(A('castro', 0.5, 'think', 1, spec={"beard": "full", "hair": "#a8a49a"}),))), on("knowing", scene=doc("letter", "Fidel Castro, 2010", ["\"After I've seen what I've seen,", "and knowing what I know now,", "it wasn't worth it at all.\""], hl=2))]),
  B("During the crisis, Kennedy put the chance of war somewhere between one in three and even. That is a coin toss, for the whole world.",
    card("1 IN 3 TO 50/50", "KENNEDY'S ODDS OF WAR", "October 1962", 170)),
  B("Thirteen days. Two leaders, two letters, a reporter and a spy. But on the worst day, it came down to three officers in a hot steel tube, and one vote.",
@@ -624,7 +626,7 @@ story = {
   "Wikipedia, John A. Scali (ABC News, Fomin/Feklisov, the warning that an invasion was hours away): https://en.wikipedia.org/wiki/John_A._Scali",
   "Wikipedia, Executive Committee of the National Security Council (Cabinet Room, secret tape machines): https://en.wikipedia.org/wiki/Executive_Committee_of_the_National_Security_Council"],
  "thumb": {"scene": "relief", "dread": 1, "graves": 1, "seed": 62, "topic": "CUBA · 27 OCT 1962",
-           "map": {"era": "1960", "center": [-80.0, 24.0], "scale": 3200, "cx": 0.5, "cy": 0.5, "hl": [{"names": ["Cuba"], "color": "#e8141c"}, {"names": ["United States"], "color": "#f4f4f4"}]},
+           "map": {"era": "1960", "center": [-79.0, 18.5], "scale": 3600, "cx": 0.5, "cy": 0.5, "hl": [{"names": ["Cuba"], "color": "#e8141c"}, {"names": ["United States"], "color": "#f4f4f4"}]},
            "layout": "spotlight", "hidden": {"portrait": "smoke/portraits/arkhipov.png"}, "hook": ["HE SAID", "NO"], "hi": "NO"},
  "abTest": [{"title": "How the Cuban Missile Crisis Happened — Minute by Minute", "thumb": {}},
             {"title": "The 13 Days That Made the Cuban Missile Crisis", "thumb": {"layout": "circled", "anchor": {"portrait": "smoke/portraits/castro.png"}, "hidden": {"portrait": "smoke/portraits/arkhipov.png"}, "hook": ["HE STOPPED IT"], "hi": "STOPPED"}},

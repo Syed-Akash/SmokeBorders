@@ -405,7 +405,10 @@
        "red": true,
        "heat": true,
        "px": 0.5,
-       "depth": 0.3
+       "depth": 0.3,
+       "seed": 629,
+       "bunks": false,
+       "tube": false
       },
       {
        "type": "actors",
@@ -440,6 +443,7 @@
       {
        "type": "sub",
        "depth": 0.55,
+       "seed": 630,
        "under": true,
        "x": 0.5,
        "s": 0.8,
@@ -473,6 +477,9 @@
        "heat": true,
        "px": 0.5,
        "depth": 0.3,
+       "seed": 631,
+       "bunks": false,
+       "tube": false,
        "shake": [
         0.4
        ]
@@ -513,7 +520,10 @@
        "red": true,
        "heat": true,
        "px": 0.5,
-       "depth": 0.3
+       "depth": 0.3,
+       "seed": 632,
+       "bunks": false,
+       "tube": false
       }
      ],
      "clouds": 0
@@ -530,7 +540,10 @@
        "red": true,
        "heat": true,
        "px": 0.5,
-       "depth": 0.3
+       "depth": 0.3,
+       "seed": 633,
+       "bunks": true,
+       "tube": false
       },
       {
        "type": "actors",
@@ -595,6 +608,7 @@
        {
         "type": "sub",
         "depth": 0.55,
+        "seed": 634,
         "x": 0.5,
         "s": 0.7,
         "y": 0.66,
