@@ -68,7 +68,7 @@ plain words, keep it short, and send previews (frames, contact sheets, short cli
 ## Cadence (owner, 11 Nov 2026)
 One video a day at most, 16:00 UTC (9 pm Pakistan): the episode, then Short 1, then Short 2, then the next episode (an
 episode every 3 days). `smoke/plan.json` holds the dates; `python3 smoke/sbplan.py --today` turns them into jobs (WRITE,
-RENDER then UPLOAD in the same run, LATE, REDO, Monday REVIEW). Film episodes start rendering 4.5 days ahead because they
+RENDER then UPLOAD in the same run, LATE, REDO, Monday REVIEW). Film episodes start rendering 5 days ahead because they
 take two runs.
 
 ## How the daily run works (smoke/RUNBOOK.md is the source of truth)
@@ -140,6 +140,9 @@ take two runs.
   warship (destroyer, carrier, cargo), sub (surfaced or under water with depth-charge bursts), subroom (control room, seeded), missile (R-12),
   jet (u2/fighter/bomber, hit) and presets soviet_sub/sub_officer/us_navy62/us_pilot/kremlin62/whitehouse62/soviet_civvy62/cuban_militia.
   RENDER is due on the 4 Dec run (publish 9 Dec).
+- **4 Dec 2026 run:** nothing due (Cuban Missile was 5.5 days out). sbplan's render window widened from 4.5 to 5 days: the 8:30 PKT run
+  lands ~4.52 days before a 16:00 UTC publish, so the 5 Dec run would have skipped the render. RENDER sb-cuban-missile is due on the
+  5 Dec run. Token still expired (comments blocked); five kits still need their video IDs.
 - Trial review on 5 Dec 2026.
 
 ## Map of the repo
