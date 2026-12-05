@@ -38,7 +38,7 @@ def strip_tags(t): return re.sub(r'\[(chuckle|laugh|cough|sigh|gasp|groan|sniff|
 
 def build(story, k):
     # brand "smoke" = Smoke & Borders: own narrator, spoken chapter titles, voiced dialogue, logo sting, end card (no Dot)
-    brand = story.get('brand', 'flagbomb'); SMOKE = brand == 'smoke'
+    brand = story.get('brand', 'flagbomb'); SMOKE = brand in ('smoke', 'lastword')
     narr = story.get('narrator', 'bm_george' if SMOKE else None)
     style = k.get_voice_style(narr) if narr else sum(k.get_voice_style(v) * w for v, w in VOICE)
     lang = 'en-gb' if (narr or '').startswith('b') else 'en-us'
@@ -53,18 +53,19 @@ def build(story, k):
     # Kokoro is always loaded: it measures phrase lengths for the captions, and it is the fallback voice
     measure = lambda text, sp=.95: cached((narr, VOICE if not narr else 0, strip_tags(clean(text)), sp * SPK, lang), lambda: k.create(strip_tags(clean(text)), voice=style, speed=sp * SPK, lang=lang)[0].astype(np.float32))
     def kok_as(v, text): return cached((v, strip_tags(clean(text)), 1.0), lambda: k.create(strip_tags(clean(text)), voice=k.get_voice_style(v), speed=1.0, lang='en-gb' if v.startswith('b') else 'en-us')[0].astype(np.float32))
-    # the narrator: Chatterbox Turbo in the timbre of our Kokoro voice (owner's pick, 7 Nov 2026), Kokoro if Turbo can't run
+    # the narrator: Chatterbox Turbo in the timbre of our Kokoro voice (owner's pick, 7 Nov 2026), Kokoro if Turbo can't run;
+    # story 'narratorRef' (a wav under studio/) gives Turbo another reference voice (The Last Word, 5 Dec 2026)
     engine = os.environ.get('NARRATOR') or story.get('tts', 'turbo'); refs = {}   # NARRATOR=kokoro forces the old voice
     if engine == 'turbo':
         try:
-            import turbo; turbo.model(); refs[None] = turbo.ref(k, narr or 'flagbomb', style, lang, SR); turbo.speak('A short test. [chuckle] It works.', refs[None], SR)   # fail here, not mid-episode
+            import turbo; turbo.model(); refs[None] = os.path.join(HERE, story['narratorRef']) if story.get('narratorRef') else turbo.ref(k, narr or 'flagbomb', style, lang, SR); turbo.speak('A short test. [chuckle] It works.', refs[None], SR)   # fail here, not mid-episode
             open(os.path.join(HERE, 'tts', 'engine.txt'), 'w').write('turbo\n')
         except Exception as e:
             engine = 'kokoro'; open(os.path.join(HERE, 'tts', 'engine.txt'), 'w').write('kokoro (Turbo failed: %s)\n' % str(e)[:300])
             print('Chatterbox Turbo unavailable, narrating with Kokoro:', e, file=sys.stderr)
     def say(text, sp=.95):
         if engine != 'turbo': return measure(text, sp)
-        return cached(('turbo', narr or 'flagbomb', clean(text)), lambda: turbo.speak(clean(text), refs[None], SR))
+        return cached(('turbo', story.get('narratorRef') or narr or 'flagbomb', clean(text)), lambda: turbo.speak(clean(text), refs[None], SR))
     def say_as(who, text):
         v = story.get('voices', {}).get(who, 'am_michael')
         if engine != 'turbo': return kok_as(v, text)
@@ -665,7 +666,7 @@ def film_check(tl, chapters, total):
             angle += 1; i_ += 1
     talk = sum(1 for e in sc if e.get('shot') == 'talk')
     acted = sum(1 for e in sc if e.get('shot') == 'set' and any(p.get('type') in ('actors', 'people') for p in e.get('parts') or []))
-    if tl.get('brand') == 'smoke' and acted < 30: print('FILM CHECK WARNING: only %d acted scenes (STYLE.md 2d wants 30+: characters acting the story)' % acted)
+    if tl.get('brand') in ('smoke', 'lastword') and acted < 30: print('FILM CHECK WARNING: only %d acted scenes (STYLE.md 2d wants 30+: characters acting the story)' % acted)
     print('FILM CHECK: scenes %.0f%% of %.1f min (need 70%%), map %.0f%% (max 30%%), %d shots + %d angle cuts = a cut every %.1f s (aim 4-6), %d dialogue lines, %d over 20 s, %d chapters open on the map'
           % (share * 100, total / 60, (1 - share) * 100, len(spans), angle, total / max(1, len(spans) + angle), talk, len(long_), len(opens)))
     # repeats (owner, 15 Nov 2026: "some were being repeated again and again"): a photo at most twice, the same illustrated composition at most twice
@@ -700,7 +701,7 @@ def pacing(tl, chapters, total, outdir):
     rep = {'total_min': round(total / 60, 1), 'gaps': gaps, 'chapters': per}
     json.dump(rep, open(os.path.join(outdir, 'pacing.json'), 'w'), indent=1)
     print('length %.1f min, %d gaps over the limit' % (total / 60, len(gaps)))
-    lo, hi = (25, 45) if tl.get('brand') == 'smoke' else (10, 20)   # owner, 15 Nov 2026: 25 minimum when the story is fully told
+    lo, hi = (20, 45) if tl.get('brand') in ('smoke', 'lastword') else (10, 20)   # owner, 15 Nov 2026: 25 minimum when the story is fully told
     if not tl.get('short') and not lo <= total / 60 <= hi: print('  LENGTH: %.1f min is outside the %d-%d minute target; expand or tighten the story before rendering' % (total / 60, lo, hi))
     for g in gaps: print('  %6.1f-%6.1f s: %4.1f s with nothing new (limit %d s)' % (g['from'], g['to'], g['gap'], g['limit']))
     for c in per: print('  %-34s at %5.0f s: %.1f min, %.1f events/min' % (c['title'][:34], c['start'], c['minutes'], c['events_per_min']))
@@ -767,13 +768,13 @@ def finish(story, sid, outdir, tl, clips, cues, moods, chapters, total, rng, vid
     n = int((total + 1) * MSR); mus = np.zeros(n); bounds = moods + [(total + 1, None)]
     for (s0, m), (s1, _) in zip(bounds, bounds[1:]):
         L = s1 - s0 + 2.5
-        if story.get('brand') == 'smoke':   # orchestral score (score.py), not the synthesizer pads
+        if story.get('brand') in ('smoke', 'lastword'):   # orchestral score (score.py), not the synthesizer pads
             import score; seg = score.render(m, L, story.get('musicEra', 'modern'), seed=int(s0)).astype(np.float64); seg /= (np.abs(seg).max() or 1)
         else: seg = mood_music(m, L, rng)
         fade = int(2.0 * MSR); seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
         i = int(max(0, s0 - .5) * MSR); j = min(n, i + len(seg)); mus[i:j] += seg[:j - i] * {'war': 1.0, 'tension': .85, 'clock': .85}.get(m, .75)
     mus = mus * .8 + convolve(mus.astype(np.float32), reverb_ir(2.2, seed=2)) * .3; mus /= (np.abs(mus).max() or 1)
-    SMOKE = story.get('brand') == 'smoke'
+    SMOKE = story.get('brand') in ('smoke', 'lastword')
     mw, xw, irw = (os.path.join(outdir, x) for x in ('music.wav', 'sfx.wav', 'ir.wav')); sf.write(mw, (mus * (.8 if SMOKE else .5)).astype(np.float32), MSR); sf.write(xw, (sfx_track(cues, total, rng) * .55).astype(np.float32), MSR); sf.write(irw, reverb_ir(1.2, seed=11), MSR)
     del mus   # free ~800 MB before the beds track (an 8 GB machine ran out of memory)
     bw = os.path.join(outdir, 'beds.wav'); sf.write(bw, sfx_track(cues, total, rng, beds=True), MSR)

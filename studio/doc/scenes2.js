@@ -331,7 +331,8 @@
   function shade2(hex, k) { const n = parseInt((hex || '#555555').slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255, m = v => Math.max(0, Math.min(255, Math.round(v + (k < 0 ? v * k : (255 - v) * k)))); return `rgb(${m(r)},${m(g)},${m(b)})` }
   G.SCENE_ACTOR = actor;
 
-  const PARTS = {
+  const PARTS = G.SCENE_PARTS = {   // scenes3.js (The Last Word) adds its own parts here
+
     sea: (c, W, H, u, p) => { const y = H * (p.y || .62), g = c.createLinearGradient(0, y, 0, H); g.addColorStop(0, p.col || '#33485a'); g.addColorStop(1, '#0d1720'); c.fillStyle = g; c.fillRect(-300, y, W + 600, H);
       c.strokeStyle = 'rgba(220,230,240,.13)'; c.lineWidth = 2; for (let i = 0; i < 60; i++) { const yy = y + Math.pow(rnd(i), 1.6) * (H - y), xx = (rnd(i + 1) * W + u * 10 * (1 + rnd(i + 2))) % (W + 200) - 100, w = 20 + (yy - y) * .3; c.beginPath(); c.moveTo(xx, yy); c.lineTo(xx + w, yy); c.stroke() } },
     land: (c, W, H, u, p) => { const y = H * (p.y || .66), cols = { grass: ['#5d6b3a', '#2c3418'], mud: ['#4b3a28', '#1e160e'], snow: ['#d9dde2', '#8a929a'], sand: ['#c9b48a', '#7d6a48'], street: ['#4a4540', '#1b1916'], floor: ['#3a2618', '#140c06'] }[p.kind || 'grass'];

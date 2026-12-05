@@ -176,6 +176,34 @@
     detective80s: { coat: '#a8d8d0', coat2: '#f4f0e6', trim: '#e8a0b8', hairStyle: 'short', hair: '#b88a4a' },
     reporter: { coat: '#7a3a3a', coat2: '#e8dccb', trim: '#a88a6a', hairStyle: 'flowing', hair: '#a0522d', female: 1, glasses: 1 },
     politician: { coat: '#2a2f3a', coat2: '#e9e2d0', trim: '#b3202a', hairStyle: 'short', hair: '#8a8478' },
+    // The Last Word, episode 1 (Leona Helmsley), 5 Dec 2026
+    leona_young: { coat: '#4a2a3a', coat2: '#efe4d2', trim: '#8a6a5a', hairStyle: 'flowing', hair: '#2a1a12', female: 1 },   // Lena Rosenthal, 1930s-40s
+    leona_queen: { coat: '#7a1424', coat2: '#f3e6d6', trim: '#c9a24a', hairStyle: 'flowing', hair: '#2a1a12', female: 1, hat: 'diadem', hatCol: '#c9a24a' },   // the tiara ads, 1980s
+    leona: { coat: '#1f2433', coat2: '#efe6d6', trim: '#c9a24a', hairStyle: 'flowing', hair: '#3a2418', female: 1 },   // the businesswoman, 1970s-80s
+    leona_old: { coat: '#2a2a36', coat2: '#efe6d6', trim: '#d8d0c0', hairStyle: 'flowing', hair: '#4a3428', female: 1, skin: '#eec4a0' },   // 2000s
+    harry: { coat: '#2a2f3a', coat2: '#e9e2d0', trim: '#7a7468', hairStyle: 'short', hair: '#c8c4bc', glasses: 1 },
+    jay: { coat: '#3a4a5a', coat2: '#e9e2d0', trim: '#8a8478', hairStyle: 'short', hair: '#4a3020' },
+    widow80s: { coat: '#5a4a6a', coat2: '#efe6d6', trim: '#8a7a8a', hairStyle: 'flowing', hair: '#6a4a30', female: 1 },
+    lawyer: { coat: '#22262e', coat2: '#f0f0ee', trim: '#7a1424', hairStyle: 'short', hair: '#5a5650', glasses: 1 },
+    prosecutor88: { coat: '#1e2230', coat2: '#eef0f2', trim: '#3a4a7a', hairStyle: 'short', hair: '#2a2420' },
+    housekeeper: { coat: '#3a3a44', coat2: '#f2f2f0', trim: '#9a9aa4', hairStyle: 'flowing', hair: '#4a3a30', female: 1 },
+    contractor: { coat: '#6a5a3a', coat2: '#d8d0c0', trim: '#3a3a3a', hairStyle: 'short', hair: '#3a2a20' },
+    jeweller: { coat: '#2a2a30', coat2: '#e9e2d0', trim: '#c9a24a', hairStyle: 'short', hair: '#8a8478', glasses: 1 },
+    judge_w: { coat: '#141414', coat2: '#f2f2f0', trim: '#2a2a2a', hairStyle: 'flowing', hair: '#a8a4a0', female: 1, glasses: 1 },
+    judge_m: { coat: '#141414', coat2: '#f2f2f0', trim: '#2a2a2a', hairStyle: 'short', hair: '#3a3a3a' },
+    hotel_manager: { coat: '#2a3a4a', coat2: '#f0eee8', trim: '#c9a24a', hairStyle: 'short', hair: '#3a2a20' },
+    grandson: { coat: '#2e3440', coat2: '#e9eef2', trim: '#5a6a7a', hairStyle: 'short', hair: '#5a3a24' },
+    grandson2: { coat: '#3a3a40', coat2: '#f0f0ee', trim: '#7a5a3a', hairStyle: 'short', hair: '#2a1c14' },
+    granddaughter: { coat: '#5a3a4a', coat2: '#f2ece4', trim: '#9a6a7a', hairStyle: 'flowing', hair: '#6a4024', female: 1 },
+    grandson_c: { coat: '#4a4a3a', coat2: '#ece6da', trim: '#7a7a5a', hairStyle: 'short', hair: '#4a2c1a' },
+    guard: { coat: '#1a1a1e', coat2: '#e9e9ee', trim: '#3a3a44', hairStyle: 'short', hair: '#1a1410' },
+    groomer: { coat: '#6a8aa0', coat2: '#f2f2f0', trim: '#4a6a80', hairStyle: 'flowing', hair: '#8a5a30', female: 1 },
+    trustee: { coat: '#23272f', coat2: '#f0f0ee', trim: '#4a5a6a', hairStyle: 'short', hair: '#6a6660' },
+    activist: { coat: '#3a5a3a', coat2: '#eef0e8', trim: '#c9a24a', hairStyle: 'flowing', hair: '#3a2a1a', female: 1 },
+    nurse_today: { coat: '#4a8aa0', coat2: '#f2f6f8', trim: '#2a6a80', hairStyle: 'flowing', hair: '#2a1c14', female: 1 },
+    scientist: { coat: '#f2f2f0', coat2: '#e0e6ea', trim: '#4a6a8a', hairStyle: 'short', hair: '#3a2a20', glasses: 1 },
+    newyorker80: { coat: '#5a4a3a', coat2: '#e9e2d0', trim: '#8a6a4a', hairStyle: 'short', hair: '#3a2a20' },
+    newyorker80w: { coat: '#7a4a4a', coat2: '#efe6d6', trim: '#a87a6a', hairStyle: 'flowing', hair: '#5a3424', female: 1 },
     tequesta: { coat: '#a0623a', coat2: '#c88a5a', hairStyle: 'long', hair: '#1c1a1a', skin: '#b87850', trim: '#e8c35a' },
     citizen80s: { coat: '#4a5a7a', coat2: '#e8e0d0', trim: '#6a6458', hairStyle: 'short', hair: '#2a1d12', skin: '#8a5a3a' },
     tommy: { coat: '#7a6a42', coat2: '#6a5a36', hat: 'brodie', hatCol: '#5e5a3a', trim: '#4a4028', hairStyle: 'short', hair: '#5a3b22' },   // British soldier, WW1 khaki
