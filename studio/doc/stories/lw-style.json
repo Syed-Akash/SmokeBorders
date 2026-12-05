@@ -1,0 +1,405 @@
+{
+ "id": "lw-style",
+ "brand": "lastword",
+ "balls": {},
+ "narrator": "am_michael",
+ "film": true,
+ "era": "1994",
+ "musicEra": "modern",
+ "title": "style test",
+ "places": {},
+ "intro": {
+  "mood": "uneasy",
+  "beats": [
+   {
+    "say": "Twelve million dollars. Left in trust. For the care of a small white dog named Trouble.",
+    "cam": {
+     "lon": -74,
+     "lat": 40.7,
+     "scale": 3000
+    },
+    "scene": {
+     "shot": "table",
+     "bg": "walnut",
+     "lamp": [
+      900,
+      500
+     ],
+     "items": [
+      {
+       "k": "paper",
+       "x": 1250,
+       "y": 1000,
+       "r": -0.04,
+       "w": 1150,
+       "lines": [
+        "[...]",
+        "I leave the sum of Twelve Million Dollars ($12,000,000) to the Trustees of the LEONA HELMSLEY JULY 2005 TRUST,",
+        "[...]"
+       ],
+       "hl": [
+        1
+       ],
+       "hlAt": 0.3,
+       "rate": 4
+      },
+      {
+       "k": "collar",
+       "x": 2420,
+       "y": 820,
+       "r": 0.3,
+       "s": 1.1,
+       "name": "TROUBLE"
+      },
+      {
+       "k": "pen",
+       "x": 2350,
+       "y": 1450,
+       "r": -0.4
+      },
+      {
+       "k": "glasses",
+       "x": 600,
+       "y": 1500,
+       "r": 0.2,
+       "s": 0.9
+      }
+     ],
+     "cam": [
+      [
+       1250,
+       1000,
+       1.9
+      ],
+      [
+       1900,
+       950,
+       1.3
+      ]
+     ],
+     "focus": [
+      1250,
+      1000
+     ],
+     "focus2": [
+      2420,
+      900
+     ],
+     "focusAt": 4.2,
+     "dof": 0.6
+    }
+   },
+   {
+    "say": "I have not made any provisions in this Will for my grandson Craig Panzirer or my granddaughter Meegan Panzirer for reasons which are known to them.",
+    "scene": {
+     "shot": "table",
+     "bg": "walnut",
+     "lamp": [
+      1500,
+      400
+     ],
+     "items": [
+      {
+       "k": "paper",
+       "x": 1600,
+       "y": 1050,
+       "r": 0.02,
+       "w": 1200,
+       "head": true,
+       "lines": [
+        "I, LEONA M. HELMSLEY, a resident of the State, City and County of New York, declare this to be my Last Will and Testament.",
+        "[...]",
+        "I have not made any provisions in this Will for my grandson CRAIG PANZIRER or my granddaughter MEEGAN PANZIRER for reasons which are known to them."
+       ],
+       "hl": [
+        2
+       ],
+       "hlAt": 0.3,
+       "rate": 2.6,
+       "stamp": "NOTHING",
+       "stampAt": 9,
+       "stampOn": 2
+      }
+     ],
+     "cam": [
+      [
+       1600,
+       950,
+       1.45
+      ],
+      [
+       1600,
+       1150,
+       2.0
+      ]
+     ],
+     "focus": [
+      1600,
+      1150
+     ],
+     "dof": 0.7
+    }
+   },
+   {
+    "say": "In 1988, the United States Attorney in Manhattan brought charges against the Helmsleys.",
+    "scene": {
+     "shot": "table",
+     "bg": "felt",
+     "lamp": [
+      1600,
+      300
+     ],
+     "night": true,
+     "items": [
+      {
+       "k": "photo",
+       "img": "leona",
+       "x": 1250,
+       "y": 880,
+       "r": -0.06,
+       "w": 900,
+       "cap": "21 April 1988"
+      },
+      {
+       "k": "paper",
+       "x": 2380,
+       "y": 1000,
+       "r": 0.05,
+       "w": 1100,
+       "font": "serif",
+       "title": "UNITED STATES v. HELMSLEY",
+       "lines": [
+        "Indictment, Southern District of New York, 1988",
+        "Charges (summary): conspiracy, tax evasion, false tax returns, mail fraud"
+       ],
+       "hl": [
+        1
+       ],
+       "hlAt": 1.5,
+       "rate": 3
+      },
+      {
+       "k": "gavel",
+       "x": 2400,
+       "y": 350,
+       "r": 0.4,
+       "s": 0.9
+      },
+      {
+       "k": "circle",
+       "x": 1250,
+       "y": 1400,
+       "rx": 260,
+       "ry": 80,
+       "at": 2.5
+      }
+     ],
+     "cam": [
+      [
+       1700,
+       900,
+       1.25
+      ],
+      [
+       1450,
+       880,
+       1.6
+      ]
+     ],
+     "focus": [
+      1250,
+      850
+     ],
+     "dof": 0.5,
+     "title": {
+      "text": "THE INDICTMENT",
+      "sub": "US Marshals booking photo, 21 April 1988",
+      "at": 0.8
+     }
+    }
+   },
+   {
+    "say": "Trouble's trust went from twelve million dollars down to two million.",
+    "scene": {
+     "shot": "table",
+     "bg": "walnut",
+     "lamp": [
+      600,
+      300
+     ],
+     "items": [
+      {
+       "k": "ledger",
+       "x": 1600,
+       "y": 900,
+       "r": -0.015,
+       "w": 1600,
+       "title": "THE SETTLEMENT, 2008",
+       "rows": [
+        {
+         "who": "Trouble's trust",
+         "note": "the will",
+         "amount": 12000000,
+         "at": 0.2,
+         "now": 2000000,
+         "nowAt": 2.6,
+         "hl": true
+        },
+        {
+         "who": "Craig",
+         "note": "the will: nothing",
+         "amount": 0,
+         "at": 0.6,
+         "now": 4000000,
+         "nowAt": 3.6
+        },
+        {
+         "who": "Meegan",
+         "note": "the will: nothing",
+         "amount": 0,
+         "at": 0.8,
+         "now": 2000000,
+         "nowAt": 4.2
+        }
+       ]
+      },
+      {
+       "k": "cash",
+       "x": 2750,
+       "y": 1450,
+       "r": 0.1,
+       "s": 0.8,
+       "n": 5
+      }
+     ],
+     "cam": [
+      [
+       1600,
+       900,
+       1.25
+      ],
+      [
+       1900,
+       800,
+       1.55
+      ]
+     ],
+     "focus": [
+      2000,
+      800
+     ],
+     "dof": 0.55
+    }
+   },
+   {
+    "say": "Leona Helmsley died on the twentieth of August, 2007, at Dunnellen Hall, the house in Greenwich.",
+    "scene": {
+     "shot": "table",
+     "bg": "leather",
+     "lamp": [
+      1700,
+      600
+     ],
+     "night": true,
+     "items": [
+      {
+       "k": "cal",
+       "x": 1550,
+       "y": 900,
+       "r": -0.05,
+       "day": 20,
+       "month": "August",
+       "year": 2007,
+       "wd": "Monday"
+      },
+      {
+       "k": "rose",
+       "x": 2350,
+       "y": 1250,
+       "r": -0.3
+      },
+      {
+       "k": "candle",
+       "x": 800,
+       "y": 800
+      }
+     ],
+     "cam": [
+      [
+       1550,
+       950,
+       1.6
+      ],
+      [
+       1550,
+       900,
+       2.1
+      ]
+     ],
+     "focus": [
+      1550,
+      900
+     ],
+     "dof": 0.75
+    }
+   },
+   {
+    "say": "There's a register kept inside the mausoleum. You come, you sign it.",
+    "scene": {
+     "shot": "table",
+     "bg": "marble",
+     "lamp": [
+      1600,
+      300
+     ],
+     "items": [
+      {
+       "k": "book",
+       "x": 1600,
+       "y": 950,
+       "r": 0.01,
+       "w": 1900,
+       "title": "VISITORS",
+       "rows": [
+        "  Aug 2008     David Panzirer",
+        "  Sep 2008     Walter Panzirer"
+       ],
+       "at": 1.2
+      },
+      {
+       "k": "pen",
+       "x": 2450,
+       "y": 1450,
+       "r": -0.6
+      }
+     ],
+     "cam": [
+      [
+       1600,
+       900,
+       1.3
+      ],
+      [
+       1300,
+       800,
+       1.7
+      ]
+     ],
+     "focus": [
+      1100,
+      800
+     ],
+     "dof": 0.6
+    }
+   }
+  ]
+ },
+ "chapters": [],
+ "sources": [],
+ "photosFrom": "lw-helmsley",
+ "outro": {
+  "text": "Test.",
+  "question": "Test?",
+  "next": "X"
+ }
+}

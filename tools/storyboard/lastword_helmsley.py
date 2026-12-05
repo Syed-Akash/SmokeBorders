@@ -688,7 +688,7 @@ SRC = [
 ]
 
 story = {
- "id": "lw-helmsley", "brand": "lastword", "balls": {}, "narrator": "am_michael", "narratorSpeed": 0.97, "film": True, "era": "1994", "musicEra": "modern",
+ "id": "lw-helmsley", "brand": "lastword", "balls": {}, "narrator": "am_michael", "narratorSpeed": 0.97, "narratorRef": "tts/ref-lw-ryan.wav", "film": True, "era": "1994", "musicEra": "modern",
  "title": "She Left $12 Million to Her Dog. Then the Real Fight Began.",
  "hook": "In 2005 Leona Helmsley signed a will that left $12 million to her dog, Trouble, and nothing to two of her grandchildren. The dog got the headlines. The billions went somewhere else.",
  "about": "We read the will of Leona Helmsley, the hotel queen of New York, line by line: the mausoleum to be acid washed once a year, the grandsons who must visit their father's grave and sign a register, the $12 million for her Maltese, Trouble, and the two grandchildren cut out 'for reasons which are known to them'. Then we follow the money: the threats against the dog, the 2008 settlement, the budget for a guard, the mission statement about dogs, the court ruling that gave the trustees 'sole discretion', and where billions of dollars actually went.",
@@ -727,6 +727,7 @@ story = {
  "portraits": {"leona": "File:Leona Helmsley.jpg"},
  "sources": SRC,
 }
+for c in [story['intro']] + story['chapters']: c['beats'] = [b for b in c['beats'] if 'talk' not in b]
 json.dump(story, open(OUT, 'w'), indent=1, ensure_ascii=False)
 allb = [b for c in [story['intro']] + ch for b in c['beats']]
 w = sum(len(b.get('say', '').split()) for b in allb); t = sum(1 for b in allb if 'talk' in b)

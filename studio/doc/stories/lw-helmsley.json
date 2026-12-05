@@ -4,6 +4,7 @@
  "balls": {},
  "narrator": "am_michael",
  "narratorSpeed": 0.97,
+ "narratorRef": "tts/ref-lw-ryan.wav",
  "film": true,
  "era": "1994",
  "musicEra": "modern",
@@ -535,44 +536,6 @@
         }
        ],
        "depth": 0.88
-      }
-     ]
-    }
-   },
-   {
-    "talk": [
-     {
-      "who": "REP1",
-      "text": "Twelve million. To the dog.",
-      "mood": "shock"
-     },
-     {
-      "who": "REP2",
-      "text": "Put it on the front page.",
-      "mood": "smug"
-     }
-    ],
-    "bg": {
-     "shot": "set",
-     "time": "night",
-     "parts": [
-      {
-       "type": "room",
-       "flag": null,
-       "window": 0.2,
-       "night": true,
-       "depth": 0.3,
-       "seed": 714,
-       "wall": "#3a4048"
-      },
-      {
-       "type": "table",
-       "lamp": 1,
-       "candles": 0,
-       "papers": 6,
-       "w": 900,
-       "depth": 0.6,
-       "seed": 715
       }
      ]
     }
@@ -2646,44 +2609,6 @@
      }
     },
     {
-     "talk": [
-      {
-       "who": "CLERK1",
-       "text": "She's coming down.",
-       "mood": "shock"
-      },
-      {
-       "who": "CLERK2",
-       "text": "Straighten the flowers. All of them.",
-       "mood": "shock"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "day",
-      "parts": [
-       {
-        "type": "room",
-        "flag": null,
-        "window": 0.5,
-        "night": false,
-        "depth": 0.3,
-        "seed": 771,
-        "wall": "#6a5a4a"
-       },
-       {
-        "type": "table",
-        "lamp": 1,
-        "candles": 0,
-        "papers": 0,
-        "w": 900,
-        "depth": 0.6,
-        "seed": 772
-       }
-      ]
-     }
-    },
-    {
      "say": "The press gave her a nickname that stuck harder than the one in the ads.",
      "scene": {
       "shot": "set",
@@ -3612,44 +3537,6 @@
      }
     },
     {
-     "talk": [
-      {
-       "who": "BUILDER",
-       "text": "Who's paying for the dance floor?",
-       "mood": "angry"
-      },
-      {
-       "who": "BUILDER2",
-       "text": "Says here... the hotel.",
-       "mood": "shock"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "day",
-      "parts": [
-       {
-        "type": "room",
-        "flag": null,
-        "window": 0.35,
-        "night": false,
-        "depth": 0.3,
-        "seed": 796,
-        "wall": "#5a4a3a"
-       },
-       {
-        "type": "table",
-        "lamp": 1,
-        "candles": 0,
-        "papers": 3,
-        "w": 900,
-        "depth": 0.6,
-        "seed": 797
-       }
-      ]
-     }
-    },
-    {
      "say": "When the contractors sued over money they said they were owed, they also revealed something worse.",
      "scene": {
       "shot": "set",
@@ -3754,44 +3641,6 @@
       }
      ],
      "date": "1985"
-    },
-    {
-     "talk": [
-      {
-       "who": "EDITOR",
-       "text": "Who sent these?",
-       "mood": "shock"
-      },
-      {
-       "who": "REPORTER",
-       "text": "No name. Just invoices. Hundreds of them.",
-       "mood": "smug"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "night",
-      "parts": [
-       {
-        "type": "room",
-        "flag": null,
-        "window": 0.2,
-        "night": true,
-        "depth": 0.3,
-        "seed": 801,
-        "wall": "#3a4048"
-       },
-       {
-        "type": "table",
-        "lamp": 1,
-        "candles": 0,
-        "papers": 6,
-        "w": 900,
-        "depth": 0.6,
-        "seed": 802
-       }
-      ]
-     }
     },
     {
      "say": "You can probably guess what happens when a tabloid gets that kind of envelope.",
@@ -3956,44 +3805,6 @@
        }
       }
      ]
-    },
-    {
-     "talk": [
-      {
-       "who": "JEWELLER",
-       "text": "It's only four dollars, Mrs. Helmsley.",
-       "mood": "shock"
-      },
-      {
-       "who": "LEONA",
-       "text": "That's how the rich get richer.",
-       "mood": "smug"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "day",
-      "parts": [
-       {
-        "type": "room",
-        "flag": null,
-        "window": 0.35,
-        "night": false,
-        "depth": 0.3,
-        "seed": 809,
-        "wall": "#2a2a30"
-       },
-       {
-        "type": "table",
-        "lamp": 1,
-        "candles": 0,
-        "papers": 0,
-        "w": 900,
-        "depth": 0.6,
-        "seed": 810
-       }
-      ]
-     }
     },
     {
      "say": "And her explanation, as the paper reported it, was this: \"That's how the rich get richer.\"",
@@ -4272,33 +4083,6 @@
      ]
     },
     {
-     "talk": [
-      {
-       "who": "PROS",
-       "text": "What did Mrs. Helmsley tell you?",
-       "mood": "grim"
-      },
-      {
-       "who": "BAUM",
-       "text": "She said, \"We don't pay taxes. Only the little people pay taxes.\"",
-       "mood": "grim"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "day",
-      "parts": [
-       {
-        "type": "courtroom",
-        "view": "witness",
-        "jury": false,
-        "depth": 0.3,
-        "seed": 818
-       }
-      ]
-     }
-    },
-    {
      "say": "\"We don't pay taxes. Only the little people pay taxes.\"",
      "scene": {
       "shot": "quote",
@@ -4410,28 +4194,6 @@
       "place": "THE VERDICT",
       "date": "US District Court, Manhattan",
       "size": 170
-     }
-    },
-    {
-     "talk": [
-      {
-       "who": "FOREMAN",
-       "text": "Guilty.",
-       "mood": "grim"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "day",
-      "parts": [
-       {
-        "type": "courtroom",
-        "view": "jury",
-        "jury": true,
-        "depth": 0.3,
-        "seed": 822
-       }
-      ]
      }
     },
     {
@@ -6723,30 +6485,6 @@
      }
     },
     {
-     "talk": [
-      {
-       "who": "ANCHOR",
-       "text": "And tonight, the richest dog in New York.",
-       "mood": "happy"
-      },
-      {
-       "who": "ANCHOR2",
-       "text": "Twelve million dollars. I'm in the wrong line of work.",
-       "mood": "smug"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "night",
-      "parts": [
-       {
-        "type": "tv",
-        "depth": 0.4
-       }
-      ]
-     }
-    },
-    {
      "say": "For a woman whose public reputation was already \"Queen of Mean,\" it was almost too perfect.",
      "scene": {
       "shot": "quote",
@@ -7077,68 +6815,6 @@
      }
     },
     {
-     "talk": [
-      {
-       "who": "CEM",
-       "text": "State law. No animals buried among people.",
-       "mood": "grim"
-      },
-      {
-       "who": "CEM2",
-       "text": "Not even that one?",
-       "mood": "shock"
-      },
-      {
-       "who": "CEM",
-       "text": "Not even that one.",
-       "mood": "grim"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "day",
-      "parts": [
-       {
-        "type": "hills",
-        "y": 0.58,
-        "n": 3,
-        "seed": 891,
-        "depth": 0.15
-       },
-       {
-        "type": "forest",
-        "y": 0.64,
-        "n": 30,
-        "seed": 892,
-        "h": 200,
-        "depth": 0.4
-       },
-       {
-        "type": "graves",
-        "rows": 2,
-        "n": 7,
-        "y": 0.86,
-        "col": "#a8a294",
-        "depth": 0.75
-       },
-       {
-        "type": "mausoleum",
-        "x": 0.5,
-        "y": 0.82,
-        "s": 0.62,
-        "glow": false,
-        "depth": 0.5
-       },
-       {
-        "type": "land",
-        "kind": "grass",
-        "y": 0.84,
-        "depth": 0.6
-       }
-      ]
-     }
-    },
-    {
      "say": "Trouble could not go into the mausoleum. Not ever.",
      "scene": {
       "shot": "will",
@@ -7223,36 +6899,6 @@
        }
       }
      ]
-    },
-    {
-     "talk": [
-      {
-       "who": "STEWARD",
-       "text": "One passenger today. Seven pounds. Window seat.",
-       "mood": "smug"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "day",
-      "parts": [
-       {
-        "type": "sea",
-        "y": 0.84,
-        "depth": 0.2
-       },
-       {
-        "type": "bizjet",
-        "x0": -0.15,
-        "x1": 1.15,
-        "y": 0.38,
-        "s": 0.8,
-        "dur": 9,
-        "climb": 0.05,
-        "depth": 0.5
-       }
-      ]
-     }
     },
     {
      "say": "where the general manager, a man named Carl Lekic, became her guardian.",
@@ -7739,44 +7385,6 @@
          }
         ],
         "depth": 0.88
-       }
-      ]
-     }
-    },
-    {
-     "talk": [
-      {
-       "who": "LEKIC",
-       "text": "Grooming. Food. The vet. And a guard.",
-       "mood": "grim"
-      },
-      {
-       "who": "CLERK",
-       "text": "A guard. For the dog.",
-       "mood": "shock"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "day",
-      "parts": [
-       {
-        "type": "room",
-        "flag": null,
-        "window": 0.6,
-        "night": false,
-        "depth": 0.3,
-        "seed": 905,
-        "wall": "#6a7a80"
-       },
-       {
-        "type": "table",
-        "lamp": 1,
-        "candles": 0,
-        "papers": 3,
-        "w": 900,
-        "depth": 0.6,
-        "seed": 906
        }
       ]
      }
@@ -8584,33 +8192,6 @@
          }
         ],
         "depth": 0.88
-       }
-      ]
-     }
-    },
-    {
-     "talk": [
-      {
-       "who": "ACT",
-       "text": "She told you what she wanted. In writing.",
-       "mood": "angry"
-      },
-      {
-       "who": "TRUSTEE",
-       "text": "The court says it's our call.",
-       "mood": "grim"
-      }
-     ],
-     "bg": {
-      "shot": "set",
-      "time": "day",
-      "parts": [
-       {
-        "type": "courtroom",
-        "view": "gallery",
-        "jury": false,
-        "depth": 0.3,
-        "seed": 922
        }
       ]
      }

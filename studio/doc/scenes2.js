@@ -17,6 +17,7 @@
       if (e.shot === 'photo' && e.img) { want.add(`photos/${story}/${e.img}.jpg`); want.add(`photos/${story}/${e.img}-fg.png`) }
       for (const p of (e.people || [])) if (p.photo) want.add(`photos/${story}/${p.photo}-fg.png`)
       for (const part of (e.parts || [])) for (const q of (part.list || [])) if (q.photo) want.add(`photos/${story}/${q.photo}-fg.png`)   // photo cut-outs standing in a set
+      for (const it of (e.items || [])) if (it.img) want.add(`photos/${story}/${it.img}.jpg`)   // prints lying on the table (The Last Word)
     }
     await Promise.all([...want].map(src => new Promise(ok => { const im = new Image(); im.onload = () => { IMG[src] = im; ok() }; im.onerror = () => ok(); im.src = src })));
   };
