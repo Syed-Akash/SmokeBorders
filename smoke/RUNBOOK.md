@@ -31,6 +31,7 @@ Standing rules, never broken:
 3. Post queued first comments: `YT_CHANNEL=smoke python3 studio/upload.py --comments`.
 
 ## 1. WRITE an episode
+0. **Strategy reset (owner, 5 Dec 2026): read STYLE.md section 0 first.** Before writing, search YouTube (NexLev youtube_search or WebSearch) for the topic and the plan's angle; if a video on the same angle from the last 3 months has >10K views or >5 uploads in the last month use it, pick the next topic in plan.json and tell the owner. Copy the plan's `question` into the story (`"question"` and the outro's `question`), pick 1-2 `keySources`, and title it from the plan's `titleIdeas` (no "Minute by Minute", no "N Days").
 1. Research the story (WebSearch, then open the pages you take facts from: encyclopedias, museums, national archives, universities, Battlefields.org-type sites). At least one opened source per number and date. If unsure, leave it out or say "historians still argue".
 2. Pick the two sides (countries as countryballs, plus real people for the human story when the record allows; invented composites only if the narration says they are composites).
 3. Write `studio/doc/stories/<id>.json` by `smoke/STYLE.md` and the format in `studio/doc/DOC-FORMAT.md`, with `"brand": "smoke"`, `"narrator": "bm_george"` and `voices` for every side that talks.

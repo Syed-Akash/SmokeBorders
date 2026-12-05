@@ -2,6 +2,34 @@
 
 Every episode has two audiences at once: people **listening** with the screen off (phone in a pocket, a second tab, a commute) and people **watching**. A listener must never miss anything, and a watcher must never get bored. Each rule below serves one or both. The weekly review (RUNBOOK step 6) edits this file when the numbers show something better, and logs why in LEARNINGS.md.
 
+## 0. Strategy reset (owner, 5 Dec 2026): this section wins over anything below that disagrees
+After three weeks every long episode sat at 0 impressions and Shorts stalled at 50-200 views. Owner: the niche is too crowded,
+everyone uses the same titles; find topics nobody is making, push engagement and debate.
+- **What the 5 Dec search showed.** The "weird little wars" list (Stray Dog War, Kettle War, Toledo War, Indian Stream, Chamizal...)
+  now gets a new faceless upload almost every day, nearly all at 0-50 views. Obscure is not enough when 20 channels pick the same
+  Wikipedia list. What still pulls views: border stories with two big audiences who each feel the story is theirs, told as a
+  debate. Junagadh 1947 has videos at 2.5M, 454K and 134K; "Why did Oman offer Gwadar to India?" did 106K in four months;
+  BBC Urdu's Gwadar video 593K. Comments come from both sides.
+- **Topic rule.** Pick a story that (1) has two sides with large audiences today (India/Pakistan/Bangladesh, Arab states/Iran,
+  Latin American neighbours, Balkan neighbours...), (2) carries a real historical argument viewers still have ("who was right?",
+  "was it stolen or sold?", "did someone change the line?"), (3) has a hidden person almost nobody names, and (4) is NOT on the
+  "weird wars" lists. Before WRITE, search YouTube for the topic and the angle: skip it if a video on the same angle from the
+  last 3 months has more than 10K views, or if more than 5 uploads in the last month use it.
+- **Fair, never inflammatory.** Both sides' case told in their own best words, with the record deciding facts, and the viewer left
+  to judge the argument. No current wars and no live military stand-offs (Kashmir LoC, Sir Creek, Iran-Gulf islands, Durand Line
+  clashes): the line is history that's settled on the ground, even if people still argue about it.
+- **Titles (replace the A/B formulas of 12 Nov; never "Minute by Minute" or "The N Days That Made X" again).** A short claim or
+  question that starts the argument, with both names in it: "Pakistan Bought This City. India Said No First.", "The Nawab Who Chose
+  Pakistan", "Did Mountbatten Move the Border?". Under 60 characters, the place/country in the first 4 words, one CAPS word at
+  most, no "explained", no "minute by minute", no "in N minutes", no "ENTIRE". Test & Compare: three different claims (not three
+  formats of one), each with its own thumbnail template.
+- **Description: one or two sources only** (the strongest: a book, an archive, a court award), as "📚 Main sources: ...". The full
+  list stays in the story's `sources` and in smoke/sources/<id>.md; it is not posted.
+- **Pinned comment = a question that makes people answer.** Two sides, one line, easy to reply: "Who had the better claim to
+  Junagadh: the Nawab or the people? 🇵🇰 or 🇮🇳, and why? 👇". Stored as the story's `question`. Never a source list, never
+  "spot a mistake". The narrator asks the same question at the end of the video.
+- **Shorts** stay "Do you know" (two per episode) and end on the same question, spoken and in the pinned comment.
+
 ## 1. The story engine (both audiences)
 - **Two sides, always.** Every episode has two sides with real faces (Benjamin vs William Franklin, Rome vs Carthage). Chapters switch sides. The viewer should be unsure who to root for at least twice.
 - **Intention + obstacle.** Every chapter opens with what someone wants and what stands in the way.
@@ -144,11 +172,11 @@ Every episode on the new channel (@SmokeAndBorders) is edited like the approved 
   - **circled**: the famous figure big on the left, the hidden person small on the right inside a red circle with an arrow from the hook ("HE ALMOST DID IT").
   - **dossier**: the hidden person's real photo pinned like a polaroid, stamped "UNTOLD STORY", with a caption (name, year), and the two-line hook on the left.
   - All three are always in the dark style: `"scene": "relief"` (the country red on the map), `"dread": 1` (fire grade, embers, fire-lit real photos), grave crosses only when the story has deaths (`"graves": 0` otherwise, e.g. the Pig War). Real photos only (`smoke/portrait.py`), never cartoon characters. Red eyes (`eyes`) only on a villain the story itself treats as one. One yellow word (`hi`). No blood, wounds or bodies (YouTube removes or age-restricts them).
-  - **Test & Compare (Title and thumbnail):** A = spotlight + "How X Happened — Minute by Minute", B = circled + "The N Days That Made X", C = dossier + A's title. Record the winner in LEARNINGS.md.
+  - **Test & Compare (Title and thumbnail):** (5 Dec 2026: see section 0) three different title claims, one per template. Record the winner in LEARNINGS.md.
   - **Text never covers a person.** thumb2.html shrinks any person that touches text until nothing overlaps; make_thumb_sb.py prints a WARNING if it can't. On a warning, shorten the hook; never upload a thumbnail with a face behind words.
   - Retired (never use again): atlas, atlassplit, versus, mapperson, the plain dread layout, the v1 split, and cartoon characters on thumbnails. The code stays only so old thumbnails can be re-rendered.
 
-## 4b. Titles (researched 7 Nov 2026: competitor outliers + 1of10 study of 300,000 videos)
+## 4b. Titles (SUPERSEDED by section 0 on 5 Dec 2026; kept for the research notes) (researched 7 Nov 2026: competitor outliers + 1of10 study of 300,000 videos)
 - **What wins in our niche is a plain, big promise, not a riddle.** Current outliers: "The ENTIRE History of WW2 Explained" (2.1M, 4x that channel's median), "2000 Years of Israel History in 35 Minutes" (1.4M, 2.3x), "1500 Years of Russian History in 27 Minutes" (1.2M), "WW2 - OverSimplified (Part 1)" (105M). None of the outliers is a question.
 - **Patterns that work:** "The ENTIRE History of X (Explained)", "N Years of X History in M Minutes", "X vs Y: The ENTIRE War", "Your Life as… / POV: You're…", "How X Became Y".
 - **Short.** Five-word titles get the most engagement; past 6 words it drops and 10+ words underperform. Titles of 30 characters or fewer averaged about 60% more views. Keep the topic in the first 4–5 words and the whole title under about 60 characters, so it isn't cut on phones.

@@ -43,8 +43,12 @@ plain words, keep it short, and send previews (frames, contact sheets, short cli
 - **In sync, never repeated (owner, 15 Nov 2026, STYLE.md 2e):** each shot shows what the words say, cut on the word; every
   person cast with a fitting `preset` (no wigs after 1800); no picture more than twice (the FILM CHECK fails on repeats and uncast
   people); every spoken number/money/year/name pops up automatically (`kinetic`); review `studio/storysheet.py <id>` sheets before rendering. Length 25-45 minutes and thumbnails stay the three templates (owner kept those).
-- **Titles (owner, 12 Nov 2026): only two formulas.** A = "How X Happened — Minute by Minute"; B = "The N Days That Made
-  X" (Days → Hours/Years when that is the real span; N stated in the script and sourced). Never Ziro's "in N Minutes".
+- **Strategy reset (owner, 5 Dec 2026; STYLE.md section 0 wins over older rules).** Long videos sat at 0 impressions, Shorts
+  stall at 50-200: the "weird little wars" lists are flooded by new faceless channels. Topics now: two sides with big audiences
+  today (mostly South Asia: Gwadar, Junagadh, Ferozepur 1947, Rann of Kutch 1968, Teen Bigha, the enclaves), a real argument
+  people still have, a hidden person, checked against YouTube before WRITE. Titles are a short claim or question with both
+  names (no more "Minute by Minute" / "The N Days That Made X"). Description carries only 1-2 sources; the pinned comment is the
+  story's debate `question` (never a source list). Still fair to both sides, no current wars or live stand-offs.
 - **Thumbnails (owner, 12 Nov 2026): only three templates**, always in the dark style over a burning relief map with
   real photos (`smoke/thumb2.html`, `smoke/make_thumb_sb.py`): A = spotlight ("13 MINUTES / TOO LATE"), B = circled
   ("HE ALMOST DID IT"), C = dossier ("UNTOLD STORY" polaroid). Red topic bar with place and date, a 1–3 word hook with one
@@ -146,6 +150,10 @@ take two runs.
 - **5 Dec 2026 run:** Cuban Missile Crisis rendered at 31.4 min (Turbo; one --resume after the 2-hour background limit, as with Berlin Wall);
   FILM CHECK 98% scenes, a cut every 5.7 s. Both "Do you know" Shorts rendered (53 s / 45 s) and cut. Kit sent for 9/10/11 Dec. Token still expired.
   Next: Shortest War (WRITE), then Mongols.
+- **5 Dec 2026 (owner):** strategy reset (see "What a video is"). Shortest War and Mongols dropped (crowded); new slate in plan.json from
+  12 Dec: sb-gwadar, sb-junagadh, sb-ferozepur, sb-rann-kutch, sb-teen-bigha, sb-enclaves, each with `angle`, `question` and `titleIdeas`.
+  make_meta.py now writes "📚 Main sources" (1-2, from `keySources` or the first two) and pins the `question`. Berlin Wall (6 Dec) and
+  Cuban Missile (9 Dec) kits were already sent; the owner decides whether to post them.
 - Trial review on 5 Dec 2026.
 
 ## Map of the repo
