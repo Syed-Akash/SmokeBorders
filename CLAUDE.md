@@ -143,6 +143,9 @@ take two runs.
 - **4 Dec 2026 run:** nothing due (Cuban Missile was 5.5 days out). sbplan's render window widened from 4.5 to 5 days: the 8:30 PKT run
   lands ~4.52 days before a 16:00 UTC publish, so the 5 Dec run would have skipped the render. RENDER sb-cuban-missile is due on the
   5 Dec run. Token still expired (comments blocked); five kits still need their video IDs.
+- **5 Dec 2026 run:** Cuban Missile Crisis rendered at 31.4 min (Turbo; one --resume after the 2-hour background limit, as with Berlin Wall);
+  FILM CHECK 98% scenes, a cut every 5.7 s. Both "Do you know" Shorts rendered (53 s / 45 s) and cut. Kit sent for 9/10/11 Dec. Token still expired.
+  Next: Shortest War (WRITE), then Mongols.
 - Trial review on 5 Dec 2026.
 
 ## Map of the repo
