@@ -69,13 +69,56 @@ def compose(mood, dur, era, rng):
             if b % 2 == 0: ev.append((t0 + beat * 3, harp, root + 24 + q[1], 30, beat))
     return [e for e in ev if e[0] < dur + 2], chans
 
-def render(mood, dur, era='modern', seed=0):
+
+# ---------- The Last Word (owner, 7 Dec 2026: its music must not sound like Smoke & Borders) ----------
+# A quiet chamber score: felt-soft solo piano carrying one recurring motif, a cello line, a faint string bed, a rare celesta.
+# A minor / F major colours with sevenths and ninths, slower tempos, no drums, no brass. Piano stays low and soft under the voice.
+CH_PROG = {'uneasy': [(57, [0, 3, 7, 14]), (53, [0, 4, 7, 11]), (48, [0, 4, 7, 14]), (52, [0, 5, 7, 10])],
+           'tension': [(57, [0, 3, 7, 10]), (57, [0, 3, 7, 10]), (53, [0, 4, 7, 11]), (52, [0, 4, 7, 10])],
+           'clock': [(57, [0, 3, 7, 14]), (55, [0, 4, 7, 14]), (53, [0, 4, 7, 11]), (52, [0, 5, 7, 10])],
+           'grief': [(57, [0, 3, 7, 14]), (50, [0, 3, 7, 10]), (53, [0, 4, 7, 11]), (52, [0, 5, 7, 10])],
+           'hope': [(53, [0, 4, 7, 14]), (48, [0, 4, 7, 11]), (57, [0, 3, 7, 10]), (55, [0, 5, 7, 14])],
+           'war': [(57, [0, 3, 7, 10]), (53, [0, 4, 7, 11]), (55, [0, 4, 7, 10]), (52, [0, 4, 7, 10])]}
+CH_TEMPO = {'uneasy': 60, 'tension': 72, 'clock': 76, 'grief': 52, 'hope': 64, 'war': 72}
+MOTIF = [(0, 12), (1, 7), (1.5, 3), (2, 14), (3, 7)]   # beat, interval above the chord root: the channel's little theme
+
+def compose_chamber(mood, dur, rng):
+    mood = {'sad': 'grief'}.get(mood, mood); mood = mood if mood in CH_TEMPO else 'uneasy'
+    beat = 60 / CH_TEMPO[mood]; bar = beat * 4; prog = CH_PROG[mood]; ev = []
+    chans = {0: GM['slow_strings'], 1: GM['cello'], 2: GM['piano'], 3: GM['celesta'], 4: GM['contrabass']}
+    nb = int(dur / bar) + 2
+    for b in range(nb):
+        t0 = b * bar; root, q = prog[b % len(prog)]
+        for iv in q[:3]: ev.append((t0, 0, root - 12 + iv + (12 if iv else 0), 26, bar * 1.03))       # faint string bed
+        ev.append((t0, 4, root - 24, 34, bar))                                                          # low bass pedal
+        if mood == 'uneasy':
+            if b % 2 == 0: [ev.append((t0 + bt * beat, 2, root + iv, 40 + rng.integers(-4, 5), beat * 2.2)) for bt, iv in MOTIF]
+            else: ev.append((t0 + beat * 2, 2, root + q[-1], 30, beat * 2))
+            if b % 4 == 3: ev.append((t0 + beat, 1, root - 12 + q[1], 40, bar * 1.6))
+        elif mood == 'tension':
+            for k in range(8): ev.append((t0 + k * beat / 2, 2, root - 12 + (12 if k % 2 else 0), 34 if k % 2 else 42, beat * .45))
+            ev.append((t0, 1, root - 12, 44, bar))
+            if b % 4 == 2: ev.append((t0 + beat * 2, 3, root + 24 + q[1], 26, beat * 2))
+        elif mood == 'clock':
+            for k in range(4): ev.append((t0 + k * beat, 2, root + 19, 30, beat * .3))
+            if b % 2 == 0: [ev.append((t0 + bt * beat, 2, root + iv - 12, 36, beat * 1.8)) for bt, iv in MOTIF[:3]]
+        elif mood == 'grief':
+            for iv in q[:3]: ev.append((t0, 2, root + iv, 32, bar))
+            if b % 2 == 0:
+                for i, n in enumerate([root + q[2], root + q[1], root + q[1] - 2, root]): ev.append((t0 + i * beat, 1, n - 12, 44, beat * 1.1))
+        elif mood in ('hope', 'war'):
+            for k in range(8): ev.append((t0 + k * beat / 2, 2, root + [0, 7, 12, 16 if 4 in q else 15][k % 4], 30, beat * 1.2))
+            if b % 2 == 1: ev.append((t0, 1, root - 12 + q[2], 40, bar * 1.5))
+            if b % 4 == 0: ev.append((t0 + beat * 3, 3, root + 24 + q[1], 22, beat * 2))
+    return [e for e in ev if e[0] < dur + 2], chans
+
+def render(mood, dur, era='modern', seed=0, style='orchestral'):
     import fluidsynth
-    rng = np.random.default_rng(seed); ev, chans = compose(mood, dur, era, rng)
+    rng = np.random.default_rng(seed); ev, chans = compose_chamber(mood, dur, rng) if style == 'chamber' else compose(mood, dur, era, rng)
     fs = fluidsynth.Synth(samplerate=float(SR), gain=0.5); sfid = fs.sfload(SF)
     for c, p in chans.items(): fs.program_select(c, sfid, 0, p)
     fs.program_select(9, sfid, 128, 48 if era == '1700s' else 0)   # orchestral drum kit
-    try: fs.set_reverb(0.85, 0.35, 0.95, 0.75)
+    try: fs.set_reverb(0.95, 0.5, 1.0, 0.85) if style == 'chamber' else fs.set_reverb(0.85, 0.35, 0.95, 0.75)
     except Exception: pass
     offs = [(t + L, 0, c, n) for t, c, n, v, L in ev]; ons = [(t, 1, c, n, v) for t, c, n, v, L in ev]
     q = sorted([(e[0], e[1], e) for e in ons + offs], key=lambda x: (x[0], x[1])); out = []; now = 0.0
@@ -91,4 +134,4 @@ def render(mood, dur, era='modern', seed=0):
 
 if __name__ == '__main__':
     import soundfile as sf
-    a = render(sys.argv[1], float(sys.argv[2]), sys.argv[3] if len(sys.argv) > 3 else 'modern'); sf.write('out.wav', a / (np.abs(a).max() or 1) * .8, SR); print('out.wav', len(a) / SR)
+    a = render(sys.argv[1], float(sys.argv[2]), sys.argv[3] if len(sys.argv) > 3 else 'modern', style=os.environ.get('SCORE_STYLE', 'orchestral')); sf.write('out.wav', a / (np.abs(a).max() or 1) * .8, SR); print('out.wav', len(a) / SR)

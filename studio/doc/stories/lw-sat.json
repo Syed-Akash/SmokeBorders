@@ -1,0 +1,435 @@
+{
+ "id": "lw-sat",
+ "brand": "lastword",
+ "balls": {},
+ "narrator": "am_michael",
+ "narratorRef": "tts/ref-eric.wav",
+ "film": false,
+ "demo": true,
+ "era": "1994",
+ "musicEra": "modern",
+ "title": "map style test",
+ "places": {},
+ "intro": {
+  "mood": "tension",
+  "beats": [
+   {
+    "say": "Did you know a hotel queen once left twelve million dollars to her dog?",
+    "cam": {
+     "lon": -74,
+     "lat": 40.7,
+     "scale": 3000
+    },
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -60,
+       34,
+       95
+      ],
+      [
+       -74.2,
+       40.6,
+       5
+      ]
+     ],
+     "cloudIn": true,
+     "hi": [
+      {
+       "name": "United States",
+       "flag": "US",
+       "at": 0.9,
+       "fade": 2.4
+      }
+     ],
+     "dim": true,
+     "props": [
+      {
+       "k": "tiara",
+       "lon": -73.97,
+       "lat": 40.76,
+       "s": 0.6,
+       "at": 3.0
+      },
+      {
+       "k": "collar",
+       "lon": -72.9,
+       "lat": 40.3,
+       "s": 0.45,
+       "at": 3.6,
+       "name": "TROUBLE"
+      }
+     ],
+     "tags": [
+      {
+       "lon": -73.97,
+       "lat": 41.25,
+       "text": "NEW YORK",
+       "at": 3.0
+      }
+     ]
+    }
+   },
+   {
+    "say": "Her name was Leona Helmsley.",
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -74.0,
+       40.7,
+       4.2
+      ],
+      [
+       -73.95,
+       40.75,
+       3.4
+      ]
+     ],
+     "figs": [
+      {
+       "img": "leona",
+       "lon": -73.97,
+       "lat": 40.62,
+       "h": 360,
+       "at": 0.2,
+       "label": "LEONA HELMSLEY"
+      }
+     ]
+    }
+   },
+   {
+    "say": "New York called her the Queen of Mean.",
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -73.9,
+       40.8,
+       3.6
+      ],
+      [
+       -74.1,
+       40.7,
+       3.0
+      ]
+     ],
+     "figs": [
+      {
+       "img": "leona",
+       "lon": -73.97,
+       "lat": 40.62,
+       "h": 380
+      }
+     ],
+     "props": [
+      {
+       "k": "tiara",
+       "lon": -73.3,
+       "lat": 40.7,
+       "s": 0.5,
+       "at": 0.4
+      }
+     ],
+     "tags": [
+      {
+       "x": 0.5,
+       "y": 0.18,
+       "text": "QUEEN OF MEAN",
+       "kind": "big",
+       "at": 1.2
+      }
+     ]
+    }
+   },
+   {
+    "say": "She ran twenty-three hotels. She smiled from the magazines in a tiara.",
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -74,
+       40.8,
+       7
+      ],
+      [
+       -73.9,
+       40.8,
+       5.5
+      ]
+     ],
+     "props": [
+      {
+       "k": "tiara",
+       "lon": -73.97,
+       "lat": 40.7,
+       "s": 0.6,
+       "at": 2.2
+      }
+     ],
+     "tags": [
+      {
+       "x": 0.5,
+       "y": 0.18,
+       "text": "23 HOTELS",
+       "kind": "big",
+       "at": 0.6
+      }
+     ]
+    }
+   },
+   {
+    "say": "But in 1989, a jury found her guilty. Thirty-three counts.",
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -74,
+       40.75,
+       3.6
+      ],
+      [
+       -73.97,
+       40.72,
+       3.0
+      ]
+     ],
+     "date": "1989",
+     "spot": {
+      "lon": -73.97,
+      "lat": 40.62,
+      "at": 0.4
+     },
+     "figs": [
+      {
+       "img": "leona",
+       "lon": -73.97,
+       "lat": 40.62,
+       "h": 360,
+       "at": 0.2,
+       "label": "GUILTY"
+      }
+     ],
+     "props": [
+      {
+       "k": "gavel",
+       "lon": -73.3,
+       "lat": 40.55,
+       "s": 0.45,
+       "at": 2.4
+      }
+     ],
+     "tags": [
+      {
+       "x": 0.5,
+       "y": 0.82,
+       "text": "33 COUNTS",
+       "kind": "big",
+       "at": 2.8
+      }
+     ]
+    }
+   },
+   {
+    "say": "One housekeeper said she heard her say it: only the little people pay taxes.",
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -73.97,
+       40.7,
+       3.2
+      ],
+      [
+       -73.97,
+       40.68,
+       2.8
+      ]
+     ],
+     "spot": {
+      "lon": -73.97,
+      "lat": 40.62,
+      "at": 0
+     },
+     "figs": [
+      {
+       "img": "leona",
+       "lon": -73.97,
+       "lat": 40.62,
+       "h": 380
+      }
+     ],
+     "tags": [
+      {
+       "x": 0.5,
+       "y": 0.2,
+       "text": "\u201cONLY THE LITTLE PEOPLE PAY TAXES\u201d",
+       "kind": "big",
+       "at": 2.6
+      }
+     ]
+    }
+   },
+   {
+    "say": "She went to prison. She came out. And then she wrote her will.",
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -74.2,
+       40.9,
+       4.5
+      ],
+      [
+       -73.97,
+       40.8,
+       3.4
+      ]
+     ],
+     "date": "2005",
+     "dateAt": 2.5,
+     "props": [
+      {
+       "k": "paper",
+       "lon": -73.97,
+       "lat": 40.68,
+       "s": 0.55,
+       "r": -0.05,
+       "at": 2.6,
+       "head": true,
+       "lines": [
+        "I, LEONA M. HELMSLEY, a resident of the State, City and County of New York, declare this to be my Last Will and Testament."
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "say": "Two grandchildren got nothing. Her dog got twelve million.",
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -73.97,
+       40.75,
+       3.4
+      ],
+      [
+       -73.9,
+       40.72,
+       2.8
+      ]
+     ],
+     "props": [
+      {
+       "k": "collar",
+       "lon": -73.97,
+       "lat": 40.66,
+       "s": 0.7,
+       "at": 1.5,
+       "name": "TROUBLE"
+      }
+     ],
+     "tags": [
+      {
+       "x": 0.5,
+       "y": 0.18,
+       "text": "NOTHING",
+       "kind": "big",
+       "at": 0.3,
+       "out": 1.4
+      },
+      {
+       "x": 0.5,
+       "y": 0.18,
+       "text": "$12,000,000",
+       "kind": "big",
+       "at": 1.7
+      }
+     ]
+    }
+   },
+   {
+    "say": "When the threats started, the dog was flown to Florida on a private jet.",
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -75,
+       38,
+       14
+      ],
+      [
+       -78,
+       34,
+       17
+      ]
+     ],
+     "routes": [
+      {
+       "from": [
+        -73.97,
+        40.76
+       ],
+       "to": [
+        -82.53,
+        27.34
+       ],
+       "at": 0.8,
+       "dur": 3.4,
+       "plane": true,
+       "ps": 1.1
+      }
+     ],
+     "tags": [
+      {
+       "lon": -73.97,
+       "lat": 41.76,
+       "text": "NEW YORK",
+       "at": 0.3
+      },
+      {
+       "lon": -82.53,
+       "lat": 26.34,
+       "text": "SARASOTA",
+       "at": 3.6
+      }
+     ]
+    }
+   },
+   {
+    "say": "And the billions? Almost none of it went where she wanted.",
+    "scene": {
+     "shot": "sat",
+     "cam": [
+      [
+       -80,
+       33,
+       18
+      ],
+      [
+       -95,
+       38,
+       70
+      ]
+     ],
+     "night": true,
+     "cloudOut": true,
+     "tags": [
+      {
+       "x": 0.5,
+       "y": 0.4,
+       "text": "THE BILLIONS?",
+       "kind": "big",
+       "at": 0.6
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "chapters": [],
+ "sources": [],
+ "photosFrom": "lw-helmsley"
+}

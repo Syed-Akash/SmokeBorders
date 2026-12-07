@@ -235,6 +235,7 @@
       c.beginPath(); c.moveTo(bx - W * .05, -10); c.lineTo(bx + W * .12, -10); c.lineTo(bx + W * .62, H); c.lineTo(bx + W * .3, H); c.closePath(); c.fill();
       for (let i = 0; i < 46; i++) { const px = (rnd(i) * W * .55 + bx - W * .02 + Math.sin(u * .3 + i) * 30 + u * 6 * (rnd(i + 1) - .5)) % W, py = (rnd(i + 2) * H + u * (8 + rnd(i + 3) * 14)) % H, a = .25 + .35 * Math.sin(u * 1.3 + i); c.fillStyle = `rgba(255,230,190,${Math.max(0, a) * .5})`; c.beginPath(); c.arc(px, py, 1.5 + rnd(i + 4) * 2.5, 0, 7); c.fill() } c.restore() }
     finish(c, W, H, S);
+    if ((S.tags || S.figs || S.spot || S.props2) && G.REF_OVERLAY) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); G.REF_OVERLAY(c, W, H, Object.assign({}, S, { props: S.props2 || [] }), u, (x, y) => [x * W, y * H], G.SCENE_STORY); c.restore() }
     // titles (screen space)
     if (S.title) { const a = o3(clamp((u - (S.title.at || .6)) / .7)); if (a > 0) { c.save(); c.globalAlpha = a; const tg = c.createLinearGradient(0, H - 330, 0, H); tg.addColorStop(0, 'rgba(0,0,0,0)'); tg.addColorStop(1, 'rgba(0,0,0,.75)'); c.fillStyle = tg; c.fillRect(0, H - 330, W, 330); c.textAlign = 'left'; c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 18; c.fillStyle = '#f3e7cf'; c.font = `600 64px ${F.title}`; c.letterSpacing = '4px'; c.fillText(S.title.text, 110 - (1 - a) * 30, H - 170); c.letterSpacing = '0px';
       if (S.title.sub) { c.font = `italic 300 40px ${F.title}`; c.fillStyle = 'rgba(243,231,207,.8)'; c.fillText(S.title.sub, 112, H - 118) } c.fillStyle = GOLD; c.fillRect(110, H - 150, 260 * a, 3); c.restore() } }
@@ -264,5 +265,5 @@
     const tw = c.measureText(P.text).width; c.shadowBlur = 0; c.fillStyle = GOLD; const k = io(clamp((u - .15) / .6)); c.fillRect(W / 2 - tw / 2 - 40 - 140 * k, y - big * .33, 140 * k, 2); c.fillRect(W / 2 + tw / 2 + 40, y - big * .33, 140 * k, 2);
     if (P.label) { c.font = `italic 300 38px ${F.title}`; c.fillStyle = GOLD; c.fillText(P.label, W / 2, y + 54) }
     c.restore() };
-  G.LW_FINISH = finish;
+  G.LW_FINISH = finish; G.LW_OBJ = OBJ;
 })(window);

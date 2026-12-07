@@ -18,6 +18,10 @@
       for (const p of (e.people || [])) if (p.photo) want.add(`photos/${story}/${p.photo}-fg.png`)
       for (const part of (e.parts || [])) for (const q of (part.list || [])) if (q.photo) want.add(`photos/${story}/${q.photo}-fg.png`)   // photo cut-outs standing in a set
       for (const it of (e.items || [])) if (it.img) want.add(`photos/${story}/${it.img}.jpg`)   // prints lying on the table (The Last Word)
+      if (e.sat) want.add(`photos/${story}/${e.sat.img}.jpg`);   // satellite map region (scenes5.js)
+      for (const h of (e.hi || [])) if (h.flag) want.add(`flags/${h.flag.toLowerCase()}.svg`)   // flag-icons (MIT)
+      if (e.bg && typeof e.bg === 'object' && e.bg.img) want.add(`photos/${story}/${e.bg.img}.jpg`)   // stage backdrop photo
+      for (const f of (e.figs || [])) if (f.img) want.add(`photos/${story}/${f.img}-fg.png`)   // cut-out people standing on the map
     }
     await Promise.all([...want].map(src => new Promise(ok => { const im = new Image(); im.onload = () => { IMG[src] = im; ok() }; im.onerror = () => ok(); im.src = src })));
   };

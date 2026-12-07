@@ -706,8 +706,36 @@ def pacing(tl, chapters, total, outdir):
     for g in gaps: print('  %6.1f-%6.1f s: %4.1f s with nothing new (limit %d s)' % (g['from'], g['to'], g['gap'], g['limit']))
     for c in per: print('  %-34s at %5.0f s: %.1f min, %.1f events/min' % (c['title'][:34], c['start'], c['minutes'], c['events_per_min']))
 
+def prep_sat(story):
+    """Satellite map shots (scenes5.js 'sat', owner's reference video, 7 Dec 2026): cut each shot's region out of the NASA
+    Blue Marble (maps/satregion.py) once, sharp enough for the closest zoom in its camera path, and note its bounds on the shot."""
+    import hashlib, math, importlib.util
+    spec = importlib.util.spec_from_file_location('satregion', os.path.join(HERE, 'maps', 'satregion.py')); SR_ = importlib.util.module_from_spec(spec); spec.loader.exec_module(SR_)
+    pdir = os.path.join(DOC, 'photos', story.get('photosFrom', story['id'])); os.makedirs(pdir, exist_ok=True); n = 0
+    def shots(o):
+        if isinstance(o, dict):
+            if o.get('shot') == 'sat': yield o
+            for v in o.values(): yield from shots(v)
+        elif isinstance(o, list):
+            for v in o: yield from shots(v)
+    for S in shots(story):
+        cams = S.get('cam') or [[S.get('lon', 0), S.get('lat', 0), S.get('span', 30)]]
+        lo0 = la0 = 1e9; lo1 = la1 = -1e9; smin = 1e9
+        for lon, lat, span, *_ in cams:
+            hw = span / 2 * 1.25; hm = math.radians(span) / 2 * (1080 / 1920) * 1.25; m = SR_.merc(lat)
+            la_top = math.degrees(2 * math.atan(math.exp(m + hm)) - math.pi / 2); la_bot = math.degrees(2 * math.atan(math.exp(m - hm)) - math.pi / 2)
+            lo0, lo1, la0, la1, smin = min(lo0, lon - hw), max(lo1, lon + hw), min(la0, la_bot), max(la1, la_top), min(smin, span)
+        lo0, lo1 = max(-180, lo0), min(180, lo1); la0, la1 = max(-84, la0), min(84, la1)
+        width = int(min(7200, max(1600, (lo1 - lo0) / smin * 1920 * 1.15)))
+        key = hashlib.md5(json.dumps([round(lo0, 3), round(lo1, 3), round(la0, 3), round(la1, 3), width, bool(S.get('night'))]).encode()).hexdigest()[:10]
+        out = os.path.join(pdir, 'sat-' + key + '.jpg')
+        if not os.path.exists(out): SR_.region(lo0, lo1, la0, la1, width, out, bool(S.get('night'))); n += 1
+        S['sat'] = {'img': 'sat-' + key, 'lon0': lo0, 'lon1': lo1, 'lat0': la0, 'lat1': la1}
+    if n: print('  satellite regions cut:', n)
+
 def main():
     sid = sys.argv[1]; story = json.load(open(os.path.join(DOC, 'stories', sid + '.json'))); rng = np.random.default_rng(11)
+    prep_sat(story)
     day = datetime.date.today().isoformat(); outdir = os.path.join(HERE, 'out', '%s-doc-%s' % (day, sid))
     if '--resume' in sys.argv:   # a render that started on an earlier day continues in that day's folder
         old = sorted(d for d in glob.glob(os.path.join(HERE, 'out', '*-doc-' + sid)) if glob.glob(os.path.join(d, 'seg-*.mp4')) or os.path.exists(os.path.join(d, 'video.tmp.mp4')))
@@ -769,7 +797,7 @@ def finish(story, sid, outdir, tl, clips, cues, moods, chapters, total, rng, vid
     for (s0, m), (s1, _) in zip(bounds, bounds[1:]):
         L = s1 - s0 + 2.5
         if story.get('brand') in ('smoke', 'lastword'):   # orchestral score (score.py), not the synthesizer pads
-            import score; seg = score.render(m, L, story.get('musicEra', 'modern'), seed=int(s0)).astype(np.float64); seg /= (np.abs(seg).max() or 1)
+            import score; seg = score.render(m, L, story.get('musicEra', 'modern'), seed=int(s0), style='chamber' if story.get('brand') == 'lastword' else 'orchestral').astype(np.float64); seg /= (np.abs(seg).max() or 1)
         else: seg = mood_music(m, L, rng)
         fade = int(2.0 * MSR); seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
         i = int(max(0, s0 - .5) * MSR); j = min(n, i + len(seg)); mus[i:j] += seg[:j - i] * {'war': 1.0, 'tension': .85, 'clock': .85}.get(m, .75)
@@ -779,8 +807,10 @@ def finish(story, sid, outdir, tl, clips, cues, moods, chapters, total, rng, vid
     del mus   # free ~800 MB before the beds track (an 8 GB machine ran out of memory)
     bw = os.path.join(outdir, 'beds.wav'); sf.write(bw, sfx_track(cues, total, rng, beds=True), MSR)
     final = os.path.join(outdir, sid + '.mp4'); tmp = final[:-4] + '.tmp2.mp4'
-    flt = ('[1:a]aresample=48000,rubberband=pitch=0.95:formant=preserved,highpass=f=70,lowshelf=g=3:f=170,equalizer=f=420:t=q:w=1:g=-2,equalizer=f=3300:t=q:w=1.2:g=2,'
-           'deesser=i=0.4,acompressor=threshold=0.08:ratio=3:attack=8:release=150:makeup=2,asplit=4[dry][wet0][sc][sc2];[wet0][4:a]afir=dry=0:wet=1,volume=0.16[wet];[dry][wet]amix=inputs=2:normalize=0[v];'
+    # voice chain. The owner's reference (7 Dec 2026) is clean and natural: no pitch shift, gentle compression, softer highs
+    vch = ('aresample=48000,highpass=f=75,equalizer=f=250:t=q:w=1:g=1,equalizer=f=3800:t=q:w=1.5:g=1.2,deesser=i=0.5,acompressor=threshold=0.12:ratio=2:attack=10:release=200,'
+           if story.get('narratorRef') else 'aresample=48000,rubberband=pitch=0.95:formant=preserved,highpass=f=70,lowshelf=g=3:f=170,equalizer=f=420:t=q:w=1:g=-2,equalizer=f=3300:t=q:w=1.2:g=2,deesser=i=0.4,acompressor=threshold=0.08:ratio=3:attack=8:release=150:makeup=2,')
+    flt = ('[1:a]' + vch + 'asplit=4[dry][wet0][sc][sc2];[wet0][4:a]afir=dry=0:wet=1,volume=' + ('0.05' if story.get('narratorRef') else '0.16') + '[wet];[dry][wet]amix=inputs=2:normalize=0[v];'
            + ('[2:a]equalizer=f=2500:t=q:w=1.4:g=-5,volume=0.065[m];[m][sc]sidechaincompress=threshold=0.03:ratio=4:attack=40:release=900[md];' if SMOKE else '[2:a]volume=0.55[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=25:release=700[md];') +
            '[3:a]volume=0.85[x];[5:a]volume=1.0[b0];[b0][sc2]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=1200[bd];[md][x][bd][v]amix=inputs=4:duration=first:normalize=0,loudnorm=I=-15:TP=-2:LRA=11,alimiter=limit=0.84:level=false[a]')
     r = subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', vid, '-i', vw, '-i', mw, '-i', xw, '-i', irw, '-i', bw, '-filter_complex', flt, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', tmp], capture_output=True, text=True)
