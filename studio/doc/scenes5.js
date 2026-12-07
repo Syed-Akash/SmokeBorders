@@ -32,7 +32,9 @@
     const big = kind === 'big', CW = c.canvas.width, CH = c.canvas.height; let fsz = big ? 64 : kind === 'country' ? 30 : 26; const wt = big ? 900 : 800;
     c.font = `${wt} ${fsz}px ${MONT}`; c.textAlign = 'center'; c.textBaseline = 'middle'; let tw = c.measureText(text).width;
     if (tw > CW * .84) { fsz *= CW * .84 / tw; c.font = `${wt} ${fsz}px ${MONT}`; tw = c.measureText(text).width }   // never wider than the screen
-    const half = tw / 2 + (big ? 20 : 40); x = Math.max(half + 30, Math.min(CW - half - 30, x)); y = Math.max(CH * .15, Math.min(CH * .83, y));   // inside the safe area
+    const SA = G.SAFE || { top: 28, bot: CH - 150 }, half = tw / 2 + (big ? 20 : 40), hh = big ? fsz * .62 + 6 : kind === 'country' ? fsz * .6 : 26;
+    x = Math.max(half + 30, Math.min(CW - half - 30, x)); y = Math.max(SA.top + hh, Math.min(SA.bot - hh, y));   // inside the safe area: clear of the edges, bars and subtitles
+    (G.__TXT || (G.__TXT = [])).push([text, x - half + (big ? 20 : 40) - (big ? 0 : 17), y - hh, x + half - (big ? 20 : 40) + (big ? 0 : 17), y + hh]);
     c.save(); c.globalAlpha = a; c.translate(x, y); c.scale(.8 + .2 * o3(a), .8 + .2 * o3(a));
     if (kind === 'country') { c.shadowColor = 'rgba(0,0,0,.9)'; c.shadowBlur = 10; c.fillStyle = '#fff'; c.fillText(text, 0, 0) }
     else if (big) { c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 16; c.lineWidth = 8; c.strokeStyle = 'rgba(10,14,26,.9)'; c.strokeText(text, 0, 0); c.fillStyle = '#ffd23f'; c.fillText(text, 0, 0) }
@@ -68,8 +70,10 @@
     const things = [].concat((S.props || []).map(p => ({ ...p, _t: 'p' })), (S.figs || []).map(f => ({ ...f, _t: 'f' }))).sort((a, b) => P(a.lon != null ? a.lon : a.x, a.lon != null ? a.lat : a.y)[1] + (a.dy || 0) - P(b.lon != null ? b.lon : b.x, b.lon != null ? b.lat : b.y)[1] - (b.dy || 0));
     for (const th of things) { const a = o3(clamp((u - (th.at || 0)) / .45)); if (a <= 0 || (th.out != null && u > th.out + .4)) continue; const fa = th.out != null ? 1 - clamp((u - th.out) / .4) : 1; let [x, y] = P(th.lon != null ? th.lon : th.x, th.lon != null ? th.lat : th.y); x += th.dx || 0; y += th.dy || 0;
       c.save(); c.globalAlpha = a * fa;
+      { const SZ = { coffin: [540, 200], house: [380, 360], rocket: [180, 340], plane: [320, 320], pin: [110, 150], collar: [640, 760], tiara: [700, 420], gavel: [520, 560], cash: [720, 460], paper: [1100, 800], cal: [520, 600] }, s2 = th.s || .3, sz = SZ[th.k];
+        if (th._t === 'p' && sz) (G.__OBJ || (G.__OBJ = [])).push([th.k, x - sz[0] * s2 / 2, y - sz[1] * s2 / 2, x + sz[0] * s2 / 2, y + sz[1] * s2 / 2, u, S.dur || 6, 'stage']) }
       if (th._t === 'f') { const img = IMG[`photos/${story}/${th.img}-fg.png`], h = (th.h || 220) * (.85 + .15 * a); c.fillStyle = 'rgba(0,0,0,.45)'; c.beginPath(); c.ellipse(x + h * .06, y, h * .18, h * .05, 0, 0, 7); c.fill();
-        if (img) { const bb = trim(img), cr = th.crop || 1, sh = bb.h * cr, w = h * bb.w / sh; c.save(); c.shadowColor = 'rgba(0,0,0,.5)'; c.shadowBlur = 10; c.filter = th.color ? 'none' : 'grayscale(.15) contrast(1.05)';
+        if (img) { const bb = trim(img), cr = th.crop || 1, sh = bb.h * cr, w = h * bb.w / sh; (G.__OBJ || (G.__OBJ = [])).push(['person ' + th.img, x - w / 2, y - h, x + w / 2, th.crop ? y - h * .3 : y, u, S.dur || 6, 'stage']); c.save(); c.shadowColor = 'rgba(0,0,0,.5)'; c.shadowBlur = 10; c.filter = th.color ? 'none' : 'grayscale(.15) contrast(1.05)';
           if (cr < 1) { const o = mk(Math.ceil(w), Math.ceil(h)), ox = o.getContext('2d'); ox.drawImage(img, bb.x, bb.y, bb.w, sh, 0, 0, w, h); ox.globalCompositeOperation = 'destination-out'; const fg = ox.createLinearGradient(0, h * .7, 0, h); fg.addColorStop(0, 'rgba(0,0,0,0)'); fg.addColorStop(1, 'rgba(0,0,0,1)'); ox.fillStyle = fg; ox.fillRect(0, 0, w, h); c.drawImage(o, x - w / 2, y - h + (1 - a) * 20) } else c.drawImage(img, bb.x, bb.y, bb.w, bb.h, x - w / 2, y - h + (1 - a) * 20, w, h); c.restore() }
         if (th.label) pill(c, x, y - h - 34, th.label, th.kind || 'place', a) }
       else { const f = MOBJ[th.k] || (G.LW_OBJ && G.LW_OBJ[th.k]); if (f) { c.translate(x, y + (1 - a) * 24); c.rotate(th.r || 0); const s = (th.s || .3) * (.9 + .1 * a); c.scale(s, s); f(c, th, {}) } }
