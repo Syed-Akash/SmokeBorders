@@ -29,8 +29,11 @@
       for (const dx of [-w, 0, w]) for (const dy of [-h, 0, h]) { const g = x.createRadialGradient(px + dx, py + dy, 0, px + dx, py + dy, r); g.addColorStop(0, `rgba(255,255,255,${.22 / (o * .5 + 1)})`); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(px + dx - r, py + dy - r, r * 2, r * 2) } } }
     return (CLOUD = c) }
   function pill(c, x, y, text, kind, a) {
-    const big = kind === 'big', f = big ? `900 64px ${MONT}` : kind === 'country' ? `800 30px ${MONT}` : `800 26px ${MONT}`; c.font = f; c.textAlign = 'center'; c.textBaseline = 'middle';
-    const tw = c.measureText(text).width; c.save(); c.globalAlpha = a; c.translate(x, y); c.scale(.8 + .2 * o3(a), .8 + .2 * o3(a));
+    const big = kind === 'big', CW = c.canvas.width, CH = c.canvas.height; let fsz = big ? 64 : kind === 'country' ? 30 : 26; const wt = big ? 900 : 800;
+    c.font = `${wt} ${fsz}px ${MONT}`; c.textAlign = 'center'; c.textBaseline = 'middle'; let tw = c.measureText(text).width;
+    if (tw > CW * .84) { fsz *= CW * .84 / tw; c.font = `${wt} ${fsz}px ${MONT}`; tw = c.measureText(text).width }   // never wider than the screen
+    const half = tw / 2 + (big ? 20 : 40); x = Math.max(half + 30, Math.min(CW - half - 30, x)); y = Math.max(CH * .15, Math.min(CH * .83, y));   // inside the safe area
+    c.save(); c.globalAlpha = a; c.translate(x, y); c.scale(.8 + .2 * o3(a), .8 + .2 * o3(a));
     if (kind === 'country') { c.shadowColor = 'rgba(0,0,0,.9)'; c.shadowBlur = 10; c.fillStyle = '#fff'; c.fillText(text, 0, 0) }
     else if (big) { c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 16; c.lineWidth = 8; c.strokeStyle = 'rgba(10,14,26,.9)'; c.strokeText(text, 0, 0); c.fillStyle = '#ffd23f'; c.fillText(text, 0, 0) }
     else { const pw = tw + 34, ph = 46; c.shadowColor = 'rgba(0,0,0,.5)'; c.shadowBlur = 12; c.fillStyle = kind === 'green' ? '#0f7a3c' : 'rgba(14,20,40,.92)'; c.beginPath(); c.roundRect(-pw / 2, -ph / 2, pw, ph, 8); c.fill(); c.shadowBlur = 0;
@@ -45,7 +48,7 @@
       c.fillStyle = '#3a2a20'; c.fillRect(-30, -10, 60, 70); c.fillStyle = '#5a7a9a'; c.fillRect(-120, -80, 60, 50); c.fillRect(60, -80, 60, 50); c.restore() },
     rocket: (c) => { c.save(); c.shadowColor = 'rgba(0,0,0,.5)'; c.shadowBlur = 16; c.shadowOffsetY = 8; c.fillStyle = '#f2f2ee'; c.beginPath(); c.moveTo(0, -300); c.quadraticCurveTo(40, -220, 36, 0); c.lineTo(-36, 0); c.quadraticCurveTo(-40, -220, 0, -300); c.fill(); c.shadowColor = 'transparent';
       c.fillStyle = '#b3161c'; c.fillRect(-36, -130, 72, 22); c.beginPath(); c.moveTo(-36, -60); c.lineTo(-80, 20); c.lineTo(-36, 0); c.fill(); c.beginPath(); c.moveTo(36, -60); c.lineTo(80, 20); c.lineTo(36, 0); c.fill(); c.restore() },
-    plane: (c, it) => { c.save(); c.rotate(it.dir || 0); c.shadowColor = 'rgba(0,0,0,.45)'; c.shadowBlur = 14; c.shadowOffsetX = 30; c.shadowOffsetY = 40; c.fillStyle = it.col || '#e8eaee';
+    plane: (c, it) => { c.save(); c.rotate(it.dir || 0); c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 18; c.shadowOffsetX = 8; c.shadowOffsetY = 12; c.fillStyle = it.col || '#e8eaee';
       c.beginPath(); c.ellipse(0, 0, 150, 22, 0, 0, 7); c.fill(); c.beginPath(); c.moveTo(-10, 0); c.lineTo(-60, -150); c.lineTo(-20, -150); c.lineTo(50, 0); c.lineTo(-20, 150); c.lineTo(-60, 150); c.closePath(); c.fill();
       c.beginPath(); c.moveTo(-120, 0); c.lineTo(-150, -55); c.lineTo(-130, -55); c.lineTo(-95, 0); c.lineTo(-130, 55); c.lineTo(-150, 55); c.closePath(); c.fill(); c.shadowColor = 'transparent'; c.fillStyle = 'rgba(40,60,90,.6)'; c.fillRect(90, -10, 40, 20); c.restore() },
     pin: (c, it) => { c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 14; c.shadowOffsetY = 8; c.fillStyle = it.col || '#e8202a'; c.beginPath(); c.arc(0, -90, 50, Math.PI * .85, Math.PI * .15); c.lineTo(0, 0); c.closePath(); c.fill(); c.shadowColor = 'transparent'; c.fillStyle = '#fff'; c.beginPath(); c.arc(0, -92, 20, 0, 7); c.fill(); c.restore() },
@@ -101,7 +104,7 @@
     const R = S.sat, im = R && IMG[`photos/${story}/${R.img}.jpg`];
     if (im) { const [x0, y0] = P(R.lon0, R.lat1), [x1, y1] = P(R.lon1, R.lat0); c.drawImage(im, x0, y0, x1 - x0, y1 - y0) }
     const proj = d3.geoMercator().scale(k).translate([W / 2 - Xc * k, H / 2 + Yc * k]), path = d3.geoPath(proj, c);
-    const era = (typeof ERAS !== 'undefined' && ERAS[S.era || (typeof T !== 'undefined' && T.era)]) || (typeof ERA !== 'undefined' ? ERA : null);
+    const era = (typeof ERAS !== 'undefined' && ERAS[S.era || (typeof T !== 'undefined' && T && T.era)]) || (typeof ERA !== 'undefined' ? ERA : null);
     if (S.night) { c.fillStyle = 'rgba(4,10,30,.35)'; c.fillRect(0, 0, W, H) }
     // countries rising out of the map in their flags
     const his = (S.hi || []).filter(h => u >= (h.at || 0));

@@ -719,6 +719,12 @@ def prep_sat(story):
         elif isinstance(o, list):
             for v in o: yield from shots(v)
     for S in shots(story):
+        if S.get('routes') and S.get('fit', True):   # frame the whole route and its labels, with room to spare (owner, 7 Dec 2026)
+            pts = [p for r in S['routes'] for p in (r['from'], r['to'])] + [[t['lon'], t['lat']] for t in S.get('tags', []) if 'lon' in t] + [[q['lon'], q['lat']] for q in S.get('props', []) + S.get('figs', []) if 'lon' in q]
+            lo_a, lo_b = min(p[0] for p in pts), max(p[0] for p in pts); ms = [SR_.merc(p[1]) for p in pts]
+            cm = (min(ms) + max(ms)) / 2; clat = math.degrees(2 * math.atan(math.exp(cm)) - math.pi / 2)
+            span = max((lo_b - lo_a) * 1.45, math.degrees((max(ms) - min(ms)) * (1920 / 1080) * 1.75), 2)
+            S['cam'] = [[(lo_a + lo_b) / 2, clat, span * 1.12], [(lo_a + lo_b) / 2, clat, span]]
         cams = S.get('cam') or [[S.get('lon', 0), S.get('lat', 0), S.get('span', 30)]]
         lo0 = la0 = 1e9; lo1 = la1 = -1e9; smin = 1e9
         for lon, lat, span, *_ in cams:
@@ -811,8 +817,8 @@ def finish(story, sid, outdir, tl, clips, cues, moods, chapters, total, rng, vid
     vch = ('aresample=48000,highpass=f=75,equalizer=f=250:t=q:w=1:g=1,equalizer=f=3800:t=q:w=1.5:g=1.2,deesser=i=0.5,acompressor=threshold=0.12:ratio=2:attack=10:release=200,'
            if story.get('narratorRef') else 'aresample=48000,rubberband=pitch=0.95:formant=preserved,highpass=f=70,lowshelf=g=3:f=170,equalizer=f=420:t=q:w=1:g=-2,equalizer=f=3300:t=q:w=1.2:g=2,deesser=i=0.4,acompressor=threshold=0.08:ratio=3:attack=8:release=150:makeup=2,')
     flt = ('[1:a]' + vch + 'asplit=4[dry][wet0][sc][sc2];[wet0][4:a]afir=dry=0:wet=1,volume=' + ('0.05' if story.get('narratorRef') else '0.16') + '[wet];[dry][wet]amix=inputs=2:normalize=0[v];'
-           + ('[2:a]equalizer=f=2500:t=q:w=1.4:g=-5,volume=0.065[m];[m][sc]sidechaincompress=threshold=0.03:ratio=4:attack=40:release=900[md];' if SMOKE else '[2:a]volume=0.55[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=25:release=700[md];') +
-           '[3:a]volume=0.85[x];[5:a]volume=1.0[b0];[b0][sc2]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=1200[bd];[md][x][bd][v]amix=inputs=4:duration=first:normalize=0,loudnorm=I=-15:TP=-2:LRA=11,alimiter=limit=0.84:level=false[a]')
+           + ('[2:a]equalizer=f=2500:t=q:w=1.4:g=-5,volume=' + ('0.028' if story.get('narratorRef') else '0.065') + '[m];[m][sc]sidechaincompress=threshold=0.03:ratio=4:attack=40:release=900[md];' if SMOKE else '[2:a]volume=0.55[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=25:release=700[md];') +
+           '[3:a]volume=' + ('0.38' if story.get('narratorRef') else '0.85') + '[x];[5:a]volume=' + ('0.45' if story.get('narratorRef') else '1.0') + '[b0];[b0][sc2]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=1200[bd];[md][x][bd][v]amix=inputs=4:duration=first:normalize=0,loudnorm=I=-15:TP=-2:LRA=11,alimiter=limit=0.84:level=false[a]')
     r = subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', vid, '-i', vw, '-i', mw, '-i', xw, '-i', irw, '-i', bw, '-filter_complex', flt, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', tmp], capture_output=True, text=True)
     if r.returncode: sys.exit('mux failed: ' + r.stderr[-800:])
     os.replace(tmp, final)

@@ -11,7 +11,7 @@
  "title": "editing style test",
  "places": {},
  "intro": {
-  "mood": "tension",
+  "mood": "uneasy",
   "beats": [
    {
     "say": "Did you know a hotel queen once left twelve million dollars to her dog?",
@@ -452,18 +452,6 @@
     "say": "When the threats started, the dog was flown to Florida on a private jet.",
     "scene": {
      "shot": "sat",
-     "cam": [
-      [
-       -75,
-       38,
-       14
-      ],
-      [
-       -78,
-       34,
-       17
-      ]
-     ],
      "routes": [
       {
        "from": [
