@@ -10,6 +10,7 @@ import make_doc as M
 from kokoro_onnx import Kokoro
 from PIL import Image, ImageDraw, ImageFont
 story = json.load(open(os.path.join(HERE, 'doc', 'stories', sid + '.json')))
+if hasattr(M, 'prep_sat'): M.prep_sat(story)   # satellite map regions, as make_doc does
 tl, clips, cues, moods, chapters, total = M.build(story, Kokoro('tts/kokoro.onnx', 'tts/voices.bin'))
 sc = sorted([e for e in tl['events'] if e['k'] == 'scene'], key=lambda e: e['t'])
 words = [(x['t'], x['w']) for c in tl['captions'] for x in c['words']]

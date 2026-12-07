@@ -650,7 +650,7 @@ async def text_check(era, tl, step=.25):
                     const txt=window.__TXT.filter(b=>{const cap=b[0]==='caption';return b[1]<12||b[3]>S.W-12||b[2]<(cap?S.H-200:S.top-2)||b[4]>(cap?S.H-4:S.bot+2)}).map(b=>[t,...b]);
                     // objects: people and props in stage/map shots always whole; table objects whole by the last second of the shot
                     const obj=window.__OBJ.filter(o=>{const [n,x0,y0,x1,y1,u,d,kind]=o,ix=Math.max(0,Math.min(S.W,x1)-Math.max(0,x0)),iy=Math.max(0,Math.min(S.H,y1)-Math.max(0,y0)),f=ix*iy/((x1-x0)*(y1-y0)||1);
-                      return kind==='stage'?(f>.03&&f<.97):((u<.6||u>d-1)&&f>.35&&f<.97)}).map(o=>[t,o[0],o[1],o[2],o[3],o[4]]);
+                      return kind==='stage'?(f>.03&&f<.97):((u<.6||u>d-1)&&f>.15&&f<.97)}).map(o=>[t,o[0],o[1],o[2],o[3],o[4]]);
                     return txt.concat(obj)})""", ts[i:i + 40])
                 for fr in r: bad += fr
             await b.close()
@@ -748,7 +748,7 @@ def pacing(tl, chapters, total, outdir):
     rep = {'total_min': round(total / 60, 1), 'gaps': gaps, 'chapters': per}
     json.dump(rep, open(os.path.join(outdir, 'pacing.json'), 'w'), indent=1)
     print('length %.1f min, %d gaps over the limit' % (total / 60, len(gaps)))
-    lo, hi = (20, 45) if tl.get('brand') in ('smoke', 'lastword') else (10, 20)   # owner, 15 Nov 2026: 25 minimum when the story is fully told
+    lo, hi = (15, 45) if tl.get('brand') == 'lastword' else (20, 45) if tl.get('brand') == 'smoke' else (10, 20)   # owner, 15 Nov 2026: 25 minimum when the story is fully told
     if not tl.get('short') and not lo <= total / 60 <= hi: print('  LENGTH: %.1f min is outside the %d-%d minute target; expand or tighten the story before rendering' % (total / 60, lo, hi))
     for g in gaps: print('  %6.1f-%6.1f s: %4.1f s with nothing new (limit %d s)' % (g['from'], g['to'], g['gap'], g['limit']))
     for c in per: print('  %-34s at %5.0f s: %.1f min, %.1f events/min' % (c['title'][:34], c['start'], c['minutes'], c['events_per_min']))

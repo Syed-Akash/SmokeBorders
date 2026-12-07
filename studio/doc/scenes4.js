@@ -56,11 +56,11 @@
     for (let i = 0; i < 6; i++) { const gx = (rnd(i + w) - .5) * w * .9, gy = (rnd(i + h) - .5) * h * .9, rr = 60 + rnd(i) * 160, g2 = c.createRadialGradient(gx, gy, 0, gx, gy, rr); g2.addColorStop(0, 'rgba(150,110,60,.07)'); g2.addColorStop(1, 'rgba(150,110,60,0)'); c.fillStyle = g2; c.fillRect(gx - rr, gy - rr, rr * 2, rr * 2) } }
   const OBJ = {};
   OBJ.paper = (c, it, L) => {
-    const w = it.w || 1100, fs = it.size || 34, font = it.font === 'serif' ? `400 ${fs + 4}px ${F.serif}` : `400 ${fs}px ${F.type}`, lh = fs * 1.5, m = 110;
+    const chars = (it.lines || []).join(' ').length, w = it.w || 1100, fs = it.size || (chars < 160 && !it.head ? 46 : chars < 320 && !it.head ? 40 : 34), font = it.font === 'serif' ? `400 ${fs + 4}px ${F.serif}` : `400 ${fs}px ${F.type}`, lh = fs * 1.5, m = 110;
     c.font = font; const paras = (it.lines || []).map(p => ({ p, L: p === '[...]' ? ['[ . . . ]'] : wrap(c, p, w - m * 2) }));
     let y0 = 120 + (it.head ? 230 : 0) + (it.title ? 90 : 0); const lines = []; let y = y0;
     paras.forEach((q, pi) => { q.L.forEach(l => { lines.push({ pi, t: l, y, x: m, w: c.measureText(l).width }); y += lh }); y += lh * .45 });
-    const h = it.h || Math.max(y + (it.sign ? 260 : 90), w * .7);
+    const h = it.h || Math.max(y + (it.sign ? 260 : 90), w * (it.head || it.sign ? .7 : .42));   // short notes are short sheets
     c.save(); c.translate(0, 0); paperBase(c, w, h, it.aged); c.translate(-w / 2, -h / 2);
     c.strokeStyle = 'rgba(170,40,40,.45)'; c.lineWidth = 2; for (const dx of [m - 34, m - 26]) { c.beginPath(); c.moveTo(dx, 0); c.lineTo(dx, h); c.stroke() }
     c.fillStyle = INKC; c.textBaseline = 'alphabetic';
@@ -201,7 +201,7 @@
   // ---------- the cached table (sharp + blurred) ----------
   const CACHE = new Map();
   function build(S) {
-    const key = S._tk || (S._tk = JSON.stringify([S.bg, S.lamp, S.night, S.seed, (S.items || []).map(i => Object.assign({}, i, { at: 0 }))]));
+    const key = S._tk || (S._tk = JSON.stringify([S.bg, S.lamp, S.night, S.seed, (S.items || []).map(i => Object.assign({}, i, { at: (i.at || 0) > 0 ? 1 : 0 }))]));
     if (CACHE.has(key)) return CACHE.get(key);
     const sharp = mk(WW, WH), c = sharp.getContext('2d'); surface(c, S.bg || 'walnut', S.seed || 0); const lays = [];
     for (const it of S.items || []) { const L = {}; lays.push(L); const f = OBJ[it.k]; if (!f) continue; if ((it.at || 0) > 0) continue;   // items that slide in later are drawn live
