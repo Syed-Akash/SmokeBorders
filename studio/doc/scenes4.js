@@ -215,7 +215,7 @@
   let TMP = null;
   SH['table'] = (c, W, H, S, t, env) => {
     G.SCENE_STORY = (env && env.story) || G.SCENE_STORY;
-    const u = S.u, d = S.dur || 8, e = build(S), k = io(clamp(u / Math.max(4, d)));
+    const u = S.u, d = S.dur || 8, e = build(S), k = io(clamp(u / Math.max(1.2, d * .9)));
     const cm = S.cam || [[WW / 2, WH / 2, 1.15], [WW / 2, WH / 2, 1.3]], cx = lerp(cm[0][0], cm[1][0], k) + Math.sin(u * .7) * 6, cy = lerp(cm[0][1], cm[1][1], k) + Math.cos(u * .53) * 5, z = lerp(cm[0][2], cm[1][2], k), sc = W / WW * z;
     const T = ctx => { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(W / 2, H / 2); ctx.scale(sc, sc); ctx.translate(-cx, -cy) };
     const fk = S.focus2 ? io(clamp((u - (S.focusAt || 2)) / 1.1)) : 0, fp = S.focus ? [lerp(S.focus[0], (S.focus2 || S.focus)[0], fk), lerp(S.focus[1], (S.focus2 || S.focus)[1], fk)] : [cx, cy];
