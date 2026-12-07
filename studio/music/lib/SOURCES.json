@@ -1,0 +1,51 @@
+{
+ "investigations": {
+  "title": "Investigations",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 4.0",
+  "credit": "\"Investigations\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/",
+  "copied_from": "github.com/rmfandyplayz/wordle-recreation-godot"
+ },
+ "hidden_agenda": {
+  "title": "Hidden Agenda",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 4.0",
+  "credit": "\"Hidden Agenda\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/",
+  "copied_from": "github.com/freakycheesy/illegal-instruction"
+ },
+ "interloper": {
+  "title": "Interloper",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 4.0",
+  "credit": "\"Interloper\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/",
+  "copied_from": "github.com/ThomasProg/AcerolaJam0"
+ },
+ "lightless_dawn": {
+  "title": "Lightless Dawn",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 4.0",
+  "credit": "\"Lightless Dawn\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/",
+  "copied_from": "github.com/GrivianDev/TooManyBlocks"
+ },
+ "long_note_two": {
+  "title": "Long Note Two",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 4.0",
+  "credit": "\"Long Note Two\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/",
+  "copied_from": "github.com/ThomasProg/AcerolaJam0"
+ },
+ "night_vigil": {
+  "title": "Night Vigil",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 4.0",
+  "credit": "\"Night Vigil\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/",
+  "copied_from": "github.com/so-andrew/DIG3878_Final"
+ },
+ "dark_times": {
+  "title": "Dark Times",
+  "artist": "Kevin MacLeod (incompetech.com)",
+  "license": "CC BY 4.0",
+  "credit": "\"Dark Times\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, http://creativecommons.org/licenses/by/4.0/",
+  "copied_from": "github.com/SlaggyWolfie/Icarus"
+ }
+}

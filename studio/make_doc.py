@@ -823,7 +823,7 @@ def finish(story, sid, outdir, tl, clips, cues, moods, chapters, total, rng, vid
     vw = os.path.join(outdir, 'voice.wav'); sf.write(vw, vo, SR)
     # music: one piece per chapter mood, crossfaded
     n = int((total + 1) * MSR); mus = np.zeros(n); bounds = moods + [(total + 1, None)]
-    for (s0, m), (s1, _) in zip(bounds, bounds[1:]):
+    for (s0, m), (s1, _) in ([] if story.get('narratorRef') else zip(bounds, bounds[1:])):   # the new style uses refmix.py's real tracks instead
         L = s1 - s0 + 2.5
         if story.get('brand') in ('smoke', 'lastword'):   # orchestral score (score.py), not the synthesizer pads
             import score; seg = score.render(m, L, story.get('musicEra', 'modern'), seed=int(s0), style=story.get('scoreStyle') or ('mystery' if story.get('brand') == 'lastword' else 'orchestral')).astype(np.float64); seg /= (np.abs(seg).max() or 1)
@@ -834,14 +834,24 @@ def finish(story, sid, outdir, tl, clips, cues, moods, chapters, total, rng, vid
     SMOKE = story.get('brand') in ('smoke', 'lastword')
     mw, xw, irw = (os.path.join(outdir, x) for x in ('music.wav', 'sfx.wav', 'ir.wav')); sf.write(mw, (mus * (.8 if SMOKE else .5)).astype(np.float32), MSR); sf.write(xw, (sfx_track(cues, total, rng) * .55).astype(np.float32), MSR); sf.write(irw, reverb_ir(1.2, seed=11), MSR)
     del mus   # free ~800 MB before the beds track (an 8 GB machine ran out of memory)
-    bw = os.path.join(outdir, 'beds.wav'); sf.write(bw, sfx_track(cues, total, rng, beds=True), MSR)
+    bw = os.path.join(outdir, 'beds.wav')
+    if story.get('narratorRef'):   # the new style's sound (refmix.py): real music, the CC0 kit's soft effects, no beds (owner, 7 Dec 2026)
+        import refmix
+        speech = np.zeros(int((total + 2) * MSR), bool)
+        for s0, a in clips: i = int(s0 * MSR); speech[i:i + int(len(a) / SR * MSR)] = True
+        vdb = refmix.db(np.concatenate([a for _, a in clips])) if clips else -20
+        sf.write(mw, refmix.music_track(moods, total, MSR, story.get('brand', 'smoke'), vdb, story=story), MSR)
+        sf.write(xw, refmix.sfx_track(refmix.cues([e for e in tl['events'] if e.get('k') == 'scene']), total, MSR, speech, vdb), MSR)
+        sf.write(bw, np.zeros(int((total + 2) * MSR), np.float32), MSR)
+        tl['musicCredits'] = refmix.credits(moods, story.get('brand', 'smoke'), story)
+    else: sf.write(bw, sfx_track(cues, total, rng, beds=True), MSR)
     final = os.path.join(outdir, sid + '.mp4'); tmp = final[:-4] + '.tmp2.mp4'
     # voice chain. The owner's reference (7 Dec 2026) is clean and natural: no pitch shift, gentle compression, softer highs
     vch = ('aresample=48000,highpass=f=75,equalizer=f=250:t=q:w=1:g=1,equalizer=f=3800:t=q:w=1.5:g=1.2,deesser=i=0.5,acompressor=threshold=0.12:ratio=2:attack=10:release=200,'
            if story.get('narratorRef') else 'aresample=48000,rubberband=pitch=0.95:formant=preserved,highpass=f=70,lowshelf=g=3:f=170,equalizer=f=420:t=q:w=1:g=-2,equalizer=f=3300:t=q:w=1.2:g=2,deesser=i=0.4,acompressor=threshold=0.08:ratio=3:attack=8:release=150:makeup=2,')
     flt = ('[1:a]' + vch + 'asplit=4[dry][wet0][sc][sc2];[wet0][4:a]afir=dry=0:wet=1,volume=' + ('0.05' if story.get('narratorRef') else '0.16') + '[wet];[dry][wet]amix=inputs=2:normalize=0[v];'
-           + ('[2:a]equalizer=f=2500:t=q:w=1.4:g=-5,volume=' + ('0.028' if story.get('narratorRef') else '0.065') + '[m];[m][sc]sidechaincompress=threshold=0.03:ratio=4:attack=40:release=900[md];' if SMOKE else '[2:a]volume=0.55[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=25:release=700[md];') +
-           '[3:a]volume=' + ('0.6' if story.get('narratorRef') else '0.85') + '[x];[5:a]volume=' + ('0.6' if story.get('narratorRef') else '1.0') + '[b0];[b0][sc2]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=1200[bd];[md][x][bd][v]amix=inputs=4:duration=first:normalize=0,loudnorm=I=-15:TP=-2:LRA=11,alimiter=limit=0.84:level=false[a]')
+           + (('[2:a]equalizer=f=2500:t=q:w=1.4:g=-3[m];[m][sc]sidechaincompress=threshold=0.04:ratio=3:attack=40:release=700[md];' if story.get('narratorRef') else '[2:a]equalizer=f=2500:t=q:w=1.4:g=-5,volume=0.065[m];[m][sc]sidechaincompress=threshold=0.03:ratio=4:attack=40:release=900[md];') if SMOKE else '[2:a]volume=0.55[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=25:release=700[md];') +
+           '[3:a]volume=' + ('1.0' if story.get('narratorRef') else '0.85') + '[x];[5:a]volume=' + ('0.6' if story.get('narratorRef') else '1.0') + '[b0];[b0][sc2]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=1200[bd];[md][x][bd][v]amix=inputs=4:duration=first:normalize=0,loudnorm=I=-15:TP=-2:LRA=11,alimiter=limit=0.84:level=false[a]')
     r = subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', vid, '-i', vw, '-i', mw, '-i', xw, '-i', irw, '-i', bw, '-filter_complex', flt, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', tmp], capture_output=True, text=True)
     if r.returncode: sys.exit('mux failed: ' + r.stderr[-800:])
     os.replace(tmp, final)
@@ -852,6 +862,7 @@ def finish(story, sid, outdir, tl, clips, cues, moods, chapters, total, rng, vid
     dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', final]).decode().strip())
     ch = [('0:00' if i == 0 else '%d:%02d' % (int(s) // 60, int(s) % 60)) + ' ' + name for i, (s, name) in enumerate(chapters)]
     summ = {'id': sid, 'title': story['title'], 'duration': round(dur, 1), 'chapters': ch, 'sources': story.get('sources', []), 'build_seconds': round(time.time() - t0), 'playlists': story.get('playlists') or ['sb-shorts' if story.get('short') else 'sb-episodes'] if story.get('brand') == 'smoke' else ['history-docs', 'long'], 'brand': story.get('brand', 'flagbomb'), 'file': final, 'srt': os.path.join(outdir, sid + '.srt')}
+    if tl.get('musicCredits'): summ['musicCredits'] = tl['musicCredits']
     if story.get('shorts'): summ['shortCuts'] = short_cuts(story, tl)
     json.dump(summ, open(os.path.join(outdir, 'summary.json'), 'w'), indent=1); print(json.dumps(summ))
 
