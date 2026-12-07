@@ -244,7 +244,7 @@ def build(story, k):
     sc = sorted([e for e in ev if e['k'] == 'scene'], key=lambda e: e['t'])   # each shot lasts until the next cut (its camera move spans the shot)
     for i, e in enumerate(sc):
         if 'dur' not in e: e['dur'] = round(((sc[i + 1]['t'] if i + 1 < len(sc) else t) - e['t']), 2)
-    if story.get('film'):   # coverage: a long acted scene cuts to a close-up of its main character halfway (owner, 15 Nov 2026: real cuts, not zooms)
+    if story.get('film') or story.get('narratorRef'):   # coverage: a long acted scene cuts to a close-up of its main character halfway (owner, 15 Nov 2026: real cuts, not zooms)
         lastclose = {}
         for e in list(sc):
             # only characters the storyboard cast on purpose get a close-up, and never the same one twice within 45 s
@@ -262,6 +262,9 @@ def build(story, k):
     if story.get('short') or story.get('demo'):   # a standalone Short (or a style demo): just the story, no outro, reminder or end card (cut_shorts.py makes it vertical)
         start = next(b['cam'] for c in ([story['intro']] if story.get('intro') else []) + story['chapters'] for b in c['beats'] if 'cam' in b)
         total = t + 1.0
+        if story.get('narratorRef'):   # the new editing never opens on the old map (owner, 7 Dec 2026): the first shot starts at frame one
+            sc0 = next((e for e in sorted(ev, key=lambda e: e['t']) if e.get('k') == 'scene'), None)
+            if sc0 and sc0['t'] < 4: sc0['dur'] = round(sc0.get('dur', 0) + sc0['t'], 2) if sc0.get('dur') else sc0.get('dur'); sc0['t'] = 0
         return {'events': ev, 'captions': caps, 'balls': balls, 'start': start, 'total': round(total, 2), 'brand': brand, 'beats': beatlog, 'story': story.get('photosFrom', story['id']), **({'short': 1} if story.get('short') else {})}, clips, cues, moods, chapters, total
     O = story['outro']; t += .3
     if SMOKE:   # end card: the closing line and the question are both spoken; then the next story
@@ -281,6 +284,9 @@ def build(story, k):
     for c_ in (.5, 1.55, 2.65, 3.75): cues.append(('pop', total - .3 + c_))
     total += dc + 20
     start = next(b['cam'] for c in ([story['intro']] if story.get('intro') else []) + story['chapters'] for b in c['beats'] if 'cam' in b)
+    if story.get('narratorRef'):   # the new editing never opens on the old map (owner, 7 Dec 2026): the first shot starts at frame one
+        sc0 = next((e for e in sorted(ev, key=lambda e: e['t']) if e.get('k') == 'scene'), None)
+        if sc0 and sc0['t'] < 4: sc0['dur'] = round(sc0.get('dur', 0) + sc0['t'], 2) if sc0.get('dur') else sc0.get('dur'); sc0['t'] = 0
     return {'events': ev, 'captions': caps, 'balls': balls, 'start': start, 'total': round(total, 2), 'brand': brand, 'beats': beatlog, 'story': story.get('photosFrom', story['id'])}, clips, cues, moods, chapters, total
 
 # ---------- music & sound ----------
@@ -485,6 +491,23 @@ def film_sound(sc, cues):
             if fx & {'rain', 'storm'}: cues.append(('rain', t0, d))
             if types & {'town', 'crowd'}: cues.append(('crowd', t0 + .3))
             if (types & OUTDOOR or 'fog' in fx) and not wet: cues.append(('bed', t0, d, 'wind', .26))
+        elif k in ('table', 'stage', 'sat'):   # the new editing (owner, 7 Dec 2026): every pop, light and document gets its own sound
+            if k == 'table': cues.append(('paper', t0 + .1)); cues.append(('bed', t0, d, 'clock', .2))
+            elif k == 'stage': cues.append(('bed', t0, d, 'wind', .12))
+            else: cues.append(('bed', t0, d, 'wind', .2))
+            for it in e.get('items', []):
+                if it.get('stamp'): cues.append(('stamp', t0 + it.get('at', 0) + it.get('stampAt', 2)))
+                if it.get('sign') or it.get('k') in ('cheque', 'book'): cues.append(('paper', t0 + it.get('at', 0) + (it.get('sign') or {}).get('at', 1)))
+                if it.get('at', 0) > 0: cues.append(('cut', t0 + it['at']))
+            for f in e.get('figs', [])[:2]: cues.append(('whoosh', t0 + f.get('at', 0)))
+            for q in e.get('props', [])[:3]: cues.append(('cut', t0 + q.get('at', 0)))
+            if e.get('spot'):
+                sa = e['spot'].get('at', 0); cues.append(('impact', t0 + sa))
+                if sa > 1.3: cues.append(('riser', t0 + sa - 1.3))
+            bigs = [g for g in e.get('tags', []) if g.get('kind') == 'big']
+            if bigs: cues.append(('hit', t0 + bigs[0].get('at', 0)))
+            for r in e.get('routes', []): cues.append(('whoosh', t0 + r.get('at', 0)))
+            if e.get('cloudIn'): cues.append(('whoosh', t0))
 
 LIBMAP = {'whoosh': ('whoosh', .55), 'cut': ('whoosh', .3), 'hit': ('subdrop', .9), 'shot': ('shot', .9), 'bells': ('bells', .8),
           'thunder': ('thunder', 1.0), 'braam': ('braam', .9), 'tension': ('tension', .7), 'riser': ('riser', .6), 'impact': ('impact', .9)}
@@ -803,7 +826,7 @@ def finish(story, sid, outdir, tl, clips, cues, moods, chapters, total, rng, vid
     for (s0, m), (s1, _) in zip(bounds, bounds[1:]):
         L = s1 - s0 + 2.5
         if story.get('brand') in ('smoke', 'lastword'):   # orchestral score (score.py), not the synthesizer pads
-            import score; seg = score.render(m, L, story.get('musicEra', 'modern'), seed=int(s0), style='chamber' if story.get('brand') == 'lastword' else 'orchestral').astype(np.float64); seg /= (np.abs(seg).max() or 1)
+            import score; seg = score.render(m, L, story.get('musicEra', 'modern'), seed=int(s0), style=story.get('scoreStyle') or ('mystery' if story.get('brand') == 'lastword' else 'orchestral')).astype(np.float64); seg /= (np.abs(seg).max() or 1)
         else: seg = mood_music(m, L, rng)
         fade = int(2.0 * MSR); seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
         i = int(max(0, s0 - .5) * MSR); j = min(n, i + len(seg)); mus[i:j] += seg[:j - i] * {'war': 1.0, 'tension': .85, 'clock': .85}.get(m, .75)
@@ -818,7 +841,7 @@ def finish(story, sid, outdir, tl, clips, cues, moods, chapters, total, rng, vid
            if story.get('narratorRef') else 'aresample=48000,rubberband=pitch=0.95:formant=preserved,highpass=f=70,lowshelf=g=3:f=170,equalizer=f=420:t=q:w=1:g=-2,equalizer=f=3300:t=q:w=1.2:g=2,deesser=i=0.4,acompressor=threshold=0.08:ratio=3:attack=8:release=150:makeup=2,')
     flt = ('[1:a]' + vch + 'asplit=4[dry][wet0][sc][sc2];[wet0][4:a]afir=dry=0:wet=1,volume=' + ('0.05' if story.get('narratorRef') else '0.16') + '[wet];[dry][wet]amix=inputs=2:normalize=0[v];'
            + ('[2:a]equalizer=f=2500:t=q:w=1.4:g=-5,volume=' + ('0.028' if story.get('narratorRef') else '0.065') + '[m];[m][sc]sidechaincompress=threshold=0.03:ratio=4:attack=40:release=900[md];' if SMOKE else '[2:a]volume=0.55[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=25:release=700[md];') +
-           '[3:a]volume=' + ('0.38' if story.get('narratorRef') else '0.85') + '[x];[5:a]volume=' + ('0.45' if story.get('narratorRef') else '1.0') + '[b0];[b0][sc2]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=1200[bd];[md][x][bd][v]amix=inputs=4:duration=first:normalize=0,loudnorm=I=-15:TP=-2:LRA=11,alimiter=limit=0.84:level=false[a]')
+           '[3:a]volume=' + ('0.6' if story.get('narratorRef') else '0.85') + '[x];[5:a]volume=' + ('0.6' if story.get('narratorRef') else '1.0') + '[b0];[b0][sc2]sidechaincompress=threshold=0.03:ratio=3:attack=60:release=1200[bd];[md][x][bd][v]amix=inputs=4:duration=first:normalize=0,loudnorm=I=-15:TP=-2:LRA=11,alimiter=limit=0.84:level=false[a]')
     r = subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', vid, '-i', vw, '-i', mw, '-i', xw, '-i', irw, '-i', bw, '-filter_complex', flt, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', tmp], capture_output=True, text=True)
     if r.returncode: sys.exit('mux failed: ' + r.stderr[-800:])
     os.replace(tmp, final)

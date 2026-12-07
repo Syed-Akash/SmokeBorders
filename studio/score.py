@@ -112,13 +112,51 @@ def compose_chamber(mood, dur, rng):
             if b % 4 == 0: ev.append((t0 + beat * 3, 3, root + 24 + q[1], 22, beat * 2))
     return [e for e in ev if e[0] < dur + 2], chans
 
+# ---------- The Last Word, second score (owner, 7 Dec 2026: the chamber score still sounded like Smoke & Borders) ----------
+# A modern mystery underscore, nothing orchestral: pulsing synth bass, warm and halo pads, a music-box theme, electric piano,
+# soft hi-hat / rim / kick. E minor, 96 bpm. Built for money, scandal and family secrets.
+MY_PROG = {'uneasy': [(52, [0, 3, 7, 10]), (48, [0, 4, 7, 11]), (45, [0, 3, 7, 10]), (47, [0, 5, 7, 10])],
+           'tension': [(52, [0, 3, 7]), (52, [0, 3, 7]), (48, [0, 4, 7]), (47, [0, 4, 7])],
+           'grief': [(52, [0, 3, 7, 14]), (48, [0, 4, 7, 11]), (43, [0, 4, 7, 14]), (50, [0, 4, 7, 14])],
+           'hope': [(43, [0, 4, 7, 14]), (50, [0, 4, 7, 14]), (52, [0, 3, 7, 10]), (48, [0, 4, 7, 11])],
+           'clock': [(52, [0, 3, 7]), (48, [0, 4, 7]), (45, [0, 3, 7]), (47, [0, 4, 7])]}
+MY_TEMPO = {'uneasy': 92, 'tension': 100, 'grief': 70, 'hope': 88, 'clock': 96, 'war': 100}
+MY_MOTIF = [(0, 24), (.5, 31), (1, 27), (2, 26), (2.5, 22)]
+
+def compose_mystery(mood, dur, rng):
+    mood = {'sad': 'grief', 'war': 'tension'}.get(mood, mood); mood = mood if mood in MY_PROG else 'uneasy'
+    beat = 60 / MY_TEMPO[mood]; bar = beat * 4; prog = MY_PROG[mood]; ev = []
+    chans = {0: 89, 1: 39, 2: 10, 3: 4, 4: 94}   # warm pad, synth bass 2, music box, electric piano, halo pad
+    perc = mood in ('uneasy', 'tension', 'clock', 'hope'); nb = int(dur / bar) + 2
+    for b in range(nb):
+        t0 = b * bar; root, q = prog[b % len(prog)]
+        for iv in q[:3]: ev.append((t0, 0, root + 12 + iv, 30, bar * 1.02))
+        if b % 4 == 0: ev.append((t0, 4, root + 24 + q[1], 22, bar * 4))
+        if mood == 'tension':
+            for k in range(16): ev.append((t0 + k * beat / 4, 1, root - 12 + (12 if k % 8 == 7 else 0), 46 if k % 4 == 0 else 32, beat * .2))
+        elif mood != 'grief':
+            for k in range(8): ev.append((t0 + k * beat / 2, 1, root - 12 + (7 if k == 6 else 0), 44 if k % 2 == 0 else 30, beat * .35))
+        if mood in ('uneasy', 'clock') and b % 2 == 0: [ev.append((t0 + bt * beat, 2, root + iv, 44, beat)) for bt, iv in MY_MOTIF]
+        if mood == 'grief':
+            for iv in q: ev.append((t0, 3, root + 12 + iv, 34, bar))
+            if b % 2 == 1: ev.append((t0 + beat * 2, 2, root + 24 + q[-1], 36, beat * 2))
+        if mood == 'hope':
+            for k in range(8): ev.append((t0 + k * beat / 2, 3, root + 12 + [0, 7, 12, q[1] + 12][k % 4], 34, beat))
+        if perc:
+            for k in range(8 if mood != 'tension' else 16):
+                st = beat / 2 if mood != 'tension' else beat / 4; ev.append((t0 + k * st, 9, 42, 26 if k % 2 else 34, st * .5))   # closed hat
+            if mood == 'clock': [ev.append((t0 + k * beat, 9, 37, 40, beat * .2)) for k in range(4)]   # rim ticks
+            else: ev.append((t0 + beat, 9, 37, 34, .1)); ev.append((t0 + beat * 3, 9, 37, 34, .1))
+            if mood == 'tension' or b % 2 == 0: ev.append((t0, 9, 36, 40, .2)); (mood == 'tension') and ev.append((t0 + beat * 2, 9, 36, 36, .2))
+    return [e for e in ev if e[0] < dur + 2], chans
+
 def render(mood, dur, era='modern', seed=0, style='orchestral'):
     import fluidsynth
-    rng = np.random.default_rng(seed); ev, chans = compose_chamber(mood, dur, rng) if style == 'chamber' else compose(mood, dur, era, rng)
+    rng = np.random.default_rng(seed); ev, chans = compose_mystery(mood, dur, rng) if style == 'mystery' else compose_chamber(mood, dur, rng) if style == 'chamber' else compose(mood, dur, era, rng)
     fs = fluidsynth.Synth(samplerate=float(SR), gain=0.5); sfid = fs.sfload(SF)
     for c, p in chans.items(): fs.program_select(c, sfid, 0, p)
     fs.program_select(9, sfid, 128, 48 if era == '1700s' else 0)   # orchestral drum kit
-    try: fs.set_reverb(0.95, 0.5, 1.0, 0.85) if style == 'chamber' else fs.set_reverb(0.85, 0.35, 0.95, 0.75)
+    try: fs.set_reverb(0.95, 0.5, 1.0, 0.85) if style in ('chamber', 'mystery') else fs.set_reverb(0.85, 0.35, 0.95, 0.75)
     except Exception: pass
     offs = [(t + L, 0, c, n) for t, c, n, v, L in ev]; ons = [(t, 1, c, n, v) for t, c, n, v, L in ev]
     q = sorted([(e[0], e[1], e) for e in ons + offs], key=lambda x: (x[0], x[1])); out = []; now = 0.0
