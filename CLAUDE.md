@@ -164,6 +164,16 @@ take two runs.
   jinnah47, patel47, sikh47, punjabi_muslim, judge47...). Render started the same run (sbplan listed it once scripted). Next: Rann of Kutch (15 Dec).
 - Trial review on 5 Dec 2026.
 
+## Second channel: Inheritology (owner, 8 Dec 2026; built in this repo as brand id "lastword", first called The Last Word)
+- True stories of famous wills and inheritance fights. Episode 1 = `lw-helmsley` (tools/storyboard/lw_helmsley2.py), 18.5 min.
+- Approved look (owner, 7 Dec: "that better now"): no cartoon people, documents/photo cut-outs/props on a lit table (`table`, `stage`),
+  satellite map (`sat`) only where geography matters, Eric voice (`narratorRef: tts/ref-eric.wav`), real Kevin MacLeod music + SFX Kit
+  (studio/refmix.py, credits in summary.json `musicCredits`, must go in the description), the SCREEN CHECK before every render.
+- Brand kit in `brand/inheritology/` (logo, banner, watermark, channel.md with the description/keywords, thumbnails via make_thumb.py).
+- The topic is crowded with new faceless channels (Inheritance Wars x6, Heir Court, Probate Noir...); check their sizes on NexLev after
+  12 Dec (free weekly limit was used up on 8 Dec) before planning more episodes.
+- Turbo leaks memory on long voice runs (killed near 6.2 GB): rerun and the cached clips carry on.
+
 ## Map of the repo
 - `smoke/`: STYLE.md (all writing/editing/thumbnail rules), RUNBOOK.md (the daily run), plan.json + sbplan.py (calendar
   and jobs), make_meta.py (titles/descriptions/tags/comments), make_thumb_sb.py + thumb2.html (thumbnails), portrait.py
