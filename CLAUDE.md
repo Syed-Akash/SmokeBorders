@@ -161,7 +161,8 @@ take two runs.
   quote and the BBC 2007 headline "Partitioning India over lunch"); 25 photos (Mahajan's refused: GODL-India licence); thumbnails on Radcliffe,
   Mountbatten and Jinnah portraits (Radcliffe is CC BY 3.0, credit Elliott & Fry). New parts headworks, mapdesk (red line drawn, draft vs final),
   bungalow, fan, refugee-train roofs, India/Pakistan flags; hats gandhi/karakul; 1947 presets (mountbatten47, radcliffe47, beaumont47, nehru47,
-  jinnah47, patel47, sikh47, punjabi_muslim, judge47...). Render started the same run (sbplan listed it once scripted). Next: Rann of Kutch (15 Dec).
+  jinnah47, patel47, sikh47, punjabi_muslim, judge47...). Rendered the same run (29.8 min, Turbo, one --resume after the 2-hour limit); Shorts 51 s / 48 s; kit sent for 12/13/14 Dec.
+  Nit: the chapter card says "Lunch at Viceroy's House" but the lunch's place isn't in an opened source (narration avoids it). Next: Rann of Kutch (15 Dec).
 - Trial review on 5 Dec 2026.
 
 ## Map of the repo
