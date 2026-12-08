@@ -169,7 +169,8 @@ take two runs.
   sound, SCREEN CHECK; no cartoon actors), an original thumbnail design per episode (templates retired), a hot-take pinned
   comment, and topics the owner picks from 5 never-told proposals (sbplan PROPOSE job, `sbplan.py approve <slot> <n>`,
   smoke/proposals/). The 15 Dec slot (sb-rann-kutch) and the later ideas are unapproved, so the next run proposes 5.
-  The scheduled task was recreated with tools/prompts/smoke-daily.md (old run history deleted at the owner's request).
+  New scheduled task trig_01Hue7nyJwRVU59JFd759JBr runs tools/prompts/smoke-daily.md; the old one (trig_01UBSEmGhwFevoJMbmNuMG8E, made
+  outside a chat) can only be deleted by the owner, which also deletes its run history.
 
 ## Second channel: Inheritology (owner, 8 Dec 2026; built in this repo as brand id "lastword", first called The Last Word)
 - True stories of famous wills and inheritance fights. Episode 1 = `lw-helmsley` (tools/storyboard/lw_helmsley2.py), 18.5 min.
