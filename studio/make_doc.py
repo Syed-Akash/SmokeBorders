@@ -63,7 +63,21 @@ def build(story, k):
         except Exception as e:
             engine = 'kokoro'; open(os.path.join(HERE, 'tts', 'engine.txt'), 'w').write('kokoro (Turbo failed: %s)\n' % str(e)[:300])
             print('Chatterbox Turbo unavailable, narrating with Kokoro:', e, file=sys.stderr)
+    # story 'recorded' (a folder under studio/ with index.json {line text: wav}) = the owner's own voice (8 Dec 2026):
+    # a line found there is used as recorded; any other line falls back to the narrator below
+    rec = {}
+    if story.get('recorded'):
+        rdir = os.path.join(HERE, story['recorded'])
+        if os.path.exists(os.path.join(rdir, 'index.json')): rec = {clean(t): os.path.join(rdir, f) for t, f in json.load(open(os.path.join(rdir, 'index.json'))).items()}
+    def recorded(text):
+        import soundfile as sf
+        a, r = sf.read(rec[clean(text)], dtype='float32')
+        if a.ndim > 1: a = a.mean(1)
+        if r != SR:
+            from scipy.signal import resample_poly; from math import gcd; g = gcd(SR, r); a = resample_poly(a, SR // g, r // g).astype(np.float32)
+        return a
     def say(text, sp=.95):
+        if clean(text) in rec: return recorded(text)
         if engine != 'turbo': return measure(text, sp)
         return cached(('turbo', story.get('narratorRef') or narr or 'flagbomb', clean(text)), lambda: turbo.speak(clean(text), refs[None], SR))
     def say_as(who, text):
