@@ -127,6 +127,10 @@
     if (s.hat === 'stahlhelm') { c.fillStyle = hc; c.beginPath(); c.moveTo(hx - R * 1.15, ht + R * .75); c.lineTo(hx - R * 1.0, ht + R * .3); c.bezierCurveTo(hx - R * 1.05, ht - R * .8, hx + R * 1.05, ht - R * .8, hx + R * 1.0, ht + R * .3); c.lineTo(hx + R * 1.15, ht + R * .75); c.lineTo(hx + R * .85, ht + R * .55); c.lineTo(hx - R * .85, ht + R * .55); c.closePath(); c.fill(); outline(c, lw) }
     if (s.hat === 'adrian') { c.fillStyle = hc; ell(c, hx, ht + R * .3, R * 1.2, R * .18); c.fill(); outline(c, lw * .7); c.beginPath(); c.moveTo(hx - R * .9, ht + R * .3); c.bezierCurveTo(hx - R * .9, ht - R * .7, hx + R * .9, ht - R * .7, hx + R * .9, ht + R * .3); c.closePath(); c.fill(); outline(c, lw);
       c.beginPath(); c.moveTo(hx - R * .5, ht - R * .35); c.quadraticCurveTo(hx, ht - R * .95, hx + R * .5, ht - R * .35); c.lineWidth = R * .16; c.strokeStyle = shade(hc, .2); c.stroke() }
+    // South Asia 1947 (Smoke & Borders, Ferozepur): the white Gandhi cap and Jinnah's karakul
+    if (s.hat === 'gandhi') { c.fillStyle = hc; c.beginPath(); c.moveTo(hx - R * .92, ht + R * .3); c.lineTo(hx - R * .78, ht - R * .3); c.quadraticCurveTo(hx, ht - R * .5, hx + R * .78, ht - R * .3); c.lineTo(hx + R * .92, ht + R * .3); c.closePath(); c.fill(); outline(c, lw * .7); c.strokeStyle = shade(hc, .18); c.lineWidth = lw * .5; c.beginPath(); c.moveTo(hx - R * .8, ht - R * .1); c.lineTo(hx + R * .8, ht - R * .1); c.stroke() }
+    if (s.hat === 'karakul') { c.fillStyle = hc; c.beginPath(); c.moveTo(hx - R * .82, ht + R * .3); c.lineTo(hx - R * .72, ht - R * .55); c.quadraticCurveTo(hx, ht - R * .72, hx + R * .72, ht - R * .55); c.lineTo(hx + R * .82, ht + R * .3); c.closePath(); c.fill(); outline(c, lw * .7);
+      c.fillStyle = shade(hc, .25); for (let i = 0; i < 14; i++) { ell(c, hx - R * .6 + (i % 7) * R * .2, ht - R * .3 + Math.floor(i / 7) * R * .35, R * .07, R * .05); c.fill() } }
     if (s.hat === 'turban') { for (let i = 0; i < 3; i++) { ell(c, hx, ht + R * .05 - i * R * .3, R * (1.1 - i * .12), R * .4); c.fillStyle = i % 2 ? shade(hc, .15) : hc; c.fill(); outline(c, lw * .7) } }
     c.restore();
   };
@@ -226,6 +230,26 @@
     us_soldier61: { coat: '#5a6040', coat2: '#4a5034', hat: 'helmet', hatCol: '#4a5236', trim: '#3a3e2a', hairStyle: 'short', hair: '#8a5a32' },
     // Cuban Missile Crisis (3 Dec 2026): Soviet submariners (striped vest, navy cap), their officers, US Navy officers in khaki, a U-2 pilot,
     // Kremlin and White House men in suits, a Soviet missile soldier in civilian disguise (Anadyr), a Cuban militiaman
+    // Punjab, August 1947 (Ferozepur episode)
+    mountbatten47: { coat: '#eeece4', coat2: '#e2dfd4', hat: 'kepi', hatCol: '#f4f2ec', trim: '#d4a72c', hairStyle: 'short', hair: '#3b2a1a', epaulettes: 1, medal: 1 },
+    radcliffe47: { coat: '#2e3036', coat2: '#f0ece2', trim: '#4a4a52', hairStyle: 'short', hair: '#7a6a58', glasses: 1 },
+    beaumont47: { coat: '#5a5648', coat2: '#efe9dc', trim: '#6a6458', hairStyle: 'short', hair: '#8a6a3a' },
+    raj_official: { coat: '#d8d0bc', coat2: '#f0ece2', trim: '#8a7a5a', hairStyle: 'short', hair: '#8a8478', beard: 'mustache' },
+    british_general47: { coat: '#8a7a50', coat2: '#e9e2d0', hat: 'kepi', hatCol: '#7a6a42', trim: '#b3202a', hairStyle: 'short', hair: '#a8a49a', epaulettes: 1, medal: 1 },
+    nehru47: { coat: '#e6dfcc', coat2: '#f2eee4', hat: 'gandhi', hatCol: '#f6f4ee', trim: '#b3202a', hairStyle: 'short', hair: '#6a6458', skin: '#dcae80' },
+    patel47: { coat: '#f0ece0', coat2: '#e4ddcc', trim: '#a8a090', hairStyle: 'short', hair: '#e0dcd4', skin: '#c89060' },
+    jinnah47: { coat: '#26262c', coat2: '#f0ece2', hat: 'karakul', hatCol: '#3a3836', trim: '#1f6a3a', hairStyle: 'short', hair: '#d8d3cb', skin: '#dcb490' },
+    league_lawyer: { coat: '#2a2a30', coat2: '#f0ece2', hat: 'karakul', hatCol: '#2a2826', trim: '#1f6a3a', hairStyle: 'short', hair: '#2a2420', skin: '#c89868', glasses: 1 },
+    congress_lawyer: { coat: '#e8e2d0', coat2: '#f2eee4', hat: 'gandhi', hatCol: '#f6f4ee', trim: '#d8822a', hairStyle: 'short', hair: '#6a6458', skin: '#c89060', glasses: 1 },
+    judge47: { coat: '#1c1c22', coat2: '#f0ece2', trim: '#3a3a42', hairStyle: 'short', hair: '#c8c2b8', skin: '#c89060', glasses: 1 },
+    sikh47: { coat: '#e8e2d0', coat2: '#d8d0bc', hat: 'turban', hatCol: '#2a4a8a', trim: '#7a7060', hairStyle: 'short', hair: '#1c1a1a', beard: 'full', skin: '#c89060' },
+    sikh_farmer: { coat: '#d9d2c0', coat2: '#a8a090', hat: 'turban', hatCol: '#d8822a', trim: '#7a7060', hairStyle: 'short', hair: '#1c1a1a', beard: 'full', skin: '#b88050' },
+    punjabi_muslim: { coat: '#d9d2c0', coat2: '#c8c0ac', hat: 'turban', hatCol: '#f0ece0', trim: '#4a6a3a', hairStyle: 'short', hair: '#1c1a1a', beard: 'full', skin: '#c08858' },
+    punjabi_hindu: { coat: '#e0d8c4', coat2: '#c8c0ac', hat: 'gandhi', hatCol: '#f2f0e8', trim: '#8a6a3a', hairStyle: 'short', hair: '#2a2420', beard: 'mustache', skin: '#c89060' },
+    punjabi_woman: { coat: '#8a3a5a', coat2: '#d8b8a0', trim: '#c8a040', hairStyle: 'long', hair: '#1c1a1a', female: 1, skin: '#c89060' },
+    indian_sepoy: { coat: '#8a7a50', coat2: '#7a6a42', hat: 'turban', hatCol: '#7a6a42', trim: '#3a3226', hairStyle: 'short', hair: '#1c1a1a', beard: 'mustache', skin: '#b88050' },
+    clerk47: { coat: '#e8e2d0', coat2: '#d8d0bc', hat: 'gandhi', hatCol: '#f4f2ea', trim: '#6a6458', hairStyle: 'short', hair: '#1c1a1a', skin: '#c08858', glasses: 1 },
+    maharaja: { coat: '#c8a040', coat2: '#8a1a2a', hat: 'turban', hatCol: '#d8822a', trim: '#e8c860', hairStyle: 'short', hair: '#1c1a1a', beard: 'mustache', skin: '#c89060', medal: 1, sash: '#2a4a8a' },
     soviet_sub: { coat: '#1a1e2a', coat2: '#e8ecf2', hat: 'sailor', hatCol: '#1a1e2a', trim: '#2a4a9a', hairStyle: 'short', hair: '#4a3626' },
     sub_officer: { coat: '#161a24', coat2: '#e9e2d0', hat: 'kepi', hatCol: '#161a24', trim: '#d4a72c', hairStyle: 'short', hair: '#3b2a1a', epaulettes: 1 },
     us_navy62: { coat: '#b8a878', coat2: '#a89868', hat: 'kepi', hatCol: '#b8a878', trim: '#d4a72c', hairStyle: 'short', hair: '#6b4a2a' },
