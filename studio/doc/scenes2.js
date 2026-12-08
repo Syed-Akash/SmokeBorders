@@ -254,7 +254,7 @@
     for (let i = 0; i < cols.length; i++) { c.fillStyle = cols[i]; c.beginPath(); const n = cols.length;
       const a = i / n, b = (i + 1) / n; c.moveTo(x, y + h * a); for (let s = 0; s <= 12; s++) { const f = s / 12; c.lineTo(x + w * f, y + h * a + Math.sin(f * 5 - u * 4) * h * .08 * f) } for (let s = 12; s >= 0; s--) { const f = s / 12; c.lineTo(x + w * f, y + h * b + Math.sin(f * 5 - u * 4) * h * .08 * f) } c.fill() }
     if (cols === FLAGS.jp) { const dy = Math.sin(.5 * 5 - u * 4) * h * .08 * .5; c.fillStyle = '#bc002d'; c.beginPath(); c.arc(x + w * .5, y + h * .5 + dy, h * .3, 0, 7); c.fill() } }
-  const FLAGS = { us: ['#b22234', '#fff', '#b22234', '#fff', '#b22234', '#fff', '#b22234'], uk: ['#012169', '#c8102e', '#012169'], hbc: ['#c8102e', '#c8102e', '#fff'], fr: ['#0055a4', '#fff', '#ef4135'], de: ['#000', '#fff', '#c00'], ru: ['#fff', '#0039a6', '#d52b1e'], jp: ['#fff', '#fff', '#fff'], cu: ['#002a8f', '#fff', '#002a8f', '#fff', '#002a8f'], pe: ['#d91023', '#fff', '#d91023'], red: ['#b3161c'], white: ['#eee'] };
+  const FLAGS = { us: ['#b22234', '#fff', '#b22234', '#fff', '#b22234', '#fff', '#b22234'], uk: ['#012169', '#c8102e', '#012169'], hbc: ['#c8102e', '#c8102e', '#fff'], fr: ['#0055a4', '#fff', '#ef4135'], de: ['#000', '#fff', '#c00'], ru: ['#fff', '#0039a6', '#d52b1e'], jp: ['#fff', '#fff', '#fff'], cu: ['#002a8f', '#fff', '#002a8f', '#fff', '#002a8f'], pe: ['#d91023', '#fff', '#d91023'], red: ['#b3161c'], white: ['#eee'], in: ['#ff9933', '#fff', '#138808'], pk: ['#01411c'] };
   function ship(c, x, y, s, u, o = {}) {   // a sailing warship (o.steam adds a funnel and smoke)
     c.save(); c.translate(x, y + Math.sin(u * 1.2 + x) * 3 * s); c.scale(s * (o.facing || 1), s); const col = o.col || '#15110d';
     if (o.modern) {   // a 20th-century steel ship (WW2 stories): long low hull, bridge, gun turrets, one funnel, a thin mast; no sails
@@ -657,4 +657,60 @@
     fx(c, W, H, u, [].concat(S.fx || []).concat(S.weather === 'rain' || S.weather === 'storm' ? ['rain'] : S.weather === 'fog' ? ['fog'] : S.weather === 'snow' ? ['snow'] : []));
     vignette(c, W, H, .55); grain(c, W, H, .06);
   };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+// Smoke & Borders, Ferozepur 1947 (8 Dec 2026): headworks (a barrage across a river with sluice gates and a canal leaving it),
+// mapdesk (the Punjab map on a table seen from above, the line drawn in red pencil over p.draw [t0, t1], an optional second line p.alt
+// that is rubbed out / redrawn), bungalow (a white colonial bungalow with a veranda and ceiling fans, p.night), and refugee trains
+// (train part with p.roof = people on the carriage roofs).
+(function (G) {
+  const K = G.SCENE_KIT, { clamp, lerp, io, rnd, glow, smoke } = K, PARTS = G.SCENE_PARTS;
+  PARTS.headworks = (c, W, H, u, p) => {
+    const y = H * (p.y || .62), wy = y + 40, gates = p.gates || 14, x0 = W * (p.x0 != null ? p.x0 : -.05), x1 = W * (p.x1 != null ? p.x1 : 1.05), gw = (x1 - x0) / gates;
+    const g = c.createLinearGradient(0, wy, 0, H); g.addColorStop(0, p.water || '#5a6a62'); g.addColorStop(1, '#1c2622'); c.fillStyle = g; c.fillRect(-300, wy, W + 600, H);
+    c.strokeStyle = 'rgba(230,235,225,.16)'; c.lineWidth = 2; for (let i = 0; i < 50; i++) { const yy = wy + 60 + Math.pow(rnd(i), 1.4) * (H - wy), xx = (rnd(i + 1) * W + u * 40 * (1 + rnd(i + 2))) % (W + 200) - 100; c.beginPath(); c.moveTo(xx, yy); c.lineTo(xx + 40 + rnd(i + 3) * 60, yy); c.stroke() }
+    c.fillStyle = p.col || '#b8ab92'; c.fillRect(x0, y - 70, x1 - x0, 36); c.fillStyle = 'rgba(0,0,0,.25)'; c.fillRect(x0, y - 36, x1 - x0, 6);
+    for (let i = 0; i <= gates; i++) { const x = x0 + i * gw; c.fillStyle = p.col || '#b8ab92'; c.fillRect(x - 14, y - 110, 28, 160); c.fillStyle = 'rgba(0,0,0,.3)'; c.fillRect(x + 6, y - 110, 8, 160);
+      if (i < gates) { const open = p.open != null ? p.open : .35, gx = x + 16, gwid = gw - 32; c.fillStyle = '#4a4a46'; c.fillRect(gx, y - 30 - open * 60, gwid, 60); c.fillStyle = 'rgba(240,245,240,.55)';
+        for (let k = 0; k < 4; k++) { const ph = (u * 1.6 + k * .25 + rnd(i) ) % 1; c.fillRect(gx + rnd(i + k) * gwid * .8, y + 30 + ph * 50, 6, 18) } } }
+    c.fillStyle = '#d8ceb6'; c.fillRect(x0, y - 120, x1 - x0, 12);
+    if (p.canal) { const cx = W * (p.canal.x || .8); c.fillStyle = '#4e6058'; c.beginPath(); c.moveTo(cx - 60, H); c.lineTo(cx - 20, y + 60); c.lineTo(cx + 20, y + 60); c.lineTo(cx + 160, H); c.fill(); c.strokeStyle = '#c8bc9e'; c.lineWidth = 8; c.beginPath(); c.moveTo(cx - 60, H); c.lineTo(cx - 20, y + 60); c.moveTo(cx + 160, H); c.lineTo(cx + 20, y + 60); c.stroke() }
+  };
+  PARTS.mapdesk = (c, W, H, u, p) => {
+    const g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#3a2818'); g.addColorStop(1, '#160d07'); c.fillStyle = g; c.fillRect(-300, -300, W + 600, H + 600);
+    c.save(); c.translate(W * (.5 + (p.fx || 0)), H * (.52 + (p.fy || 0))); c.rotate(p.tilt != null ? p.tilt : -.03); c.scale(p.zoom || 1, p.zoom || 1); const mw = W * .78, mh = H * .82; c.fillStyle = '#e8dcc0'; c.fillRect(-mw / 2, -mh / 2, mw, mh);
+    c.strokeStyle = 'rgba(90,70,40,.18)'; c.lineWidth = 1; for (let i = -6; i <= 6; i++) { c.beginPath(); c.moveTo(i * mw / 12, -mh / 2); c.lineTo(i * mw / 12, mh / 2); c.stroke(); c.beginPath(); c.moveTo(-mw / 2, i * mh / 12); c.lineTo(mw / 2, i * mh / 12); c.stroke() }
+    // rivers: Ravi, Beas and Sutlej, flowing south west
+    const riv = [[[.95, -.5], [.55, -.2], [.2, -.05], [-.5, .25]], [[.9, -.1], [.6, .05], [.3, .12]], [[.95, .2], [.6, .25], [.3, .12], [-.1, .3], [-.55, .5]]];
+    c.strokeStyle = '#5a86a8'; c.lineWidth = 5; for (const r of riv) { c.beginPath(); r.forEach(([a, b], k) => k ? c.lineTo(a * mw / 2, b * mh / 2) : c.moveTo(a * mw / 2, b * mh / 2)); c.stroke() }
+    c.fillStyle = '#3a2a1a'; c.font = `600 ${Math.round(H * .022)}px Georgia, serif`; for (const [t, a, b] of (p.labels || [['LAHORE', -.25, -.25], ['AMRITSAR', .25, -.35], ['FEROZEPUR', .05, .2], ['ZIRA', .35, .3], ['KASUR', -.12, 0]])) { c.beginPath(); c.arc(a * mw / 2, b * mh / 2, 6, 0, 7); c.fill(); c.fillText(t, a * mw / 2 + 12, b * mh / 2 - 8) }
+    const line = (pts, t0, t1, col, w) => { const f = clamp((u - t0) / Math.max(.1, t1 - t0)); if (f <= 0) return; const n = pts.length - 1, upto = f * n; c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.beginPath();
+      for (let k = 0; k <= Math.floor(upto); k++) { const [a, b] = pts[k]; k ? c.lineTo(a * mw / 2, b * mh / 2) : c.moveTo(a * mw / 2, b * mh / 2) } const k = Math.floor(upto); if (k < n) { const [a, b] = pts[k], [a2, b2] = pts[k + 1], r = upto - k; c.lineTo(lerp(a, a2, r) * mw / 2, lerp(b, b2, r) * mh / 2) } c.stroke(); return f };
+    const A = [[.15, -.95], [.05, -.55], [-.02, -.2], [-.05, .05], [.0, .15], [.25, .45], [.4, .95]], B = [[.15, -.95], [.05, -.55], [-.02, -.2], [-.05, .05], [-.12, .2], [-.3, .45], [-.35, .95]];
+    const d = p.draw || [0, 4];
+    if (p.alt) { line(A, d[0], d[1], 'rgba(179,22,28,.85)', 7); const e = p.alt; if (u > e[0]) { c.save(); c.globalAlpha = clamp((u - e[0]) / .8); c.strokeStyle = '#e8dcc0'; c.lineWidth = 16; c.beginPath(); A.slice(3).forEach(([a, b], k) => k ? c.lineTo(a * mw / 2, b * mh / 2) : c.moveTo(a * mw / 2, b * mh / 2)); c.stroke(); c.restore() } line(B, e[0] + .8, e[1], 'rgba(179,22,28,.9)', 7) }
+    else line(p.final ? B : A, d[0], d[1], 'rgba(179,22,28,.9)', 7);
+    if (p.pencil !== false) { const f = clamp((u - d[0]) / Math.max(.1, d[1] - d[0])), P = (p.final || p.alt) ? B : A, k = Math.min(P.length - 2, Math.floor(f * (P.length - 1))), r = f * (P.length - 1) - k, px = lerp(P[k][0], P[k + 1][0], r) * mw / 2, py = lerp(P[k][1], P[k + 1][1], r) * mh / 2;
+      c.save(); c.translate(px, py); c.rotate(-.7); c.fillStyle = '#c8a040'; c.fillRect(0, -6, 150, 12); c.fillStyle = '#b3161c'; c.beginPath(); c.moveTo(0, -6); c.lineTo(-24, 0); c.lineTo(0, 6); c.fill(); c.restore() }
+    c.restore(); glow(c, W * .5, H * .3, W * .6, '255,210,150', .18);
+  };
+  PARTS.bungalow = (c, W, H, u, p) => {
+    const y = H * (p.y || .74), x = W * (p.x || .5), s = (p.s || 1) * H / 1080; c.save(); c.translate(x, y); c.scale(s, s);
+    c.fillStyle = p.col || '#ece4d2'; c.fillRect(-520, -300, 1040, 300); c.fillStyle = '#7a3a2a'; c.beginPath(); c.moveTo(-600, -300); c.lineTo(0, -430); c.lineTo(600, -300); c.fill();
+    c.fillStyle = 'rgba(0,0,0,.18)'; c.fillRect(-520, -300, 1040, 30);
+    for (let i = -4; i <= 4; i++) { c.fillStyle = '#f6f1e6'; c.fillRect(i * 120 - 12, -270, 24, 270) }
+    for (let i = -3; i <= 3; i += 2) { c.fillStyle = p.night ? 'rgba(255,200,120,.85)' : '#3a3a36'; c.fillRect(i * 120 - 40, -230, 80, 130); c.strokeStyle = '#5a4a3a'; c.lineWidth = 4; c.strokeRect(i * 120 - 40, -230, 80, 130) }
+    c.fillStyle = '#9a8a6a'; c.fillRect(-560, -8, 1120, 16); c.restore();
+    if (p.night) glow(c, x, y - 160 * s, 500 * s, '255,190,110', .25);
+  };
+  PARTS.fan = (c, W, H, u, p) => {   // a ceiling fan turning slowly at the top of an interior
+    const x = W * (p.x || .5), y = H * (p.y || .1), r = (p.r || 220) * H / 1080, a = u * (p.speed || 3); c.strokeStyle = '#2a2420'; c.lineWidth = 8; c.beginPath(); c.moveTo(x, 0); c.lineTo(x, y); c.stroke();
+    c.save(); c.translate(x, y); c.scale(1, .25); for (let k = 0; k < 3; k++) { c.rotate(Math.PI * 2 / 3); c.fillStyle = '#4a3a2a'; c.beginPath(); c.ellipse(Math.cos(a) * r * .5, Math.sin(a) * r * .5, r * .5, r * .12, a, 0, 7); c.fill() } c.restore();
+    c.fillStyle = '#2a2420'; c.beginPath(); c.arc(x, y, 16, 0, 7); c.fill() };
+  const T0 = PARTS.train;
+  PARTS.train = (c, W, H, u, p) => { T0(c, W, H, u, p); if (!p.roof) return;
+    const y = H * (p.y || .8); let x = W * (p.x || .5); if (p.drive) { const [a, b, t0, t1] = p.drive, f = clamp((u - t0) / Math.max(.1, t1 - t0), 0, 1); x = W * lerp(a, b, f) } const s = p.s || 1;
+    c.save(); c.translate(x, y); c.scale(s, s); for (let k = 1; k < 4; k++) for (let i = 0; i < p.roof; i++) { const px = -255 - k * 330 + rnd(i + k * 31) * 290, b = Math.sin(u * 3 + i) * 2;
+      c.fillStyle = ['#d9d2c0', '#e8e2d0', '#8a3a3a', '#c8b898', '#3a4a6a'][i % 5]; c.fillRect(px - 9, -205 + b, 18, 32); c.fillStyle = '#c89060'; c.beginPath(); c.arc(px, -214 + b, 9, 0, 7); c.fill();
+      if (i % 3 === 0) { c.fillStyle = ['#2a4a8a', '#d8822a', '#f0ece0'][i % 3 === 0 ? (i % 2) : 2]; c.beginPath(); c.ellipse(px, -222 + b, 11, 7, 0, 0, 7); c.fill() } } c.restore() };
 })(typeof window !== 'undefined' ? window : globalThis);

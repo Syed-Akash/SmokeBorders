@@ -165,10 +165,117 @@
    "angle": "Hidden person: Vasili Arkhipov, the submarine officer who refused to launch."
   },
   {
+   "id": "sb-ferozepur",
+   "title": "Did Mountbatten Move the Border?",
+   "publish": "2026-12-12T16:00:00Z",
+   "status": "scripted",
+   "audience": "South Asia + diaspora, US UK",
+   "shorts": [
+    {
+     "publish": "2026-12-13T16:00:00Z"
+    },
+    {
+     "publish": "2026-12-14T16:00:00Z"
+    }
+   ],
+   "angle": "August 1947, the Radcliffe line in Punjab: Ferozepur and Zira tehsils, first shown on Pakistan's side, end up in India. Hidden person: Christopher Beaumont, Radcliffe's private secretary, who later said the award was changed after a lunch with Mountbatten (his papers/statements reported in 1992). Mountbatten's side and the historians who doubt it, told fairly; Radcliffe burned his papers.",
+   "question": "Was the Punjab line changed at the last minute? Yes or no, and why? 👇",
+   "titleIdeas": [
+    "Did Mountbatten Move the Border?",
+    "The Secretary Who Saw the Map Change",
+    "5 Weeks to Split Punjab"
+   ],
+   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
+  },
+  {
+   "id": "sb-rann-kutch",
+   "title": "The Day a Foreign Court Drew India's Border",
+   "publish": "2026-12-15T16:00:00Z",
+   "status": "idea",
+   "audience": "South Asia + diaspora, US UK",
+   "shorts": [
+    {
+     "publish": "2026-12-16T16:00:00Z"
+    },
+    {
+     "publish": "2026-12-17T16:00:00Z"
+    }
+   ],
+   "angle": "Rann of Kutch: the 1965 clashes, then the 1968 international tribunal (chair Gunnar Lagergren of Sweden; India named Aleš Bebler of Yugoslavia, Pakistan named Nasrollah Entezam of Iran) gives Pakistan about a tenth of its claim; Bebler dissents. Both countries' parliaments erupt. Hidden person: Bebler, outvoted.",
+   "question": "Was the 1968 Kutch award fair to India or to Pakistan? Pick one 👇",
+   "titleIdeas": [
+    "The Day a Foreign Court Drew India's Border",
+    "India and Pakistan Let 3 Judges Decide",
+    "The Judge Who Said No"
+   ],
+   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
+  },
+  {
+   "id": "sb-teen-bigha",
+   "title": "The 178 Metres India Leased to Bangladesh",
+   "publish": "2026-12-18T16:00:00Z",
+   "status": "idea",
+   "audience": "South Asia + diaspora, US UK",
+   "shorts": [
+    {
+     "publish": "2026-12-19T16:00:00Z"
+    },
+    {
+     "publish": "2026-12-20T16:00:00Z"
+    }
+   ],
+   "angle": "Teen Bigha corridor: a strip of Indian land linking the Bangladeshi enclave of Dahagram-Angarpota to Bangladesh, promised in 1974, opened in 1992 amid protests, open 24 hours only from 2011. Hidden person: a Dahagram villager who lived through the curfew years (find a named, sourced one). Both sides: Indian farmers who lost the road vs villagers cut off from their own country.",
+   "question": "Should India have given Bangladesh the corridor? Yes or no 👇",
+   "titleIdeas": [
+    "The 178 Metres India Leased to Bangladesh",
+    "The Village Locked Inside India",
+    "India Rents Bangladesh a Road"
+   ],
+   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned. 8 Dec 2026 check: crowded by views (Travel With Matin 223K and 62K, 3 months ago; Nomadic Indian 1.35M, 5 months). Re-check before WRITE; enclaves angle may be better."
+  },
+  {
+   "id": "sb-enclaves",
+   "title": "The Village Inside a Country Inside a Country",
+   "publish": "2026-12-21T16:00:00Z",
+   "status": "idea",
+   "audience": "South Asia + diaspora, US UK",
+   "shorts": [
+    {
+     "publish": "2026-12-22T16:00:00Z"
+    },
+    {
+     "publish": "2026-12-23T16:00:00Z"
+    }
+   ],
+   "angle": "Cooch Behar enclaves: 162 islands of India and Bangladesh inside each other, including Dahala Khagrabari (a piece of India inside Bangladesh inside India inside Bangladesh), until the 2015 swap when residents chose their nationality. Hidden person: a resident who voted with his feet in 2015 (named in reporting). Origin legends (chess/card games) vs the record.",
+   "question": "Would you have kept your land or your country in 2015? 👇",
+   "titleIdeas": [
+    "The Village Inside a Country Inside a Country",
+    "India and Bangladesh Swapped 162 Villages",
+    "The Border That Was a Chess Game"
+   ],
+   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
+  }
+ ],
+ "later": [
+  "sb-gwadar: crowded (8 Dec 2026 search: ~12 uploads in the last month on \"how Pakistan bought Gwadar from Oman\" (rule: >5). Moved to later.)",
+  "sb-junagadh: crowded (8 Dec 2026 search: 10+ uploads in the last month; History O'Clock on Shah Nawaz Bhutto 15K (1 month); Jist 455K (3 months). Moved to later.)",
+  "Shortest War (Anglo-Zanzibar): too crowded (5 Dec 2026 search)",
+  "Mongols: too broad and crowded",
+  "Ottomans vs Habsburgs",
+  "Sun Tzu one-idea episode",
+  "Partition of India (script started: https://claude.ai/artifact/2xTYzQNj8UmX4jcW6mKD3S); fold into Ferozepur/Junagadh instead"
+ ],
+ "reviewTrial": "2026-12-05",
+ "redo": [],
+ "redoNote": "Owner, 17 Nov 2026: the old channel is deleted, so the redos are regular new-channel episodes in 'episodes' (AmRev 18 Nov, Rome 24 Nov, Korea 30 Nov). Korea still needs its dialogue pass here; when done, set its episode status to scripted (sbplan.py set sb-korea-38th scripted) and empty this list.",
+ "strategyNote": "Owner, 5 Dec 2026: long videos at 0 impressions, Shorts stall at 50-200. New topics from 12 Dec: two-sided, uncrowded, debate question pinned (STYLE.md section 0). Kits already made (Berlin Wall 6 Dec, Cuban Missile 9 Dec) stay; the owner decides whether to post them.",
+ "droppedEpisodes": [
+  {
    "id": "sb-gwadar",
    "title": "Pakistan Bought This City. India Said No First.",
    "publish": "2026-12-12T16:00:00Z",
-   "status": "idea",
+   "status": "crowded",
    "audience": "South Asia + diaspora, US UK",
    "shorts": [
     {
@@ -185,13 +292,13 @@
     "The Woman Who Bought Pakistan a Port",
     "Why Oman SOLD Gwadar"
    ],
-   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
+   "note": "8 Dec 2026 search: ~12 uploads in the last month on \"how Pakistan bought Gwadar from Oman\" (rule: >5). Moved to later."
   },
   {
    "id": "sb-junagadh",
    "title": "The Nawab Who Chose Pakistan",
    "publish": "2026-12-15T16:00:00Z",
-   "status": "idea",
+   "status": "crowded",
    "audience": "South Asia + diaspora, US UK",
    "shorts": [
     {
@@ -208,110 +315,7 @@
     "Bhutto's Father Gave Away a Kingdom",
     "The State That Joined Pakistan for 2 Months"
    ],
-   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
-  },
-  {
-   "id": "sb-ferozepur",
-   "title": "Did Mountbatten Move the Border?",
-   "publish": "2026-12-18T16:00:00Z",
-   "status": "idea",
-   "audience": "South Asia + diaspora, US UK",
-   "shorts": [
-    {
-     "publish": "2026-12-19T16:00:00Z"
-    },
-    {
-     "publish": "2026-12-20T16:00:00Z"
-    }
-   ],
-   "angle": "August 1947, the Radcliffe line in Punjab: Ferozepur and Zira tehsils, first shown on Pakistan's side, end up in India. Hidden person: Christopher Beaumont, Radcliffe's private secretary, who later said the award was changed after a lunch with Mountbatten (his papers/statements reported in 1992). Mountbatten's side and the historians who doubt it, told fairly; Radcliffe burned his papers.",
-   "question": "Was the Punjab line changed at the last minute? Yes or no, and why? 👇",
-   "titleIdeas": [
-    "Did Mountbatten Move the Border?",
-    "The Secretary Who Saw the Map Change",
-    "5 Weeks to Split Punjab"
-   ],
-   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
-  },
-  {
-   "id": "sb-rann-kutch",
-   "title": "The Day a Foreign Court Drew India's Border",
-   "publish": "2026-12-21T16:00:00Z",
-   "status": "idea",
-   "audience": "South Asia + diaspora, US UK",
-   "shorts": [
-    {
-     "publish": "2026-12-22T16:00:00Z"
-    },
-    {
-     "publish": "2026-12-23T16:00:00Z"
-    }
-   ],
-   "angle": "Rann of Kutch: the 1965 clashes, then the 1968 international tribunal (chair Gunnar Lagergren of Sweden; India named Aleš Bebler of Yugoslavia, Pakistan named Nasrollah Entezam of Iran) gives Pakistan about a tenth of its claim; Bebler dissents. Both countries' parliaments erupt. Hidden person: Bebler, outvoted.",
-   "question": "Was the 1968 Kutch award fair to India or to Pakistan? Pick one 👇",
-   "titleIdeas": [
-    "The Day a Foreign Court Drew India's Border",
-    "India and Pakistan Let 3 Judges Decide",
-    "The Judge Who Said No"
-   ],
-   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
-  },
-  {
-   "id": "sb-teen-bigha",
-   "title": "The 178 Metres India Leased to Bangladesh",
-   "publish": "2026-12-24T16:00:00Z",
-   "status": "idea",
-   "audience": "South Asia + diaspora, US UK",
-   "shorts": [
-    {
-     "publish": "2026-12-25T16:00:00Z"
-    },
-    {
-     "publish": "2026-12-26T16:00:00Z"
-    }
-   ],
-   "angle": "Teen Bigha corridor: a strip of Indian land linking the Bangladeshi enclave of Dahagram-Angarpota to Bangladesh, promised in 1974, opened in 1992 amid protests, open 24 hours only from 2011. Hidden person: a Dahagram villager who lived through the curfew years (find a named, sourced one). Both sides: Indian farmers who lost the road vs villagers cut off from their own country.",
-   "question": "Should India have given Bangladesh the corridor? Yes or no 👇",
-   "titleIdeas": [
-    "The 178 Metres India Leased to Bangladesh",
-    "The Village Locked Inside India",
-    "India Rents Bangladesh a Road"
-   ],
-   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
-  },
-  {
-   "id": "sb-enclaves",
-   "title": "The Village Inside a Country Inside a Country",
-   "publish": "2026-12-27T16:00:00Z",
-   "status": "idea",
-   "audience": "South Asia + diaspora, US UK",
-   "shorts": [
-    {
-     "publish": "2026-12-28T16:00:00Z"
-    },
-    {
-     "publish": "2026-12-29T16:00:00Z"
-    }
-   ],
-   "angle": "Cooch Behar enclaves: 162 islands of India and Bangladesh inside each other, including Dahala Khagrabari (a piece of India inside Bangladesh inside India inside Bangladesh), until the 2015 swap when residents chose their nationality. Hidden person: a resident who voted with his feet in 2015 (named in reporting). Origin legends (chess/card games) vs the record.",
-   "question": "Would you have kept your land or your country in 2015? 👇",
-   "titleIdeas": [
-    "The Village Inside a Country Inside a Country",
-    "India and Bangladesh Swapped 162 Villages",
-    "The Border That Was a Chess Game"
-   ],
-   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
+   "note": "8 Dec 2026 search: 10+ uploads in the last month; History O'Clock on Shah Nawaz Bhutto 15K (1 month); Jist 455K (3 months). Moved to later."
   }
- ],
- "later": [
-  "Shortest War (Anglo-Zanzibar): too crowded (5 Dec 2026 search)",
-  "Mongols: too broad and crowded",
-  "Ottomans vs Habsburgs",
-  "Sun Tzu one-idea episode",
-  "Partition of India (script started: https://claude.ai/artifact/2xTYzQNj8UmX4jcW6mKD3S); fold into Ferozepur/Junagadh instead"
- ],
- "reviewTrial": "2026-12-05",
- "redo": [],
- "redoNote": "Owner, 17 Nov 2026: the old channel is deleted, so the redos are regular new-channel episodes in 'episodes' (AmRev 18 Nov, Rome 24 Nov, Korea 30 Nov). Korea still needs its dialogue pass here; when done, set its episode status to scripted (sbplan.py set sb-korea-38th scripted) and empty this list.",
- "strategyNote": "Owner, 5 Dec 2026: long videos at 0 impressions, Shorts stall at 50-200. New topics from 12 Dec: two-sided, uncrowded, debate question pinned (STYLE.md section 0). Kits already made (Berlin Wall 6 Dec, Cuban Missile 9 Dec) stay; the owner decides whether to post them."
+ ]
 }

@@ -93,5 +93,29 @@
   "license": "CC BY-SA 4.0",
   "artist": "Image courtesy by Olga Arkhipova",
   "credit": "https://www.learning-mind.com/vasili-arkhipov"
+ },
+ "radcliffe": {
+  "title": "File:Cyril-John-Radcliffe-1st-Viscount-Radcliffe.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Cyril-John-Radcliffe-1st-Viscount-Radcliffe.jpg/500px-Cyril-John-Radcliffe-1st-Viscount-Radcliffe.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyril-John-Radcliffe-1st-Viscount-Radcliffe.jpg",
+  "license": "CC BY 3.0",
+  "artist": "Elliott &amp; Fry",
+  "credit": "https://www.npg.org.uk/collections/search/portrait/mw102713/Cyril-John-Radcliffe-1st-Viscount-Radcliffe"
+ },
+ "mountbatten": {
+  "title": "File:Admiral Lord Louis Mountbatten, GCVO, KCB, DSO. (1945) (Art.IWM ART LD 5840).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Admiral_Lord_Louis_Mountbatten%2C_GCVO%2C_KCB%2C_DSO._%281945%29_%28Art.IWM_ART_LD_5840%29.jpg/960px-Admiral_Lord_Louis_Mountbatten%2C_GCVO%2C_KCB%2C_DSO._%281945%29_%28Art.IWM_ART_LD_5840%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Admiral_Lord_Louis_Mountbatten,_GCVO,_KCB,_DSO._(1945)_(Art.IWM_ART_LD_5840).jpg",
+  "license": "Public domain",
+  "artist": "Bernard Hailstone",
+  "credit": "http://www.iwm.org.uk/collections/item/object/11897\n\n\n\n\n\nThis photograph Art.IWM ART LD 5840 comes from the collections of the Imperial War Museums."
+ },
+ "jinnah": {
+  "title": "File:Jinnah portrait.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Jinnah_portrait.jpg/1280px-Jinnah_portrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jinnah_portrait.jpg",
+  "license": "Public domain",
+  "artist": "Ministry of Information &amp; Broadcasting, Government of Pakistan.",
+  "credit": "Quaid Azam Muhammad Ali Jinnah, An album of photographs, published by Ministry of Information &amp; Broadcasting, Government of Pakistan."
  }
 }

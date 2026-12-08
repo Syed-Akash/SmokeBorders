@@ -154,6 +154,14 @@ take two runs.
   12 Dec: sb-gwadar, sb-junagadh, sb-ferozepur, sb-rann-kutch, sb-teen-bigha, sb-enclaves, each with `angle`, `question` and `titleIdeas`.
   make_meta.py now writes "📚 Main sources" (1-2, from `keySources` or the first two) and pins the `question`. Berlin Wall (6 Dec) and
   Cuban Missile (9 Dec) kits were already sent; the owner decides whether to post them.
+- **8 Dec 2026 run:** YouTube check before WRITE: Gwadar (~12 uploads on "Pakistan bought Gwadar" in the last month) and Junagadh (10+ in a month,
+  Shah Nawaz Bhutto video 15K) are too crowded and moved to `later`; Teen Bigha is crowded by views (re-check before its WRITE). Ferozepur took the
+  12 Dec slot: `sb-ferozepur` written and `scripted` (tools/storyboard/ferozepur.py), 3,600 words + 25 acted scenes, 14 chapters, ~33 min with Kokoro,
+  hidden person Christopher Beaumont (Radcliffe's secretary; Wikipedia has little on him, so his claims stay attributed: the "must take the blame"
+  quote and the BBC 2007 headline "Partitioning India over lunch"); 25 photos (Mahajan's refused: GODL-India licence); thumbnails on Radcliffe,
+  Mountbatten and Jinnah portraits (Radcliffe is CC BY 3.0, credit Elliott & Fry). New parts headworks, mapdesk (red line drawn, draft vs final),
+  bungalow, fan, refugee-train roofs, India/Pakistan flags; hats gandhi/karakul; 1947 presets (mountbatten47, radcliffe47, beaumont47, nehru47,
+  jinnah47, patel47, sikh47, punjabi_muslim, judge47...). Render started the same run (sbplan listed it once scripted). Next: Rann of Kutch (15 Dec).
 - Trial review on 5 Dec 2026.
 
 ## Map of the repo

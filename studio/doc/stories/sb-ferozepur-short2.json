@@ -1,0 +1,594 @@
+{
+ "brand": "smoke",
+ "narrator": "bm_george",
+ "era": "1945",
+ "musicEra": "modern",
+ "places": {
+  "Lahore": [
+   74.34,
+   31.55
+  ],
+  "Amritsar": [
+   74.87,
+   31.63
+  ],
+  "Ferozepur": [
+   74.61,
+   30.92
+  ],
+  "Zira": [
+   74.99,
+   30.97
+  ],
+  "Kasur": [
+   74.45,
+   31.12
+  ],
+  "Delhi": [
+   77.21,
+   28.61
+  ],
+  "Bikaner": [
+   73.31,
+   28.02
+  ],
+  "Gurdaspur": [
+   75.4,
+   32.04
+  ],
+  "Pathankot": [
+   75.64,
+   32.27
+  ],
+  "Hussainiwala": [
+   74.55,
+   31.0
+  ],
+  "Karachi": [
+   67.0,
+   24.86
+  ],
+  "Sri Ganganagar": [
+   73.88,
+   29.9
+  ],
+  "Calcutta": [
+   88.36,
+   22.57
+  ],
+  "Jullundur": [
+   75.58,
+   31.33
+  ],
+  "Nankana Sahib": [
+   73.71,
+   31.45
+  ],
+  "Rawalpindi": [
+   73.05,
+   33.6
+  ]
+ },
+ "cast": {
+  "MAN1": {
+   "preset": "punjabi_hindu",
+   "name": "A shopkeeper"
+  },
+  "MAN2": {
+   "preset": "punjabi_muslim",
+   "name": "His neighbour"
+  },
+  "CLERK": {
+   "preset": "clerk",
+   "name": "A London clerk"
+  },
+  "RAD": {
+   "preset": "radcliffe47",
+   "name": "Sir Cyril Radcliffe"
+  },
+  "JIN": {
+   "preset": "jinnah47",
+   "name": "Muhammad Ali Jinnah"
+  },
+  "MB": {
+   "preset": "mountbatten47",
+   "name": "Lord Mountbatten"
+  },
+  "LEAGUE": {
+   "preset": "league_lawyer",
+   "name": "A Muslim League lawyer"
+  },
+  "CONG": {
+   "preset": "congress_lawyer",
+   "name": "A Congress lawyer"
+  },
+  "SIKH": {
+   "preset": "sikh47",
+   "name": "A Sikh villager"
+  },
+  "SIKH2": {
+   "preset": "sikh_farmer",
+   "name": "Another villager"
+  },
+  "BEAU": {
+   "preset": "beaumont47",
+   "name": "Christopher Beaumont"
+  },
+  "AIDE": {
+   "preset": "raj_official",
+   "name": "A Viceroy's aide",
+   "spec": {
+    "beard": "none"
+   }
+  },
+  "AIDE2": {
+   "preset": "raj_official",
+   "name": "Another aide"
+  },
+  "ZIRVI": {
+   "preset": "punjabi_muslim",
+   "name": "A Muslim farmer of Zira"
+  },
+  "FARMER": {
+   "preset": "sikh_farmer",
+   "name": "His Sikh neighbour"
+  },
+  "BIKOFF": {
+   "preset": "clerk47",
+   "name": "A Bikaner official",
+   "spec": {
+    "hat": "turban",
+    "hatCol": "#d8822a"
+   }
+  },
+  "BIKOFF2": {
+   "preset": "clerk47",
+   "name": "Another official",
+   "spec": {
+    "hat": "turban",
+    "hatCol": "#c8102e",
+    "glasses": 0
+   }
+  },
+  "GOVAIDE": {
+   "preset": "raj_official",
+   "name": "A Punjab official",
+   "spec": {
+    "beard": "none",
+    "hair": "#5a3b22"
+   }
+  },
+  "GOV": {
+   "preset": "raj_official",
+   "name": "A senior Punjab official"
+  },
+  "NEHRU": {
+   "preset": "nehru47",
+   "name": "Jawaharlal Nehru"
+  },
+  "WAITER": {
+   "preset": "indian_sepoy",
+   "name": "A waiter",
+   "spec": {
+    "coat": "#f0ece2",
+    "hatCol": "#f0ece2"
+   }
+  },
+  "WAITER2": {
+   "preset": "indian_sepoy",
+   "name": "Another waiter",
+   "spec": {
+    "coat": "#f0ece2",
+    "hatCol": "#c8102e"
+   }
+  },
+  "OFF1": {
+   "preset": "raj_official",
+   "name": "A British official"
+  },
+  "OFF2": {
+   "preset": "british_general47",
+   "name": "A British officer"
+  },
+  "CHEEMA": {
+   "preset": "league_lawyer",
+   "name": "Mushtaq Ahmed Cheema",
+   "spec": {
+    "glasses": 0
+   }
+  },
+  "CLERK2": {
+   "preset": "clerk47",
+   "name": "A district clerk"
+  },
+  "LIAQ": {
+   "preset": "league_lawyer",
+   "name": "A League leader",
+   "spec": {
+    "glasses": 1,
+    "beard": "mustache"
+   }
+  },
+  "LHR": {
+   "preset": "sikh47",
+   "name": "A Sikh from Lahore"
+  },
+  "LHR2": {
+   "preset": "punjabi_hindu",
+   "name": "His friend"
+  },
+  "TREAS": {
+   "preset": "clerk",
+   "name": "A Treasury clerk"
+  },
+  "IND": {
+   "preset": "punjabi_hindu",
+   "name": "A man from Ferozepur"
+  },
+  "PAK": {
+   "preset": "punjabi_muslim",
+   "name": "A man from Kasur"
+  },
+  "BOY": {
+   "preset": "sikh47",
+   "name": "A boy",
+   "spec": {
+    "beard": "none",
+    "hatCol": "#d8822a"
+   }
+  },
+  "GRANDPA": {
+   "preset": "sikh_farmer",
+   "name": "His grandfather",
+   "spec": {
+    "hair": "#e0dcd4"
+   }
+  }
+ },
+ "voices": {
+  "MAN1": "am_puck",
+  "MAN2": "bm_lewis",
+  "CLERK": "bm_daniel",
+  "RAD": "bm_fable",
+  "JIN": "bm_daniel",
+  "MB": "bm_lewis",
+  "LEAGUE": "am_fenrir",
+  "CONG": "am_michael",
+  "SIKH": "am_fenrir",
+  "SIKH2": "am_puck",
+  "BEAU": "bm_lewis",
+  "AIDE": "bm_daniel",
+  "AIDE2": "bm_fable",
+  "ZIRVI": "am_michael",
+  "FARMER": "am_fenrir",
+  "BIKOFF": "am_puck",
+  "BIKOFF2": "am_adam",
+  "GOVAIDE": "bm_daniel",
+  "GOV": "bm_fable",
+  "NEHRU": "am_adam",
+  "WAITER": "am_puck",
+  "WAITER2": "am_michael",
+  "OFF1": "bm_daniel",
+  "OFF2": "bm_fable",
+  "CHEEMA": "am_michael",
+  "CLERK2": "am_puck",
+  "LIAQ": "am_adam",
+  "LHR": "am_fenrir",
+  "LHR2": "am_puck",
+  "TREAS": "bm_daniel",
+  "IND": "am_michael",
+  "PAK": "am_fenrir",
+  "BOY": "am_puck",
+  "GRANDPA": "am_fenrir"
+ },
+ "photos": {
+  "radcliffe": [
+   "File:Cyril-John-Radcliffe-1st-Viscount-Radcliffe.jpg",
+   false
+  ],
+  "awardmap": [
+   "File:Map of Sir Cyril Radcliffe's award of August 1947 for the Punjab.jpg",
+   true
+  ],
+  "palam": [
+   "File:Jawaharlal Nehru receiving Louis Mountbatten, Viceroy-designate, at Palam Airport, 22 March 1947.jpg",
+   false
+  ],
+  "lahoreriot": [
+   "File:Lord and Lady Mountbatten visiting riot affected areas in Lahore in July 1947.jpg",
+   false
+  ],
+  "mbjinnah": [
+   "File:Mountbatten Jinnah.jpg",
+   false
+  ],
+  "refugeetrain": [
+   "File:A refugee train, Punjab, 1947.jpg",
+   false
+  ],
+  "columns": [
+   "File:Columns of refugees from West Punjab.jpg",
+   false
+  ],
+  "registration": [
+   "File:Registration of refugees from West Punjab.jpg",
+   false
+  ],
+  "enroute": [
+   "File:Refugees en route to Pakistan;.jpg",
+   false
+  ],
+  "kotla": [
+   "File:Kotla refugee camp.jpg",
+   false
+  ],
+  "hussainiwala": [
+   "File:Hussainiwala-border.jpg",
+   true
+  ],
+  "martyrs": [
+   "File:Statues of Bhagat Singh, Rajguru and Sukhdev at Hussainiwala National Martyrs Memorial.jpg",
+   false
+  ],
+  "sutlej": [
+   "File:View of Sutlej in Ferozepur.jpg",
+   true
+  ],
+  "ferozedistrict": [
+   "File:Map of Ferozepore district (including Faridkot State) of Punjab Province, British India, published in 'The Panjab, North-West Frontier Province and Kashmir' (1916).jpg",
+   true
+  ],
+  "gangasingh": [
+   "File:Lt Gen Ganga Singh, Maharaja of Bikaner.jpg",
+   false
+  ],
+  "sadul": [
+   "File:Portrait of Sir Sadul Singh Rathore.jpg",
+   false
+  ],
+  "zafrulla": [
+   "File:Sir-Muhammad-Zafrulla-Khan.jpg",
+   false
+  ],
+  "lahorecourt": [
+   "File:Photograph of the High Court Building, Lahore, Punjab, India, by Underwood & Underwood.jpg",
+   true
+  ],
+  "tryst": [
+   "File:Jawaharlal Nehru delivering his \"tryst with destiny\" speech.jpg",
+   false
+  ],
+  "jinnah": [
+   "File:Jinnah portrait.jpg",
+   false
+  ],
+  "nehrupatel": [
+   "File:Patel, Nehru and Indira, New Delhi, Nov 1947.jpg",
+   false
+  ],
+  "nankana": [
+   "File:Photograph captioned 'The Last Sikhs of Nankana Sahib, October 1947', showing two Sikhs guarding the entrance gateway (Darshani Deori) of Gurdwara Janam Asthan, Nankana Sahib.jpg",
+   false
+  ],
+  "saragarhi": [
+   "File:Postcard photograph of the Saragarhi Memorial Gurdwara in Firozpur, ca.1920's.jpg",
+   false
+  ],
+  "meeting": [
+   "File:Lord Mountbatten meets Nehru, Jinnah and other Leaders to plan Partition of India.jpg",
+   false
+  ],
+  "mountbatten45": [
+   "File:Admiral Lord Louis Mountbatten, GCVO, KCB, DSO. (1945) (Art.IWM ART LD 5840).jpg",
+   false
+  ]
+ },
+ "talkNote": "Dialogue scenes are dramatized; every fact comes from the sources below. Real quotations are spoken by the people who said them; other lines belong to unnamed roles.",
+ "question": "Was the Punjab line changed at the last minute? Yes or no, and why? 👇",
+ "balls": {},
+ "id": "sb-ferozepur-short2",
+ "short": true,
+ "film": true,
+ "photosFrom": "sb-ferozepur",
+ "title": "Do You Know a Desert King's CANAL May Have Moved the India-Pakistan Border? #shorts",
+ "intro": {
+  "mood": "tension",
+  "beats": [
+   {
+    "say": "Do you know a canal built for a desert kingdom may have moved the border between India and Pakistan?",
+    "scene": {
+     "shot": "set",
+     "time": "day",
+     "parts": [
+      {
+       "type": "hills",
+       "y": 0.5,
+       "n": 2,
+       "seed": 932,
+       "depth": 0.15
+      },
+      {
+       "type": "headworks",
+       "y": 0.6,
+       "gates": 12,
+       "open": 0.6,
+       "canal": {
+        "x": 0.82
+       },
+       "depth": 0.45
+      }
+     ]
+    },
+    "cam": {
+     "lon": 74,
+     "lat": 29.5,
+     "scale": 9000
+    }
+   },
+   {
+    "say": "In the 1920s, the Maharaja of Bikaner built a canal that took water from the Sutlej at Ferozepur, and carried it into the Thar desert.",
+    "scene": {
+     "shot": "photo",
+     "img": "gangasingh",
+     "move": "in",
+     "caption": "Maharaja Ganga Singh of Bikaner",
+     "fallback": {
+      "shot": "set",
+      "time": "day",
+      "parts": [
+       {
+        "type": "land",
+        "kind": "sand",
+        "y": 0.7,
+        "depth": 0.5
+       },
+       {
+        "type": "actors",
+        "list": [
+         {
+          "preset": "maharaja",
+          "x": 0.5,
+          "pose": "hips",
+          "facing": 1,
+          "h": 0.62,
+          "y": 0.95
+         }
+        ],
+        "depth": 0.88
+       }
+      ]
+     },
+     "focus": [
+      0.5,
+      0.3
+     ]
+    }
+   },
+   {
+    "say": "In 1947, a draft of the new border put Ferozepur in Pakistan. Bikaner's tap would have been in another country.",
+    "scene": {
+     "shot": "set",
+     "time": "day",
+     "parts": [
+      {
+       "type": "mapdesk",
+       "draw": [
+        0.2,
+        4.5
+       ],
+       "final": false,
+       "pencil": false,
+       "depth": 0.3,
+       "seed": 933,
+       "tilt": -0.07,
+       "zoom": 1.5,
+       "fx": 0.05,
+       "fy": -0.05
+      }
+     ],
+     "clouds": 0
+    }
+   },
+   {
+    "talk": [
+     {
+      "who": "BIKOFF",
+      "text": "And what if they close the gates?",
+      "mood": "worried"
+     },
+     {
+      "who": "BIKOFF2",
+      "text": "Then the desert comes back."
+     }
+    ],
+    "bg": {
+     "shot": "set",
+     "time": "day",
+     "parts": [
+      {
+       "type": "room",
+       "flag": null,
+       "window": 0.45,
+       "night": false,
+       "depth": 0.3,
+       "seed": 934,
+       "wall": "#6a4a30"
+      },
+      {
+       "type": "fan",
+       "x": 0.7,
+       "y": 0.09,
+       "r": 200,
+       "depth": 0.2
+      },
+      {
+       "type": "table",
+       "lamp": 1,
+       "candles": 0,
+       "papers": 4,
+       "w": 820,
+       "depth": 0.6,
+       "seed": 935
+      }
+     ]
+    }
+   },
+   {
+    "say": "Bikaner joined India on the seventh of August. Days later, the final line put Ferozepur and its headworks in India.",
+    "scene": {
+     "shot": "set",
+     "time": "day",
+     "parts": [
+      {
+       "type": "mapdesk",
+       "draw": [
+        0.2,
+        4.5
+       ],
+       "final": true,
+       "pencil": true,
+       "depth": 0.3,
+       "seed": 936,
+       "tilt": -0.05,
+       "zoom": 1.1,
+       "fx": -0.030000000000000027,
+       "fy": 0.010000000000000009
+      }
+     ],
+     "clouds": 0
+    }
+   },
+   {
+    "say": "Water, or a favour from the Viceroy? Was the Punjab line changed at the last minute? Yes or no, and why?",
+    "scene": {
+     "shot": "set",
+     "time": "dusk",
+     "parts": [
+      {
+       "type": "hills",
+       "y": 0.5,
+       "n": 2,
+       "seed": 937,
+       "depth": 0.15
+      },
+      {
+       "type": "headworks",
+       "y": 0.6,
+       "gates": 12,
+       "open": 0.4,
+       "canal": {
+        "x": 0.82
+       },
+       "depth": 0.45
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "chapters": [],
+ "sources": [
+  "Wikipedia, Hussainiwala (Hussainiwala Headworks, start of the Ganga Canal irrigating Sri Ganganagar and Hanumangarh; 10 km from Ferozepur; named after Pir Ghulam Hussaini (tomb in the BSF compound) by one account, Ganda Singh Wala after a Sikh soldier; closed crossing; ceremony every day at 6 pm since 1970, mostly local Punjabis who smile, wave and cheer each other's guards): https://en.wikipedia.org/wiki/Hussainiwala",
+  "Wikipedia, Radcliffe Line (published 17 August 1947; Wavell's crude border, February 1947; Mountbatten's condition of an early deadline; Labour government 'deep in wartime debt'; lawyers with 'all of the polish and none of the specialized knowledge', no UN on purpose; 'notional' line gave all Gurdaspur (51.14%) to Pakistan; Lahore two-thirds Muslim by the 1941 census; Jenkins's memorandum; Panikkar of Bikaner; Menon and Rau, 2.2 million and 1.5 million Sikhs; Mountbatten arrives March 1947, mandate before June 1948, ten days, the 13 eastern districts, six meetings, 'moth-eaten Pakistan'; Gurdaspur 51% and 35% of land revenue; Jenkins's 2+2+British judge proposal; Radcliffe appointed June 1947, two commissions; terms of reference 'contiguous majority areas... other factors'; arrived 8 July 1947, five weeks; members Mahajan, Teja Singh, Din Mohamed, Munir; judges 'could hardly bear to speak to each other'; Ismay 'splendid recruits'; Radcliffe had never visited India, only Beaumont knew Punjab, kept his distance from Mountbatten; climate and eagerness to leave; destroyed his papers, left on Independence Day; 16 August 5 pm, two hours; awards ready 9 and 12 August; Read and Fisher, Nehru and Patel informed 9 or 10 August via Mountbatten or the Indian assistant secretary; Ferozepur and Zira east of the Sutlej canal changed to India, arms depot and Bikaner canal headwaters; Punjab Boundary Force 50,000, less than one soldier per square mile, 77% rural; Indian historians accept Mountbatten probably influenced the Ferozepur award; Nehru and Mountbatten lobbied on the headworks; Ajnala, Zira, Firozpur, Nakodar, Jullundur; Chittagong Hill Tracts 97% and Khulna 51%; Lahore two-thirds Muslim; Gurdaspur 50.2%, three tehsils to India, Radcliffe's canal reason, Cheema 14-17 August; Zafarullah Khan 'a farce', tehsils argument; Shereen Ilahi on Pathankot; Mountbatten and Radcliffe denied, papers closed; Murshidabad flag three days, Chittagong Hill Tracts Indian flag; Brenton on the refused fee, the burnt drafts and silence): https://en.wikipedia.org/wiki/Radcliffe_Line"
+ ]
+}
