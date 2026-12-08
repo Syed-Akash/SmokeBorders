@@ -678,7 +678,7 @@
   };
   PARTS.mapdesk = (c, W, H, u, p) => {
     const g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#3a2818'); g.addColorStop(1, '#160d07'); c.fillStyle = g; c.fillRect(-300, -300, W + 600, H + 600);
-    c.save(); c.translate(W * .5, H * .52); c.rotate(p.tilt != null ? p.tilt : -.03); const mw = W * .78, mh = H * .82; c.fillStyle = '#e8dcc0'; c.fillRect(-mw / 2, -mh / 2, mw, mh);
+    c.save(); c.translate(W * (.5 + (p.fx || 0)), H * (.52 + (p.fy || 0))); c.rotate(p.tilt != null ? p.tilt : -.03); c.scale(p.zoom || 1, p.zoom || 1); const mw = W * .78, mh = H * .82; c.fillStyle = '#e8dcc0'; c.fillRect(-mw / 2, -mh / 2, mw, mh);
     c.strokeStyle = 'rgba(90,70,40,.18)'; c.lineWidth = 1; for (let i = -6; i <= 6; i++) { c.beginPath(); c.moveTo(i * mw / 12, -mh / 2); c.lineTo(i * mw / 12, mh / 2); c.stroke(); c.beginPath(); c.moveTo(-mw / 2, i * mh / 12); c.lineTo(mw / 2, i * mh / 12); c.stroke() }
     // rivers: Ravi, Beas and Sutlej, flowing south west
     const riv = [[[.95, -.5], [.55, -.2], [.2, -.05], [-.5, .25]], [[.9, -.1], [.6, .05], [.3, .12]], [[.95, .2], [.6, .25], [.3, .12], [-.1, .3], [-.55, .5]]];

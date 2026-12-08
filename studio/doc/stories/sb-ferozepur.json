@@ -311,7 +311,12 @@
        ],
        "final": true,
        "pencil": true,
-       "depth": 0.3
+       "depth": 0.3,
+       "seed": 705,
+       "tilt": -0.05,
+       "zoom": 1.1,
+       "fx": -0.030000000000000027,
+       "fy": 0.010000000000000009
       }
      ],
      "clouds": 0
@@ -350,6 +355,11 @@
        "final": false,
        "pencil": true,
        "depth": 0.3,
+       "seed": 706,
+       "tilt": 0.0,
+       "zoom": 1.6,
+       "fx": 0.030000000000000006,
+       "fy": 0.15000000000000002,
        "alt": [
         2.6,
         5.8
@@ -386,7 +396,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 705,
+        "seed": 707,
         "wall": "#6a5a48"
        },
        {
@@ -403,7 +413,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 706
+        "seed": 708
        },
        {
         "type": "actors",
@@ -455,12 +465,12 @@
        "window": 0.45,
        "night": true,
        "depth": 0.3,
-       "seed": 707,
+       "seed": 709,
        "wall": "#4a4a3e"
       },
       {
        "type": "fan",
-       "x": 0.5,
+       "x": 0.7,
        "y": 0.09,
        "r": 200,
        "depth": 0.2
@@ -472,7 +482,7 @@
        "papers": 4,
        "w": 820,
        "depth": 0.6,
-       "seed": 708
+       "seed": 710
       },
       {
        "type": "actors",
@@ -518,12 +528,12 @@
        "window": 0.45,
        "night": true,
        "depth": 0.3,
-       "seed": 709,
+       "seed": 711,
        "wall": "#4a4a3e"
       },
       {
        "type": "fan",
-       "x": 0.7,
+       "x": 0.4,
        "y": 0.09,
        "r": 200,
        "depth": 0.2
@@ -535,7 +545,7 @@
        "papers": 2,
        "w": 820,
        "depth": 0.6,
-       "seed": 710
+       "seed": 712
       },
       {
        "type": "actors",
@@ -603,7 +613,7 @@
           "window": 0.3,
           "night": false,
           "depth": 0.3,
-          "seed": 711,
+          "seed": 713,
           "wall": "#6a5a48"
          },
          {
@@ -620,7 +630,7 @@
           "papers": 3,
           "w": 1100,
           "depth": 0.6,
-          "seed": 712
+          "seed": 714
          },
          {
           "type": "actors",
@@ -687,12 +697,12 @@
          "window": 0.45,
          "night": false,
          "depth": 0.3,
-         "seed": 713,
+         "seed": 715,
          "wall": "#3a3e44"
         },
         {
          "type": "fan",
-         "x": 0.6000000000000001,
+         "x": 0.3,
          "y": 0.09,
          "r": 200,
          "depth": 0.2
@@ -704,7 +714,7 @@
          "papers": 4,
          "w": 820,
          "depth": 0.6,
-         "seed": 714
+         "seed": 716
         },
         {
          "type": "actors",
@@ -751,7 +761,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 715,
+        "seed": 717,
         "wall": "#4a3a30"
        },
        {
@@ -761,7 +771,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 716
+        "seed": 718
        },
        {
         "type": "actors",
@@ -806,7 +816,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 717,
+        "seed": 719,
         "wall": "#3a3a40"
        },
        {
@@ -816,7 +826,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 718
+        "seed": 720
        },
        {
         "type": "actors",
@@ -876,7 +886,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 719,
+        "seed": 721,
         "wall": "#3a3e44"
        },
        {
@@ -886,7 +896,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 720
+        "seed": 722
        },
        {
         "type": "actors",
@@ -931,7 +941,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 721,
+        "seed": 723,
         "wall": "#3a3e44"
        },
        {
@@ -941,7 +951,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 722
+        "seed": 724
        }
       ]
      }
@@ -1005,7 +1015,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 723,
+        "seed": 725,
         "wall": "#6a5a48"
        },
        {
@@ -1022,7 +1032,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 724
+        "seed": 726
        },
        {
         "type": "actors",
@@ -1075,7 +1085,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 725,
+        "seed": 727,
         "wall": "#6a5a48"
        },
        {
@@ -1092,7 +1102,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 726
+        "seed": 728
        }
       ]
      }
@@ -1107,7 +1117,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 727,
+        "seed": 729,
         "depth": 0.15
        },
        {
@@ -1176,7 +1186,7 @@
          "type": "hills",
          "y": 0.6,
          "n": 2,
-         "seed": 728,
+         "seed": 730,
          "depth": 0.15
         },
         {
@@ -1222,7 +1232,7 @@
         "type": "hills",
         "y": 0.6,
         "n": 2,
-        "seed": 729,
+        "seed": 731,
         "depth": 0.15
        },
        {
@@ -1286,7 +1296,12 @@
         ],
         "final": false,
         "pencil": false,
-        "depth": 0.3
+        "depth": 0.3,
+        "seed": 732,
+        "tilt": 0.06,
+        "zoom": 1.35,
+        "fx": 0.10500000000000002,
+        "fy": -0.07000000000000002
        }
       ],
       "clouds": 0
@@ -1314,7 +1329,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 730,
+        "seed": 733,
         "wall": "#6a5a48"
        },
        {
@@ -1331,7 +1346,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 731
+        "seed": 734
        },
        {
         "type": "actors",
@@ -1396,7 +1411,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 732,
+        "seed": 735,
         "wall": "#6a5a48"
        },
        {
@@ -1413,7 +1428,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 733
+        "seed": 736
        },
        {
         "type": "actors",
@@ -1467,7 +1482,7 @@
          "window": 0.3,
          "night": false,
          "depth": 0.3,
-         "seed": 734,
+         "seed": 737,
          "wall": "#6a5a48"
         },
         {
@@ -1484,7 +1499,7 @@
          "papers": 3,
          "w": 1100,
          "depth": 0.6,
-         "seed": 735
+         "seed": 738
         },
         {
          "type": "actors",
@@ -1550,7 +1565,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 736,
+        "seed": 739,
         "wall": "#6a5a48"
        },
        {
@@ -1567,7 +1582,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 737
+        "seed": 740
        }
       ]
      }
@@ -1600,7 +1615,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 738,
+        "seed": 741,
         "wall": "#3a3e44"
        },
        {
@@ -1610,7 +1625,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 739
+        "seed": 742
        },
        {
         "type": "actors",
@@ -1679,7 +1694,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 740,
+        "seed": 743,
         "wall": "#3a3e44"
        },
        {
@@ -1689,7 +1704,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 741
+        "seed": 744
        }
       ]
      }
@@ -1709,7 +1724,7 @@
         "col": "#8a7a62",
         "night": true,
         "depth": 0.3,
-        "seed": 742
+        "seed": 745
        },
        {
         "type": "land",
@@ -1759,7 +1774,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 743,
+        "seed": 746,
         "depth": 0.15
        },
        {
@@ -1828,7 +1843,12 @@
         ],
         "final": false,
         "pencil": true,
-        "depth": 0.3
+        "depth": 0.3,
+        "seed": 747,
+        "tilt": -0.05,
+        "zoom": 1.1,
+        "fx": -0.030000000000000027,
+        "fy": 0.010000000000000009
        }
       ],
       "clouds": 0
@@ -1871,7 +1891,7 @@
          "col": "#8a7a62",
          "night": false,
          "depth": 0.3,
-         "seed": 744
+         "seed": 748
         },
         {
          "type": "land",
@@ -1910,7 +1930,7 @@
         "window": 0.2,
         "night": false,
         "depth": 0.3,
-        "seed": 745,
+        "seed": 749,
         "wall": "#5a4a3a"
        },
        {
@@ -1927,7 +1947,7 @@
         "papers": 6,
         "w": 1200,
         "depth": 0.6,
-        "seed": 746
+        "seed": 750
        },
        {
         "type": "actors",
@@ -2008,7 +2028,7 @@
           "window": 0.2,
           "night": false,
           "depth": 0.3,
-          "seed": 747,
+          "seed": 751,
           "wall": "#5a4a3a"
          },
          {
@@ -2025,7 +2045,7 @@
           "papers": 6,
           "w": 1200,
           "depth": 0.6,
-          "seed": 748
+          "seed": 752
          },
          {
           "type": "actors",
@@ -2100,7 +2120,7 @@
         "type": "hills",
         "y": 0.5,
         "n": 2,
-        "seed": 749,
+        "seed": 753,
         "depth": 0.15
        },
        {
@@ -2126,7 +2146,7 @@
           "type": "hills",
           "y": 0.5,
           "n": 2,
-          "seed": 750,
+          "seed": 754,
           "depth": 0.15
          },
          {
@@ -2156,7 +2176,7 @@
         "window": 0.2,
         "night": false,
         "depth": 0.3,
-        "seed": 751,
+        "seed": 755,
         "wall": "#5a4a3a"
        },
        {
@@ -2173,7 +2193,7 @@
         "papers": 6,
         "w": 1200,
         "depth": 0.6,
-        "seed": 752
+        "seed": 756
        },
        {
         "type": "actors",
@@ -2232,7 +2252,7 @@
          "window": 0.2,
          "night": false,
          "depth": 0.3,
-         "seed": 753,
+         "seed": 757,
          "wall": "#5a4a3a"
         },
         {
@@ -2249,7 +2269,7 @@
          "papers": 6,
          "w": 1200,
          "depth": 0.6,
-         "seed": 754
+         "seed": 758
         },
         {
          "type": "actors",
@@ -2321,7 +2341,7 @@
         "window": 0.2,
         "night": false,
         "depth": 0.3,
-        "seed": 755,
+        "seed": 759,
         "wall": "#5a4a3a"
        },
        {
@@ -2338,7 +2358,7 @@
         "papers": 6,
         "w": 1200,
         "depth": 0.6,
-        "seed": 756
+        "seed": 760
        },
        {
         "type": "actors",
@@ -2406,7 +2426,7 @@
         "window": 0.2,
         "night": false,
         "depth": 0.3,
-        "seed": 757,
+        "seed": 761,
         "wall": "#5a4a3a"
        },
        {
@@ -2423,7 +2443,7 @@
         "papers": 6,
         "w": 1200,
         "depth": 0.6,
-        "seed": 758
+        "seed": 762
        }
       ]
      }
@@ -2440,7 +2460,7 @@
         "window": 0.2,
         "night": false,
         "depth": 0.3,
-        "seed": 759,
+        "seed": 763,
         "wall": "#5a4a3a"
        },
        {
@@ -2457,7 +2477,7 @@
         "papers": 6,
         "w": 1200,
         "depth": 0.6,
-        "seed": 760
+        "seed": 764
        },
        {
         "type": "actors",
@@ -2497,7 +2517,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 761,
+        "seed": 765,
         "depth": 0.15
        },
        {
@@ -2570,7 +2590,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 762,
+        "seed": 766,
         "depth": 0.15
        },
        {
@@ -2594,7 +2614,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 763,
+        "seed": 767,
         "wall": "#6a5a48"
        },
        {
@@ -2611,7 +2631,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 764
+        "seed": 768
        },
        {
         "type": "actors",
@@ -2652,7 +2672,7 @@
         "window": 0.2,
         "night": false,
         "depth": 0.3,
-        "seed": 765,
+        "seed": 769,
         "wall": "#5a4a3a"
        },
        {
@@ -2669,7 +2689,7 @@
         "papers": 6,
         "w": 1200,
         "depth": 0.6,
-        "seed": 766
+        "seed": 770
        },
        {
         "type": "actors",
@@ -2718,12 +2738,12 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 767,
+        "seed": 771,
         "wall": "#4a4a3e"
        },
        {
         "type": "fan",
-        "x": 0.5,
+        "x": 0.4,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -2735,7 +2755,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 768
+        "seed": 772
        },
        {
         "type": "actors",
@@ -2779,7 +2799,7 @@
         "type": "hills",
         "y": 0.5,
         "n": 2,
-        "seed": 769,
+        "seed": 773,
         "depth": 0.15
        },
        {
@@ -2832,12 +2852,12 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 770,
+        "seed": 774,
         "wall": "#5a5040"
        },
        {
         "type": "fan",
-        "x": 0.3,
+        "x": 0.7,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -2849,7 +2869,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 771
+        "seed": 775
        },
        {
         "type": "actors",
@@ -2892,12 +2912,12 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 772,
+        "seed": 776,
         "wall": "#5a5040"
        },
        {
         "type": "fan",
-        "x": 0.5,
+        "x": 0.4,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -2909,7 +2929,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 773
+        "seed": 777
        },
        {
         "type": "actors",
@@ -2972,12 +2992,12 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 774,
+        "seed": 778,
         "wall": "#5a5040"
        },
        {
         "type": "fan",
-        "x": 0.7,
+        "x": 0.6000000000000001,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -2989,7 +3009,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 775
+        "seed": 779
        }
       ]
      }
@@ -3008,7 +3028,12 @@
         ],
         "final": false,
         "pencil": true,
-        "depth": 0.3
+        "depth": 0.3,
+        "seed": 780,
+        "tilt": 0.02,
+        "zoom": 1.15,
+        "fx": -0.014999999999999993,
+        "fy": 0.04499999999999997
        }
       ],
       "clouds": 0
@@ -3026,7 +3051,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 776,
+        "seed": 781,
         "wall": "#6a5a48"
        },
        {
@@ -3043,7 +3068,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 777
+        "seed": 782
        },
        {
         "type": "actors",
@@ -3072,7 +3097,7 @@
           "type": "hills",
           "y": 0.5,
           "n": 2,
-          "seed": 778,
+          "seed": 783,
           "depth": 0.15
          },
          {
@@ -3120,7 +3145,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 779,
+        "seed": 784,
         "wall": "#6a5a48"
        },
        {
@@ -3137,7 +3162,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 780
+        "seed": 785
        },
        {
         "type": "actors",
@@ -3195,7 +3220,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 781,
+        "seed": 786,
         "wall": "#6a5a48"
        },
        {
@@ -3212,7 +3237,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 782
+        "seed": 787
        }
       ]
      }
@@ -3229,7 +3254,7 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 783,
+        "seed": 788,
         "wall": "#4a4a3e"
        },
        {
@@ -3246,7 +3271,7 @@
         "papers": 1,
         "w": 820,
         "depth": 0.6,
-        "seed": 784
+        "seed": 789
        },
        {
         "type": "actors",
@@ -3276,7 +3301,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 785,
+        "seed": 790,
         "depth": 0.15
        },
        {
@@ -3350,7 +3375,7 @@
          "type": "hills",
          "y": 0.55,
          "n": 2,
-         "seed": 786,
+         "seed": 791,
          "depth": 0.15
         },
         {
@@ -3394,7 +3419,7 @@
          "type": "hills",
          "y": 0.56,
          "n": 2,
-         "seed": 787,
+         "seed": 792,
          "depth": 0.15
         },
         {
@@ -3434,7 +3459,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 788,
+        "seed": 793,
         "depth": 0.15
        },
        {
@@ -3504,7 +3529,7 @@
          "col": "#8a7a62",
          "night": false,
          "depth": 0.3,
-         "seed": 789
+         "seed": 794
         },
         {
          "type": "land",
@@ -3541,7 +3566,7 @@
          "type": "hills",
          "y": 0.55,
          "n": 2,
-         "seed": 790,
+         "seed": 795,
          "depth": 0.15
         },
         {
@@ -3582,7 +3607,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 791,
+        "seed": 796,
         "depth": 0.15
        },
        {
@@ -3645,7 +3670,7 @@
         "col": "#8a7a62",
         "night": false,
         "depth": 0.3,
-        "seed": 792
+        "seed": 797
        },
        {
         "type": "land",
@@ -3720,7 +3745,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 793,
+        "seed": 798,
         "depth": 0.15
        },
        {
@@ -3791,7 +3816,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 794,
+        "seed": 799,
         "depth": 0.15
        },
        {
@@ -3819,7 +3844,7 @@
         "type": "hills",
         "y": 0.62,
         "n": 1,
-        "seed": 795,
+        "seed": 800,
         "depth": 0.15
        }
       ]
@@ -3956,7 +3981,7 @@
         "type": "hills",
         "y": 0.5,
         "n": 2,
-        "seed": 796,
+        "seed": 801,
         "depth": 0.15
        },
        {
@@ -3992,7 +4017,7 @@
         "type": "hills",
         "y": 0.5,
         "n": 2,
-        "seed": 797,
+        "seed": 802,
         "depth": 0.15
        },
        {
@@ -4046,7 +4071,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 798,
+        "seed": 803,
         "depth": 0.15
        },
        {
@@ -4123,7 +4148,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 799,
+        "seed": 804,
         "depth": 0.15
        },
        {
@@ -4179,7 +4204,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 800,
+        "seed": 805,
         "wall": "#6a4a30"
        },
        {
@@ -4196,7 +4221,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 801
+        "seed": 806
        }
       ]
      }
@@ -4218,7 +4243,7 @@
          "window": 0.45,
          "night": false,
          "depth": 0.3,
-         "seed": 802,
+         "seed": 807,
          "wall": "#6a4a30"
         },
         {
@@ -4235,7 +4260,7 @@
          "papers": 4,
          "w": 820,
          "depth": 0.6,
-         "seed": 803
+         "seed": 808
         },
         {
          "type": "actors",
@@ -4293,7 +4318,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 804,
+        "seed": 809,
         "depth": 0.15
        },
        {
@@ -4360,7 +4385,12 @@
         ],
         "final": false,
         "pencil": true,
-        "depth": 0.3
+        "depth": 0.3,
+        "seed": 810,
+        "tilt": -0.05,
+        "zoom": 1.1,
+        "fx": -0.030000000000000027,
+        "fy": 0.010000000000000009
        }
       ],
       "clouds": 0
@@ -4391,12 +4421,12 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 805,
+        "seed": 811,
         "wall": "#4a4a3e"
        },
        {
         "type": "fan",
-        "x": 0.3,
+        "x": 0.4,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -4408,7 +4438,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 806
+        "seed": 812
        },
        {
         "type": "actors",
@@ -4449,7 +4479,7 @@
         "window": 0.3,
         "night": true,
         "depth": 0.3,
-        "seed": 807,
+        "seed": 813,
         "wall": "#6a5a48"
        },
        {
@@ -4466,7 +4496,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 808
+        "seed": 814
        },
        {
         "type": "actors",
@@ -4532,7 +4562,12 @@
         ],
         "final": false,
         "pencil": false,
-        "depth": 0.3
+        "depth": 0.3,
+        "seed": 815,
+        "tilt": 0.02,
+        "zoom": 1.15,
+        "fx": -0.014999999999999993,
+        "fy": 0.04499999999999997
        }
       ],
       "clouds": 0
@@ -4576,7 +4611,7 @@
         "type": "hills",
         "y": 0.5,
         "n": 2,
-        "seed": 809,
+        "seed": 816,
         "depth": 0.15
        },
        {
@@ -4636,6 +4671,11 @@
         "final": false,
         "pencil": true,
         "depth": 0.3,
+        "seed": 817,
+        "tilt": -0.05,
+        "zoom": 1.1,
+        "fx": -0.030000000000000027,
+        "fy": 0.010000000000000009,
         "alt": [
          2.2,
          5.5
@@ -4665,7 +4705,12 @@
         ],
         "final": true,
         "pencil": true,
-        "depth": 0.3
+        "depth": 0.3,
+        "seed": 818,
+        "tilt": 0.0,
+        "zoom": 1.6,
+        "fx": 0.030000000000000006,
+        "fy": 0.15000000000000002
        }
       ],
       "clouds": 0
@@ -4698,7 +4743,7 @@
          "window": 0.3,
          "night": false,
          "depth": 0.3,
-         "seed": 810,
+         "seed": 819,
          "wall": "#6a5a48"
         },
         {
@@ -4715,7 +4760,7 @@
          "papers": 3,
          "w": 1100,
          "depth": 0.6,
-         "seed": 811
+         "seed": 820
         },
         {
          "type": "actors",
@@ -4774,12 +4819,12 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 812,
+        "seed": 821,
         "wall": "#4a4a3e"
        },
        {
         "type": "fan",
-        "x": 0.5,
+        "x": 0.4,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -4791,7 +4836,7 @@
         "papers": 2,
         "w": 820,
         "depth": 0.6,
-        "seed": 813
+        "seed": 822
        },
        {
         "type": "actors",
@@ -4830,12 +4875,12 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 814,
+        "seed": 823,
         "wall": "#5a5040"
        },
        {
         "type": "fan",
-        "x": 0.7,
+        "x": 0.6000000000000001,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -4847,7 +4892,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 815
+        "seed": 824
        },
        {
         "type": "actors",
@@ -4889,7 +4934,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 816,
+        "seed": 825,
         "wall": "#6a5a48"
        },
        {
@@ -4906,7 +4951,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 817
+        "seed": 826
        },
        {
         "type": "actors",
@@ -4945,7 +4990,7 @@
         "type": "hills",
         "y": 0.5,
         "n": 2,
-        "seed": 818,
+        "seed": 827,
         "depth": 0.15
        },
        {
@@ -5018,7 +5063,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 819,
+        "seed": 828,
         "wall": "#6a5a48"
        },
        {
@@ -5035,7 +5080,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 820
+        "seed": 829
        }
       ]
      }
@@ -5077,7 +5122,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 821,
+        "seed": 830,
         "wall": "#6a5a48"
        },
        {
@@ -5094,7 +5139,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 822
+        "seed": 831
        },
        {
         "type": "actors",
@@ -5160,7 +5205,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 823,
+        "seed": 832,
         "wall": "#6a5a48"
        },
        {
@@ -5177,7 +5222,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 824
+        "seed": 833
        }
       ]
      }
@@ -5231,7 +5276,7 @@
          "window": 0.3,
          "night": false,
          "depth": 0.3,
-         "seed": 825,
+         "seed": 834,
          "wall": "#6a5a48"
         },
         {
@@ -5248,7 +5293,7 @@
          "papers": 3,
          "w": 1100,
          "depth": 0.6,
-         "seed": 826
+         "seed": 835
         },
         {
          "type": "actors",
@@ -5300,7 +5345,7 @@
         "type": "hills",
         "y": 0.5,
         "n": 2,
-        "seed": 827,
+        "seed": 836,
         "depth": 0.15
        },
        {
@@ -5355,7 +5400,7 @@
         "window": 0.3,
         "night": true,
         "depth": 0.3,
-        "seed": 828,
+        "seed": 837,
         "wall": "#6a5a48"
        },
        {
@@ -5372,7 +5417,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 829
+        "seed": 838
        },
        {
         "type": "actors",
@@ -5414,7 +5459,7 @@
         "window": 0.3,
         "night": true,
         "depth": 0.3,
-        "seed": 830,
+        "seed": 839,
         "wall": "#6a5a48"
        },
        {
@@ -5431,7 +5476,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 831
+        "seed": 840
        },
        {
         "type": "actors",
@@ -5480,7 +5525,7 @@
         "window": 0.3,
         "night": true,
         "depth": 0.3,
-        "seed": 832,
+        "seed": 841,
         "wall": "#6a5a48"
        },
        {
@@ -5497,7 +5542,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 833
+        "seed": 842
        }
       ]
      }
@@ -5519,7 +5564,7 @@
          "window": 0.3,
          "night": true,
          "depth": 0.3,
-         "seed": 834,
+         "seed": 843,
          "wall": "#6a5a48"
         },
         {
@@ -5536,7 +5581,7 @@
          "papers": 3,
          "w": 1100,
          "depth": 0.6,
-         "seed": 835
+         "seed": 844
         },
         {
          "type": "actors",
@@ -5589,7 +5634,7 @@
         "col": "#8a7a62",
         "night": false,
         "depth": 0.3,
-        "seed": 836
+        "seed": 845
        },
        {
         "type": "land",
@@ -5643,7 +5688,7 @@
         "type": "hills",
         "y": 0.5,
         "n": 2,
-        "seed": 837,
+        "seed": 846,
         "depth": 0.15
        },
        {
@@ -5708,7 +5753,7 @@
         "col": "#8a7a62",
         "night": false,
         "depth": 0.3,
-        "seed": 838
+        "seed": 847
        },
        {
         "type": "land",
@@ -5763,12 +5808,12 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 839,
+        "seed": 848,
         "wall": "#4a5a4a"
        },
        {
         "type": "fan",
-        "x": 0.7,
+        "x": 0.6000000000000001,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -5780,7 +5825,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 840
+        "seed": 849
        },
        {
         "type": "actors",
@@ -5844,12 +5889,12 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 841,
+        "seed": 850,
         "wall": "#4a5a4a"
        },
        {
         "type": "fan",
-        "x": 0.4,
+        "x": 0.3,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -5861,7 +5906,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 842
+        "seed": 851
        }
       ]
      }
@@ -5886,7 +5931,7 @@
          "col": "#8a7a62",
          "night": false,
          "depth": 0.3,
-         "seed": 843
+         "seed": 852
         },
         {
          "type": "land",
@@ -5930,7 +5975,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 844,
+        "seed": 853,
         "wall": "#6a5a48"
        },
        {
@@ -5947,7 +5992,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 845
+        "seed": 854
        },
        {
         "type": "actors",
@@ -6033,7 +6078,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 846,
+        "seed": 855,
         "wall": "#6a5a48"
        },
        {
@@ -6050,7 +6095,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 847
+        "seed": 856
        },
        {
         "type": "actors",
@@ -6107,7 +6152,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 848,
+        "seed": 857,
         "wall": "#6a5a48"
        },
        {
@@ -6124,7 +6169,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 849
+        "seed": 858
        }
       ]
      }
@@ -6141,7 +6186,7 @@
         "window": 0.2,
         "night": false,
         "depth": 0.3,
-        "seed": 850,
+        "seed": 859,
         "wall": "#5a4a3a"
        },
        {
@@ -6158,7 +6203,7 @@
         "papers": 6,
         "w": 1200,
         "depth": 0.6,
-        "seed": 851
+        "seed": 860
        },
        {
         "type": "actors",
@@ -6270,7 +6315,7 @@
         "window": 0.2,
         "night": false,
         "depth": 0.3,
-        "seed": 852,
+        "seed": 861,
         "wall": "#5a4a3a"
        },
        {
@@ -6287,7 +6332,7 @@
         "papers": 6,
         "w": 1200,
         "depth": 0.6,
-        "seed": 853
+        "seed": 862
        },
        {
         "type": "actors",
@@ -6343,7 +6388,12 @@
          ],
          "final": true,
          "pencil": false,
-         "depth": 0.3
+         "depth": 0.3,
+         "seed": 863,
+         "tilt": -0.07,
+         "zoom": 1.5,
+         "fx": 0.05,
+         "fy": -0.05
         }
        ],
        "clouds": 0
@@ -6366,7 +6416,7 @@
           "col": "#8a7a62",
           "night": false,
           "depth": 0.3,
-          "seed": 854
+          "seed": 864
          },
          {
           "type": "land",
@@ -6432,7 +6482,7 @@
         "col": "#8a7a62",
         "night": false,
         "depth": 0.3,
-        "seed": 855
+        "seed": 865
        },
        {
         "type": "land",
@@ -6453,7 +6503,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 856,
+        "seed": 866,
         "depth": 0.15
        },
        {
@@ -6496,7 +6546,7 @@
          "type": "hills",
          "y": 0.56,
          "n": 2,
-         "seed": 857,
+         "seed": 867,
          "depth": 0.15
         },
         {
@@ -6542,7 +6592,7 @@
          "type": "hills",
          "y": 0.56,
          "n": 2,
-         "seed": 858,
+         "seed": 868,
          "depth": 0.15
         },
         {
@@ -6579,7 +6629,7 @@
         "type": "hills",
         "y": 0.6,
         "n": 2,
-        "seed": 859,
+        "seed": 869,
         "depth": 0.15
        },
        {
@@ -6620,7 +6670,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 860,
+        "seed": 870,
         "depth": 0.15
        },
        {
@@ -6682,7 +6732,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 861,
+        "seed": 871,
         "depth": 0.15
        },
        {
@@ -6761,7 +6811,7 @@
          "type": "hills",
          "y": 0.56,
          "n": 2,
-         "seed": 862,
+         "seed": 872,
          "depth": 0.15
         },
         {
@@ -6812,7 +6862,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 863,
+        "seed": 873,
         "depth": 0.15
        },
        {
@@ -6884,7 +6934,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 864,
+        "seed": 874,
         "depth": 0.15
        },
        {
@@ -6906,7 +6956,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 865,
+        "seed": 875,
         "depth": 0.15
        },
        {
@@ -6959,7 +7009,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 866,
+        "seed": 876,
         "depth": 0.15
        },
        {
@@ -7028,7 +7078,7 @@
          "type": "hills",
          "y": 0.56,
          "n": 2,
-         "seed": 867,
+         "seed": 877,
          "depth": 0.15
         },
         {
@@ -7064,7 +7114,7 @@
            "type": "hills",
            "y": 0.56,
            "n": 2,
-           "seed": 868,
+           "seed": 878,
            "depth": 0.15
           },
           {
@@ -7126,7 +7176,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 869,
+        "seed": 879,
         "depth": 0.15
        },
        {
@@ -7166,7 +7216,7 @@
          "col": "#8a7a62",
          "night": false,
          "depth": 0.3,
-         "seed": 870
+         "seed": 880
         },
         {
          "type": "land",
@@ -7220,7 +7270,12 @@
         ],
         "final": true,
         "pencil": false,
-        "depth": 0.3
+        "depth": 0.3,
+        "seed": 881,
+        "tilt": 0.0,
+        "zoom": 1.6,
+        "fx": 0.030000000000000006,
+        "fy": 0.15000000000000002
        }
       ],
       "clouds": 0
@@ -7246,7 +7301,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 871,
+        "seed": 882,
         "wall": "#3a3e44"
        },
        {
@@ -7256,7 +7311,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 872
+        "seed": 883
        },
        {
         "type": "actors",
@@ -7317,7 +7372,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 873,
+        "seed": 884,
         "wall": "#3a3e44"
        },
        {
@@ -7327,7 +7382,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 874
+        "seed": 885
        }
       ]
      }
@@ -7344,7 +7399,7 @@
         "window": 0.3,
         "night": true,
         "depth": 0.3,
-        "seed": 875,
+        "seed": 886,
         "wall": "#4a4038"
        },
        {
@@ -7421,7 +7476,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 876,
+        "seed": 887,
         "wall": "#3a3e44"
        },
        {
@@ -7431,7 +7486,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 877
+        "seed": 888
        },
        {
         "type": "actors",
@@ -7505,7 +7560,7 @@
         "type": "hills",
         "y": 0.6,
         "n": 2,
-        "seed": 878,
+        "seed": 889,
         "depth": 0.15
        },
        {
@@ -7557,7 +7612,7 @@
          "col": "#8a7a62",
          "night": false,
          "depth": 0.3,
-         "seed": 879
+         "seed": 890
         },
         {
          "type": "land",
@@ -7601,7 +7656,7 @@
         "window": 0.45,
         "night": false,
         "depth": 0.3,
-        "seed": 880,
+        "seed": 891,
         "wall": "#3a3e44"
        },
        {
@@ -7611,7 +7666,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 881
+        "seed": 892
        },
        {
         "type": "actors",
@@ -7655,12 +7710,12 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 882,
+        "seed": 893,
         "wall": "#4a4a3e"
        },
        {
         "type": "fan",
-        "x": 0.5,
+        "x": 0.6000000000000001,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -7672,7 +7727,7 @@
         "papers": 4,
         "w": 820,
         "depth": 0.6,
-        "seed": 883
+        "seed": 894
        },
        {
         "type": "actors",
@@ -7730,7 +7785,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 884,
+        "seed": 895,
         "depth": 0.15
        },
        {
@@ -7781,6 +7836,11 @@
         "final": false,
         "pencil": true,
         "depth": 0.3,
+        "seed": 896,
+        "tilt": -0.03,
+        "zoom": 1.0,
+        "fx": 0.0,
+        "fy": -0.0,
         "alt": [
          2.0,
          5.0
@@ -7812,12 +7872,12 @@
         "window": 0.45,
         "night": true,
         "depth": 0.3,
-        "seed": 885,
+        "seed": 897,
         "wall": "#4a4a3e"
        },
        {
         "type": "fan",
-        "x": 0.3,
+        "x": 0.5,
         "y": 0.09,
         "r": 200,
         "depth": 0.2
@@ -7829,7 +7889,7 @@
         "papers": 1,
         "w": 820,
         "depth": 0.6,
-        "seed": 886
+        "seed": 898
        },
        {
         "type": "actors",
@@ -7859,7 +7919,7 @@
         "type": "hills",
         "y": 0.5,
         "n": 2,
-        "seed": 887,
+        "seed": 899,
         "depth": 0.15
        },
        {
@@ -7954,7 +8014,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 888,
+        "seed": 900,
         "depth": 0.15
        },
        {
@@ -8019,7 +8079,7 @@
         "type": "hills",
         "y": 0.56,
         "n": 2,
-        "seed": 889,
+        "seed": 901,
         "depth": 0.15
        },
        {
@@ -8041,7 +8101,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 890,
+        "seed": 902,
         "depth": 0.15
        },
        {
@@ -8114,7 +8174,7 @@
          "type": "hills",
          "y": 0.55,
          "n": 2,
-         "seed": 891,
+         "seed": 903,
          "depth": 0.15
         },
         {
@@ -8154,7 +8214,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 892,
+        "seed": 904,
         "depth": 0.15
        },
        {
@@ -8199,7 +8259,7 @@
         "window": 0.3,
         "night": false,
         "depth": 0.3,
-        "seed": 893,
+        "seed": 905,
         "wall": "#6a5a48"
        },
        {
@@ -8216,7 +8276,7 @@
         "papers": 3,
         "w": 1100,
         "depth": 0.6,
-        "seed": 894
+        "seed": 906
        },
        {
         "type": "actors",
@@ -8298,7 +8358,7 @@
          "type": "hills",
          "y": 0.55,
          "n": 2,
-         "seed": 895,
+         "seed": 907,
          "depth": 0.15
         },
         {
@@ -8332,7 +8392,7 @@
          "type": "hills",
          "y": 0.55,
          "n": 2,
-         "seed": 896,
+         "seed": 908,
          "depth": 0.15
         },
         {
@@ -8422,7 +8482,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 897,
+        "seed": 909,
         "depth": 0.15
        },
        {
@@ -8493,7 +8553,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 898,
+        "seed": 910,
         "depth": 0.15
        },
        {
@@ -8581,7 +8641,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 899,
+        "seed": 911,
         "depth": 0.15
        },
        {
@@ -8627,66 +8687,191 @@
     {
      "say": "A judge who had never been east of Paris. A viceroy in a hurry. A canal for a desert king. And a quiet secretary whose story came out sixty years later.",
      "scene": {
-      "shot": "set",
-      "time": "night",
-      "parts": [
-       {
-        "type": "room",
-        "flag": null,
-        "window": 0.45,
-        "night": true,
-        "depth": 0.3,
-        "seed": 900,
-        "wall": "#4a4a3e"
-       },
-       {
-        "type": "fan",
-        "x": 0.3,
-        "y": 0.09,
-        "r": 200,
-        "depth": 0.2
-       },
-       {
-        "type": "table",
-        "lamp": 1,
-        "candles": 0,
-        "papers": 4,
-        "w": 820,
-        "depth": 0.6,
-        "seed": 901
-       },
-       {
-        "type": "actors",
-        "list": [
-         {
-          "preset": "radcliffe47",
-          "x": 0.3,
-          "pose": "idle",
-          "facing": 1,
-          "h": 0.62,
-          "y": 0.95
-         },
-         {
-          "preset": "mountbatten47",
-          "x": 0.5,
-          "pose": "idle",
-          "facing": 1,
-          "h": 0.62,
-          "y": 0.95
-         },
-         {
-          "preset": "beaumont47",
-          "x": 0.7,
-          "pose": "idle",
-          "facing": -1,
-          "h": 0.62,
-          "y": 0.95
-         }
-        ],
-        "depth": 0.88
-       }
+      "shot": "photo",
+      "img": "radcliffe",
+      "move": "out",
+      "caption": "Sir Cyril Radcliffe",
+      "fallback": {
+       "shot": "set",
+       "time": "night",
+       "parts": [
+        {
+         "type": "room",
+         "flag": null,
+         "window": 0.45,
+         "night": true,
+         "depth": 0.3,
+         "seed": 912,
+         "wall": "#4a4a3e"
+        },
+        {
+         "type": "fan",
+         "x": 0.5,
+         "y": 0.09,
+         "r": 200,
+         "depth": 0.2
+        },
+        {
+         "type": "table",
+         "lamp": 1,
+         "candles": 0,
+         "papers": 4,
+         "w": 820,
+         "depth": 0.6,
+         "seed": 913
+        },
+        {
+         "type": "actors",
+         "list": [
+          {
+           "preset": "radcliffe47",
+           "x": 0.5,
+           "pose": "idle",
+           "facing": 1,
+           "h": 0.62,
+           "y": 0.95
+          }
+         ],
+         "depth": 0.88
+        }
+       ]
+      },
+      "focus": [
+       0.5,
+       0.35
       ]
-     }
+     },
+     "do": [
+      {
+       "on": "viceroy",
+       "scene": {
+        "shot": "photo",
+        "img": "meeting",
+        "move": "left",
+        "caption": "Mountbatten meets Nehru, Jinnah and other leaders, 1947",
+        "fallback": {
+         "shot": "set",
+         "time": "day",
+         "parts": [
+          {
+           "type": "room",
+           "flag": "uk",
+           "window": 0.3,
+           "night": false,
+           "depth": 0.3,
+           "seed": 914,
+           "wall": "#6a5a48"
+          },
+          {
+           "type": "fan",
+           "x": 0.5,
+           "y": 0.09,
+           "r": 200,
+           "depth": 0.2
+          },
+          {
+           "type": "table",
+           "lamp": 0,
+           "candles": 0,
+           "papers": 3,
+           "w": 1100,
+           "depth": 0.6,
+           "seed": 915
+          },
+          {
+           "type": "actors",
+           "list": [
+            {
+             "preset": "mountbatten47",
+             "x": 0.5,
+             "pose": "idle",
+             "facing": 1,
+             "h": 0.62,
+             "y": 0.95
+            }
+           ],
+           "depth": 0.88
+          }
+         ]
+        }
+       }
+      },
+      {
+       "on": "canal",
+       "scene": {
+        "shot": "set",
+        "time": "dusk",
+        "parts": [
+         {
+          "type": "hills",
+          "y": 0.5,
+          "n": 2,
+          "seed": 916,
+          "depth": 0.15
+         },
+         {
+          "type": "headworks",
+          "y": 0.6,
+          "gates": 12,
+          "open": 0.2,
+          "canal": {
+           "x": 0.82
+          },
+          "depth": 0.45
+         }
+        ]
+       }
+      },
+      {
+       "on": "secretary",
+       "scene": {
+        "shot": "set",
+        "time": "night",
+        "parts": [
+         {
+          "type": "room",
+          "flag": null,
+          "window": 0.45,
+          "night": true,
+          "depth": 0.3,
+          "seed": 917,
+          "wall": "#4a4a3e"
+         },
+         {
+          "type": "fan",
+          "x": 0.5,
+          "y": 0.09,
+          "r": 200,
+          "depth": 0.2
+         },
+         {
+          "type": "table",
+          "lamp": 1,
+          "candles": 0,
+          "papers": 0,
+          "w": 820,
+          "depth": 0.6,
+          "seed": 918
+         },
+         {
+          "type": "actors",
+          "list": [
+           {
+            "preset": "beaumont47",
+            "x": 0.5,
+            "pose": "idle",
+            "facing": 1,
+            "h": 0.62,
+            "y": 0.95,
+            "mood": "grim"
+           }
+          ],
+          "depth": 0.88
+         }
+        ]
+       }
+      }
+     ]
     },
     {
      "say": "Was the line around Ferozepur changed at the last minute? The draft says one thing. The award says another. The man who could have told us burned the papers.",
@@ -8703,6 +8888,11 @@
         "final": false,
         "pencil": true,
         "depth": 0.3,
+        "seed": 919,
+        "tilt": -0.07,
+        "zoom": 1.5,
+        "fx": 0.05,
+        "fy": -0.05,
         "alt": [
          2.0,
          5.0
@@ -8710,7 +8900,65 @@
        }
       ],
       "clouds": 0
-     }
+     },
+     "do": [
+      {
+       "on": "award",
+       "scene": {
+        "shot": "photo",
+        "img": "awardmap",
+        "move": "out",
+        "caption": "Radcliffe's award for the Punjab, 1947",
+        "fallback": {
+         "shot": "set",
+         "time": "day",
+         "parts": [
+          {
+           "type": "mapdesk",
+           "draw": [
+            0,
+            0.1
+           ],
+           "final": true,
+           "pencil": false,
+           "depth": 0.3,
+           "seed": 920,
+           "tilt": 0.02,
+           "zoom": 1.15,
+           "fx": -0.014999999999999993,
+           "fy": 0.04499999999999997
+          }
+         ],
+         "clouds": 0
+        }
+       }
+      },
+      {
+       "on": "burned",
+       "scene": {
+        "shot": "set",
+        "time": "night",
+        "parts": [
+         {
+          "type": "room",
+          "flag": null,
+          "window": 0.2,
+          "night": true,
+          "depth": 0.3,
+          "seed": 921,
+          "wall": "#3a3028"
+         },
+         {
+          "type": "fire",
+          "x": 0.45,
+          "y": 0.8,
+          "r": 140,
+          "depth": 0.5
+         }
+        ]
+       }
+      }
+     ]
     },
     {
      "say": "So you decide. Was the Punjab line changed at the last minute? Yes or no, and why? Tell us in the comments.",
@@ -8722,7 +8970,7 @@
         "type": "hills",
         "y": 0.55,
         "n": 2,
-        "seed": 902,
+        "seed": 922,
         "depth": 0.15
        },
        {
@@ -8764,6 +9012,44 @@
        }
       ]
      },
+     "do": [
+      {
+       "on": "Yes",
+       "card": {
+        "kind": "big",
+        "text": "YES OR NO?",
+        "dur": 3
+       }
+      },
+      {
+       "on": "comments",
+       "scene": {
+        "shot": "set",
+        "time": "night",
+        "parts": [
+         {
+          "type": "hills",
+          "y": 0.55,
+          "n": 2,
+          "seed": 923,
+          "depth": 0.15
+         },
+         {
+          "type": "sea",
+          "y": 0.64,
+          "depth": 0.35,
+          "col": "#5a6a62"
+         },
+         {
+          "type": "land",
+          "kind": "grass",
+          "y": 0.84,
+          "depth": 0.6
+         }
+        ]
+       }
+      }
+     ],
      "pause": 1.2
     }
    ]
@@ -9077,6 +9363,10 @@
   ],
   "saragarhi": [
    "File:Postcard photograph of the Saragarhi Memorial Gurdwara in Firozpur, ca.1920's.jpg",
+   false
+  ],
+  "meeting": [
+   "File:Lord Mountbatten meets Nehru, Jinnah and other Leaders to plan Partition of India.jpg",
    false
   ],
   "mountbatten45": [

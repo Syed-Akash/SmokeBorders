@@ -231,7 +231,7 @@
     // Cuban Missile Crisis (3 Dec 2026): Soviet submariners (striped vest, navy cap), their officers, US Navy officers in khaki, a U-2 pilot,
     // Kremlin and White House men in suits, a Soviet missile soldier in civilian disguise (Anadyr), a Cuban militiaman
     // Punjab, August 1947 (Ferozepur episode)
-    mountbatten47: { coat: '#eeece4', coat2: '#e2dfd4', hat: 'kepi', hatCol: '#f4f2ec', trim: '#d4a72c', hairStyle: 'short', hair: '#3b2a1a', epaulettes: 1, medal: 1 },
+    mountbatten47: { coat: '#eeece4', coat2: '#e2dfd4', hat: 'kepi', hatCol: '#1c2440', trim: '#d4a72c', hairStyle: 'short', hair: '#3b2a1a', epaulettes: 1, medal: 1 },
     radcliffe47: { coat: '#2e3036', coat2: '#f0ece2', trim: '#4a4a52', hairStyle: 'short', hair: '#7a6a58', glasses: 1 },
     beaumont47: { coat: '#5a5648', coat2: '#efe9dc', trim: '#6a6458', hairStyle: 'short', hair: '#8a6a3a' },
     raj_official: { coat: '#d8d0bc', coat2: '#f0ece2', trim: '#8a7a5a', hairStyle: 'short', hair: '#8a8478', beard: 'mustache' },

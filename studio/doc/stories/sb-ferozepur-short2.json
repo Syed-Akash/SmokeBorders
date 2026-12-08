@@ -374,6 +374,10 @@
    "File:Postcard photograph of the Saragarhi Memorial Gurdwara in Firozpur, ca.1920's.jpg",
    false
   ],
+  "meeting": [
+   "File:Lord Mountbatten meets Nehru, Jinnah and other Leaders to plan Partition of India.jpg",
+   false
+  ],
   "mountbatten45": [
    "File:Admiral Lord Louis Mountbatten, GCVO, KCB, DSO. (1945) (Art.IWM ART LD 5840).jpg",
    false
@@ -400,7 +404,7 @@
        "type": "hills",
        "y": 0.5,
        "n": 2,
-       "seed": 910,
+       "seed": 932,
        "depth": 0.15
       },
       {
@@ -474,7 +478,12 @@
        ],
        "final": false,
        "pencil": false,
-       "depth": 0.3
+       "depth": 0.3,
+       "seed": 933,
+       "tilt": -0.07,
+       "zoom": 1.5,
+       "fx": 0.05,
+       "fy": -0.05
       }
      ],
      "clouds": 0
@@ -502,12 +511,12 @@
        "window": 0.45,
        "night": false,
        "depth": 0.3,
-       "seed": 911,
+       "seed": 934,
        "wall": "#6a4a30"
       },
       {
        "type": "fan",
-       "x": 0.4,
+       "x": 0.7,
        "y": 0.09,
        "r": 200,
        "depth": 0.2
@@ -519,7 +528,7 @@
        "papers": 4,
        "w": 820,
        "depth": 0.6,
-       "seed": 912
+       "seed": 935
       }
      ]
     }
@@ -538,7 +547,12 @@
        ],
        "final": true,
        "pencil": true,
-       "depth": 0.3
+       "depth": 0.3,
+       "seed": 936,
+       "tilt": -0.05,
+       "zoom": 1.1,
+       "fx": -0.030000000000000027,
+       "fy": 0.010000000000000009
       }
      ],
      "clouds": 0
@@ -554,7 +568,7 @@
        "type": "hills",
        "y": 0.5,
        "n": 2,
-       "seed": 913,
+       "seed": 937,
        "depth": 0.15
       },
       {

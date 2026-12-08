@@ -59,7 +59,9 @@ def court(time='day', *who, wall='#5a4a3a'):
     if who: p.append(actors(*who))
     return S(time, p)
 def mapdesk(draw=(0, 4), alt=None, final=False, pencil=True):
-    d = {"type": "mapdesk", "draw": list(draw), "final": final, "pencil": pencil, "depth": 0.3}
+    k = sd(); z = [1.0, 1.25, 1.5, 1.15, 1.35, 1.1, 1.6][k % 7]
+    d = {"type": "mapdesk", "draw": list(draw), "final": final, "pencil": pencil, "depth": 0.3, "seed": k, "tilt": [-0.03, 0.04, -0.07, 0.02, 0.06, -0.05, 0.0][k % 7],
+         "zoom": z, "fx": (z - 1) * [0.2, -0.25, 0.1, -0.1, 0.3, -0.3, 0.05][k % 7], "fy": (z - 1) * [-0.3, 0.2, -0.1, 0.3, -0.2, 0.1, 0.25][k % 7]}
     if alt: d["alt"] = list(alt)
     return S('day', [d], clouds=0)
 def headworks(time='day', *who, canal=True, open=0.35):
@@ -500,11 +502,13 @@ ch.append({"title": "What the River Remembers", "years": "1960–today", "mood":
    border('dusk', A('sikh_farmer', 0.3, 'wave', 1, mood='happy'), A('punjabi_muslim', 0.7, 'wave', -1, mood='happy'), n=60)),
  T([("BOY", "They're waving at us!", "happy"), ("GRANDPA", "Wave back. Your great grandfather's field is over there.", "happy")], border('dusk', n=40)),
  B("A judge who had never been east of Paris. A viceroy in a hurry. A canal for a desert king. And a quiet secretary whose story came out sixty years later.",
-   office('night', RAD(0.3, 'idle', 1), MB(0.5, 'idle', 1), BEAU(0.7, 'idle', -1), lamp=1)),
+   photo("radcliffe", "Sir Cyril Radcliffe", office('night', RAD(0.5, 'idle', 1), lamp=1), move='out', focus=[0.5, 0.35]),
+   [on("viceroy", scene=photo("meeting", "Mountbatten meets Nehru, Jinnah and other leaders, 1947", viceroy('day', MB(0.5, 'idle', 1)), move='left')), on("canal", scene=headworks('dusk', canal=True, open=0.2)), on("secretary", scene=office('night', BEAU(0.5, 'idle', 1, mood='grim'), lamp=1, papers=0))]),
  B("Was the line around Ferozepur changed at the last minute? The draft says one thing. The award says another. The man who could have told us burned the papers.",
-   mapdesk(draw=(0.1, 1.6), alt=(2.0, 5.0))),
+   mapdesk(draw=(0.1, 1.6), alt=(2.0, 5.0)), [on("award", scene=photo("awardmap", "Radcliffe's award for the Punjab, 1947", mapdesk(draw=(0, 0.1), final=True, pencil=False), move='out')),
+    on("burned", scene=S('night', [{"type": "room", "flag": None, "window": 0.2, "night": True, "depth": 0.3, "seed": sd(), "wall": "#3a3028"}, {"type": "fire", "x": 0.45, "y": 0.8, "r": 140, "depth": 0.5}]))]),
  B("So you decide. Was the Punjab line changed at the last minute? Yes or no, and why? Tell us in the comments.",
-   border('night', n=30), pause=1.2),
+   border('night', n=30), [on("Yes", card=BIG("YES OR NO?")), on("comments", scene=river('night'))], pause=1.2),
 ]})
 
 story = {
@@ -608,6 +612,7 @@ PH = {
  "nehrupatel": ["File:Patel, Nehru and Indira, New Delhi, Nov 1947.jpg", False],
  "nankana": ["File:Photograph captioned 'The Last Sikhs of Nankana Sahib, October 1947', showing two Sikhs guarding the entrance gateway (Darshani Deori) of Gurdwara Janam Asthan, Nankana Sahib.jpg", False],
  "saragarhi": ["File:Postcard photograph of the Saragarhi Memorial Gurdwara in Firozpur, ca.1920's.jpg", False],
+ "meeting": ["File:Lord Mountbatten meets Nehru, Jinnah and other Leaders to plan Partition of India.jpg", False],
  "mountbatten45": ["File:Admiral Lord Louis Mountbatten, GCVO, KCB, DSO. (1945) (Art.IWM ART LD 5840).jpg", False]}
 story["photos"] = PH
 json.dump(story, open(OUT, 'w'), indent=1, ensure_ascii=False)
