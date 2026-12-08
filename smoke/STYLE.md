@@ -2,6 +2,50 @@
 
 Every episode has two audiences at once: people **listening** with the screen off (phone in a pocket, a second tab, a commute) and people **watching**. A listener must never miss anything, and a watcher must never get bored. Each rule below serves one or both. The weekly review (RUNBOOK step 6) edits this file when the numbers show something better, and logs why in LEARNINGS.md.
 
+## 00. New look, new topics (owner, 8 Dec 2026): this section wins over everything below, section 0 included
+**Topics: never-told stories, the owner picks.** The 5 Dec slate (Gwadar, Junagadh, Rann of Kutch, Teen Bigha, enclaves) proved
+the South Asia border list is now as crowded as the "weird wars" list. A run never picks a topic itself: when the next slot has no
+approved topic, it PROPOSES 5 and waits for the owner's pick (`sbplan.py approve <slot> <n>`).
+- Dig where other channels don't: court records and arbitration awards, colonial-office files, boundary commission minutes,
+  treaty footnotes, local and non-English Wikipedias (ur, hi, bn, fa, ar, es, pt, ru...), regional newspapers, memoirs, small
+  museums, the "see also" and talk pages of obscure articles. Skip anything on the famous lists (weird little wars, shortest war,
+  Pig War, Junagadh, Gwadar, Radcliffe line basics, enclaves, Bir Tawil, Liberland...).
+- Every proposal: a TRUE story with two sides people still care about, a hidden person, a turn nobody expects, at least 2 sources
+  opened. Check YouTube (NexLev `youtube_search`, or WebSearch `site:youtube.com`): **no video on the story with more than 5K
+  views and at most 2 uploads ever**. Say what the search found.
+- Send the 5 as a numbered list: title (a claim or question with both sides), the one-line hook, the two sides, the hidden person,
+  what YouTube shows, sources. Save them as smoke/proposals/<slot>.json:
+  `{"sent": "<date>", "topics": [{"id": "sb-...", "title", "angle", "question", "hiddenPerson", "titleIdeas": [3], "sources": [..], "youtube": ".."}]}`.
+- No current wars or live military stand-offs. Both sides told fairly; the record decides the facts.
+
+**The look (the owner's reference video, approved on Inheritology 7 Dec: "that better now").** Worked example:
+`tools/storyboard/lw_helmsley2.py` (helpers T/P/PH/O/ST/SAT/BIG/TAG, the framing solver `settle()`).
+- No cartoon people, no `set`/`actors`/`talk` scenes, no character presets. People are real archival photos: flat on the lit
+  table (`table` items: paper, photo, clip, card, cal, cheque, book, note + circles, underlines, strings) or cut out on a dark
+  stage (`stage` figs `-fg.png`, spot, props, tags). Documents are typed out with the key line highlighted.
+- Maps only where geography explains the story (`sat`, the satellite map: flags, routes with a plane, place tags). Never more
+  than about 1 shot in 8; never a chapter opening.
+- A new shot every 4-8 s, cut on the word; `"film": true` and the FILM CHECK still apply. The SCREEN CHECK runs before every
+  render and refuses text or objects off screen; never use `--force-text`.
+- Story fields: `"narratorRef": "tts/ref-eric.wav"` (the Eric voice) and `"film": true`. If the owner sends a recording of the
+  script, cut it into lines like brand/inheritology/helmsley-lines.json and set `"recorded"` (make_doc uses his lines and Eric
+  for any line he didn't record).
+- Sound is refmix.py (real Kevin MacLeod music by mood, the CC0 SFX Kit, no beds). Its credits come out in summary.json
+  `musicCredits` and MUST go in the description (CC BY 4.0).
+- Kinetic captions (Montserrat, current word yellow) stay.
+
+**Thumbnails: an original design for every episode (the three templates are retired).** Design 3 different concepts in HTML (like
+brand/inheritology/thumb-helmsley.html) from the episode's real photos: one big emotional face or object, one 1-4 word hook with
+one yellow word, high contrast, a single idea readable at phone size. Render at 1280x720, then look at each at 320x180 too; fix
+anything unreadable. Text never covers a face; no gore, no blood, no bodies; no fake quotes or fake headlines. Test & Compare:
+"Title and thumbnail", each concept with its own title.
+
+**Pinned comment: a hot take that makes people argue.** A bold one-line claim from the video's evidence that one side will want
+to defend and the other to attack, ending with a push to reply: "Hot take: Britain gave Ferozepur to India to save its own
+canal. Change my mind 👇". Never "Would you have done the same?", never a soft both-sides question. Stays inside YouTube's rules
+and ours: it targets a decision or a historical figure, never a nation, religion or ethnic group; no slurs; nothing about a
+current war. The narrator ends on the same claim and asks viewers to answer it. Shorts end on it too. Stored as `question`.
+
 ## 0. Strategy reset (owner, 5 Dec 2026): this section wins over anything below that disagrees
 After three weeks every long episode sat at 0 impressions and Shorts stalled at 50-200 views. Owner: the niche is too crowded,
 everyone uses the same titles; find topics nobody is making, push engagement and debate.

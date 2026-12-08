@@ -164,6 +164,12 @@ take two runs.
   jinnah47, patel47, sikh47, punjabi_muslim, judge47...). Rendered the same run (29.8 min, Turbo, one --resume after the 2-hour limit); Shorts 51 s / 48 s; kit sent for 12/13/14 Dec.
   Nit: the chapter card says "Lunch at Viceroy's House" but the lunch's place isn't in an opened source (narration avoids it). Next: Rann of Kutch (15 Dec).
 - Trial review on 5 Dec 2026.
+- **8 Dec 2026 (owner): new look, new topics, new prompt.** smoke/STYLE.md section 00 wins over everything older: S&B episodes
+  now use the Inheritology look (photos/documents on the table and stage, satellite map only where needed, Eric voice, refmix
+  sound, SCREEN CHECK; no cartoon actors), an original thumbnail design per episode (templates retired), a hot-take pinned
+  comment, and topics the owner picks from 5 never-told proposals (sbplan PROPOSE job, `sbplan.py approve <slot> <n>`,
+  smoke/proposals/). The 15 Dec slot (sb-rann-kutch) and the later ideas are unapproved, so the next run proposes 5.
+  The scheduled task was recreated with tools/prompts/smoke-daily.md (old run history deleted at the owner's request).
 
 ## Second channel: Inheritology (owner, 8 Dec 2026; built in this repo as brand id "lastword", first called The Last Word)
 - True stories of famous wills and inheritance fights. Episode 1 = `lw-helmsley` (tools/storyboard/lw_helmsley2.py), 18.5 min.

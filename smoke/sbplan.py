@@ -2,6 +2,7 @@
 usage: python3 smoke/sbplan.py --today          prints the jobs, most urgent first
        python3 smoke/sbplan.py set <id> <status>  after finishing a step (idea|scripted|rendered|uploaded)
        python3 smoke/sbplan.py short <id> <n>     after a Short is uploaded (scheduled)
+       python3 smoke/sbplan.py approve <slot> <n> the owner picked topic n of smoke/proposals/<slot>.json (8 Dec 2026)
 Cadence (owner, 11 Nov 2026): one video a day at most, all at 16:00 UTC: the episode, then its Short 1 (the story's opening)
 and Short 2 (a special moment), both cut from the finished episode, then the next episode, so an episode every 3 days.
 To save effort, a run gets at most ONE writing job and ONE render; both Shorts are cut and uploaded with the episode."""
@@ -27,8 +28,12 @@ def today_jobs(now=None):
             jobs.append((0, 'ASK the owner: %s (due %s) was sent as a kit; was it uploaded by hand? Record the video IDs in plan.json and set the status to uploaded. Do not re-render or move the plan.' % (e['id'], e['publish']))); continue
         if days < 0: jobs.append((0, 'LATE: %s was due %s and is still "%s". Finish it and upload it for the next free 16:00 UTC (move the later episodes down 3 days in plan.json, Shorts with them).' % (e['id'], e['publish'], e['status']))); continue
         if e['status'] == 'storyboard': continue   # a redo still in the redo queue (its REDO job finishes it)
-        if e['status'] == 'idea' and days <= 7 and not wrote:
-            wrote = True; jobs.append((days, 'WRITE %s ("%s"), publishes %s. Research, then write doc/stories/%s.json by smoke/STYLE.md, with its two "shorts" (RUNBOOK 1.3c).' % (e['id'], e['title'], e['publish'], e['id'])))
+        if e['status'] == 'idea' and not e.get('approved') and days <= 10 and not wrote:   # owner, 8 Dec 2026: 5 never-told topics, the owner picks one
+            wrote = True; pf = os.path.join(HERE, 'proposals', e['id'] + '.json')
+            if os.path.exists(pf): jobs.append((days, 'ASK the owner to pick a topic for the %s slot (publishes %s): the 5 proposals in smoke/proposals/%s.json were sent on %s. Send them again in a short SendUserMessage (number, title, one-line hook). When the owner answers, run `python3 smoke/sbplan.py approve %s <n>` and go straight on to WRITE in the same session.' % (e['id'], e['publish'], e['id'], json.load(open(pf)).get('sent', '?'), e['id'])))
+            else: jobs.append((days, 'PROPOSE 5 topics for the %s slot (publishes %s) by STYLE.md 00 (never-told stories, checked against YouTube); save them to smoke/proposals/%s.json, send them with SendUserMessage and wait for the owner\'s pick in this session. When the owner answers, run `python3 smoke/sbplan.py approve %s <n>` and go straight on to WRITE.' % (e['id'], e['publish'], e['id'], e['id'])))
+        elif e['status'] == 'idea' and e.get('approved') and days <= 10 and not wrote:
+            wrote = True; jobs.append((days, 'WRITE %s ("%s"), publishes %s. Research, then write doc/stories/%s.json by smoke/STYLE.md (section 00 first), with its two "shorts" (RUNBOOK 1.3c).' % (e['id'], e['title'], e['publish'], e['id'])))
         elif e['status'] == 'scripted' and days <= 5 and not rendered:   # film episodes take two runs to render, so start a day earlier (5, not 4.5: the 8:30 PKT run is ~4.52 days before a 16:00 UTC publish)
             rendered = True; jobs.append((days, 'RENDER %s: ./py wip.py restore; ./py make_doc.py <id> --pacing: it must be 25-45 minutes (25 is fine when the story is fully told; never pad), aiming for 30-35 when the story has that much, with every gap fixed (STYLE.md 3); check the storyboard sheets (studio/storysheet.py, STYLE.md 2e: picture matches the words, no repeats, everyone cast) and fix them; then render with --resume; save with wip.py every ~15 min and do not end the run while it renders (RUNBOOK 2). Then go straight on to KIT in the same run.' % e['id']))
         elif e['status'] == 'rendered' and days <= 5: jobs.append((days, 'KIT %s (owner uploads by hand, 17 Nov 2026: API uploads got 0 impressions): first `cd studio && ./py wip.py restore <id>` (a finished render comes back ready; no re-render), then thumbnail, make_meta for the episode (publish %s), make both \"Do you know\" Shorts (RUNBOOK 3b: their own story files %s-short1/2, rendered and cut to vertical) and make_meta --short for each (%s); then `python3 smoke/make_kit.py <id>`, send every kit file with SendUserFile and KIT.md with SendUserMessage, commit smoke/kits/<id>.md, set the status to kit (sbplan.py set <id> kit). DO NOT call upload.py (RUNBOOK 3).' % (e['id'], e['publish'], e['id'], ' and '.join(s['publish'] for s in e.get('shorts', [])))))
@@ -52,6 +57,14 @@ def today_jobs(now=None):
 if __name__ == '__main__':
     if sys.argv[1:2] == ['short']:
         p = load(); e = next(e for e in p['episodes'] if e['id'] == sys.argv[2]); e['shorts'][int(sys.argv[3]) - 1]['done'] = True; save(p); print(sys.argv[2], 'short', sys.argv[3], 'done')
+    elif sys.argv[1:2] == ['approve']:   # approve <slot id> <n>: the owner's pick from smoke/proposals/<slot>.json becomes that slot's episode
+        slot, n = sys.argv[2], int(sys.argv[3]); pr = json.load(open(os.path.join(HERE, 'proposals', slot + '.json')))
+        t = pr['topics'][n - 1]; p = load(); e = next(e for e in p['episodes'] if e['id'] == slot)
+        for k in ('id', 'title', 'angle', 'question', 'titleIdeas', 'hiddenPerson'):
+            if t.get(k): e[k] = t[k]
+        e['approved'] = True; e['status'] = 'idea'; save(p)
+        pr['approved'] = n; json.dump(pr, open(os.path.join(HERE, 'proposals', slot + '.json'), 'w'), indent=1, ensure_ascii=False)
+        print('approved', n, '->', e['id'], '"%s"' % e['title'])
     elif sys.argv[1:2] == ['set']:
         p = load(); [e.update(status=sys.argv[3]) for e in p['episodes'] if e['id'] == sys.argv[2]]; save(p); print(sys.argv[2], '->', sys.argv[3])
     else:
