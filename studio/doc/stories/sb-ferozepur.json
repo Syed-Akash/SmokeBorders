@@ -1999,55 +1999,53 @@
       {
        "on": "Mahajan",
        "scene": {
-        "shot": "photo",
-        "img": "mahajan",
-        "move": "in",
-        "caption": "Justice Mehr Chand Mahajan",
-        "fallback": {
-         "shot": "set",
-         "time": "day",
-         "parts": [
-          {
-           "type": "room",
-           "flag": null,
-           "window": 0.2,
-           "night": false,
-           "depth": 0.3,
-           "seed": 747,
-           "wall": "#5a4a3a"
-          },
-          {
-           "type": "fan",
-           "x": 0.7,
-           "y": 0.09,
-           "r": 200,
-           "depth": 0.2
-          },
-          {
-           "type": "table",
-           "lamp": 0,
-           "candles": 0,
-           "papers": 6,
-           "w": 1200,
-           "depth": 0.6,
-           "seed": 748
-          },
-          {
-           "type": "actors",
-           "list": [
-            {
-             "preset": "judge47",
-             "x": 0.5,
-             "pose": "idle",
-             "facing": 1,
-             "h": 0.62,
-             "y": 0.95
+        "shot": "set",
+        "time": "day",
+        "parts": [
+         {
+          "type": "room",
+          "flag": null,
+          "window": 0.2,
+          "night": false,
+          "depth": 0.3,
+          "seed": 747,
+          "wall": "#5a4a3a"
+         },
+         {
+          "type": "fan",
+          "x": 0.7,
+          "y": 0.09,
+          "r": 200,
+          "depth": 0.2
+         },
+         {
+          "type": "table",
+          "lamp": 0,
+          "candles": 0,
+          "papers": 6,
+          "w": 1200,
+          "depth": 0.6,
+          "seed": 748
+         },
+         {
+          "type": "actors",
+          "list": [
+           {
+            "preset": "judge47",
+            "x": 0.5,
+            "pose": "idle",
+            "facing": 1,
+            "h": 0.62,
+            "y": 0.95,
+            "spec": {
+             "hat": "gandhi",
+             "hatCol": "#f4f2ea"
             }
-           ],
-           "depth": 0.88
-          }
-         ]
-        }
+           }
+          ],
+          "depth": 0.88
+         }
+        ]
        },
        "card": {
         "kind": "name",
@@ -9057,10 +9055,6 @@
    "File:Sir-Muhammad-Zafrulla-Khan.jpg",
    false
   ],
-  "mahajan": [
-   "File:Justice Mehr Chand Mahajan.jpg",
-   false
-  ],
   "lahorecourt": [
    "File:Photograph of the High Court Building, Lahore, Punjab, India, by Underwood & Underwood.jpg",
    true
@@ -9120,7 +9114,7 @@
  "thumb": {
   "scene": "relief",
   "dread": 1,
-  "graves": 1,
+  "graves": 0,
   "seed": 47,
   "topic": "PUNJAB · AUGUST 1947",
   "map": {
@@ -9168,6 +9162,9 @@
    "title": "The Secretary Who Saw the Map Change",
    "thumb": {
     "layout": "spotlight",
+    "anchor": {
+     "portrait": "smoke/portraits/jinnah.png"
+    },
     "hidden": {
      "portrait": "smoke/portraits/radcliffe.png"
     },
