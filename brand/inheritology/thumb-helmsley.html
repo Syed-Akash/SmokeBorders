@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Inheritology thumbnail, Leona Helmsley (8 Dec 2026). #a and #b, 1280x720. Text stays off both faces. -->
+<style>
+@font-face{font-family:Mont;font-weight:900;src:url("../../studio/fonts/montserrat-latin-900-normal.woff2")}
+@font-face{font-family:Corm;font-weight:600;src:url("../../studio/fonts/cormorant-garamond-latin-600-normal.woff2")}
+html,body{margin:0}
+.t{position:relative;width:1280px;height:720px;overflow:hidden;background:radial-gradient(ellipse 700px 500px at 30% 40%,#3a2912,#0d0a07 75%)}
+.dog{position:absolute;right:-60px;top:-70px;width:880px;height:800px;background:url("../../studio/doc/photos/lw-helmsley/maltese.jpg") 62% 18%/cover;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);filter:brightness(1.05) contrast(1.05)}
+.leona{position:absolute;left:-40px;top:70px;height:690px;filter:drop-shadow(14px 0 30px rgba(0,0,0,.8))}
+.hook{position:absolute;right:40px;font-family:Mont;font-weight:900;text-align:right;line-height:.92;letter-spacing:-1px;
+  -webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:0 8px 24px rgba(0,0,0,.85)}
+.y{color:#ffd23f}.w{color:#fff}
+.tag{position:absolute;left:28px;top:24px;background:#b8202a;color:#fff;font:900 30px Mont;padding:8px 18px;letter-spacing:1px;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.brand{position:absolute;right:34px;top:22px;font:600 34px Corm;color:#f3e7cf;opacity:.85;text-shadow:0 2px 8px #000}
+</style></head><body>
+<div id="a" class="t">
+  <div class="dog"></div>
+  <img class="leona" src="../../studio/doc/photos/lw-helmsley/leona-fg.png">
+  <div class="tag">HER LAST WILL</div>
+  <div class="hook" style="bottom:118px;font-size:118px"><span class="y">$12 MILLION</span></div>
+  <div class="hook" style="bottom:34px;font-size:84px"><span class="w">TO HER DOG</span></div>
+</div>
+<div id="b" class="t">
+  <div class="dog"></div>
+  <img class="leona" src="../../studio/doc/photos/lw-helmsley/leona-fg.png">
+  <div class="tag">HER LAST WILL</div>
+  <div class="hook" style="bottom:118px;font-size:96px"><span class="w">DOG: </span><span class="y">$12M</span></div>
+  <div class="hook" style="bottom:34px;font-size:80px"><span class="w">GRANDKIDS: </span><span class="y">$0</span></div>
+</div>
+</body></html>

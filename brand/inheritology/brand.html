@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Inheritology channel art (8 Dec 2026). Rendered by make_brand.py: #logo 800x800, #banner 2560x1440, #mark 150x150 (transparent). -->
+<style>
+@font-face{font-family:Corm;font-weight:600;src:url("../../studio/fonts/cormorant-garamond-latin-600-normal.woff2")}
+@font-face{font-family:Corm;font-weight:300;font-style:italic;src:url("../../studio/fonts/cormorant-garamond-latin-300-italic.woff2")}
+@font-face{font-family:EBG;font-weight:400;src:url("../../studio/fonts/eb-garamond-latin-400-normal.woff2")}
+@font-face{font-family:EBG;font-weight:400;font-style:italic;src:url("../../studio/fonts/eb-garamond-latin-400-italic.woff2")}
+@font-face{font-family:Mont;font-weight:800;src:url("../../studio/fonts/montserrat-latin-800-normal.woff2")}
+html,body{margin:0;background:transparent}
+.art{position:relative;overflow:hidden}
+:root{--ink:#0d0a07;--gold:#c9a24a;--gold2:#e8c877;--cream:#f3e7cf}
+/* the seal */
+.unused{position:absolute;border-radius:50%;background:radial-gradient(circle at 38% 32%,#3a2a14 0,#1a120a 55%,#0d0a07 100%);
+  box-shadow:inset 0 0 0 calc(var(s)*.035) var(--gold),inset 0 0 0 calc(var(s)*.05) #1a120a,inset 0 0 0 calc(var(s)*.058) var(--gold2),0 calc(var(s)*.02) calc(var(s)*.08) rgba(0,0,0,.6)}
+.unused2{position:absolute;inset:0;width:100%;height:100%}
+</style></head><body>
+
+<!-- PROFILE PICTURE 800x800 (YouTube crops to a circle) -->
+<div id="logo" class="art" style="width:800px;height:800px;background:radial-gradient(circle at 50% 45%,#2b1e10 0,#120d08 70%)">
+  <svg viewBox="0 0 800 800" width="800" height="800" style="position:absolute;inset:0">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2d68c"/><stop offset=".5" stop-color="#c9a24a"/><stop offset="1" stop-color="#8a6a2a"/></linearGradient>
+      <path id="ring" d="M400,400 m-268,0 a268,268 0 1,1 536,0 a268,268 0 1,1 -536,0"/>
+    </defs>
+    <circle cx="400" cy="400" r="330" fill="none" stroke="url(#g)" stroke-width="14"/>
+    <circle cx="400" cy="400" r="306" fill="none" stroke="url(#g)" stroke-width="3"/>
+    <circle cx="400" cy="400" r="230" fill="none" stroke="url(#g)" stroke-width="3"/>
+    <text font-family="Mont" font-weight="800" font-size="32" letter-spacing="4" fill="url(#g)"><textPath href="#ring" startOffset="0" textLength="1668" lengthAdjust="spacing">INHERITOLOGY · TRUE INHERITANCE STORIES · REAL WILLS ·</textPath></text>
+    <!-- monogram: a key whose bow is the I -->
+    <text x="400" y="488" text-anchor="middle" font-family="Corm" font-weight="600" font-size="360" fill="url(#g)" stroke="url(#g)" stroke-width="7">I</text>
+    <g fill="url(#g)"><rect x="379" y="494" width="42" height="82" rx="5"/><rect x="421" y="534" width="42" height="17"/><rect x="421" y="559" width="30" height="15"/></g>
+  </svg>
+</div>
+
+<!-- BANNER 2560x1440; everything that matters inside the 1546x423 centre (all devices) -->
+<div id="banner" class="art" style="width:2560px;height:1440px;background:
+  radial-gradient(ellipse 1300px 520px at 50% 50%,rgba(201,162,74,.20),rgba(0,0,0,0) 70%),
+  repeating-linear-gradient(92deg,rgba(255,255,255,.012) 0 3px,rgba(0,0,0,.02) 3px 9px),
+  linear-gradient(180deg,#1b130b,#0d0a07 60%,#140e08)">
+  <!-- papers at the edges (seen on TV / wide screens only) -->
+  <div style="position:absolute;left:60px;top:450px;width:400px;height:540px;background:#e9dcc0;transform:rotate(-8deg);box-shadow:0 30px 60px rgba(0,0,0,.7);filter:brightness(.62) sepia(.2);
+     background-image:repeating-linear-gradient(180deg,transparent 0 34px,rgba(60,40,20,.25) 34px 36px)">
+     <div style="font:400 30px EBG;color:#3b2a16;text-align:center;margin-top:40px;letter-spacing:3px">LAST WILL<br>AND TESTAMENT</div></div>
+  <div style="position:absolute;right:70px;top:470px;width:400px;height:250px;background:#e9dcc0;transform:rotate(6deg);box-shadow:0 30px 60px rgba(0,0,0,.7);filter:brightness(.62) sepia(.2)">
+     <div style="font:italic 400 30px EBG;color:#3b2a16;margin:40px 0 0 34px">Pay to the order of</div>
+     <div style="height:2px;background:#6b5233;margin:36px 34px 0"></div>
+     <div style="font:400 44px EBG;color:#3b2a16;margin:26px 0 0 34px">$12,000,000.00</div></div>
+  <svg style="position:absolute;right:80px;top:660px;opacity:.85;filter:drop-shadow(0 10px 18px rgba(0,0,0,.7))" width="170" height="170" viewBox="0 0 170 170">
+    <defs><radialGradient id="wax" cx=".4" cy=".35"><stop offset="0" stop-color="#a8222a"/><stop offset="1" stop-color="#4f0a0e"/></radialGradient></defs>
+    <path d="M85 6 C104 4 112 16 128 20 C146 26 150 42 158 56 C166 72 160 88 164 104 C166 124 150 134 140 146 C126 160 108 160 92 164 C72 168 58 158 42 150 C24 142 14 128 8 110 C2 92 10 78 10 62 C12 40 28 30 44 20 C58 10 70 8 85 6Z" fill="url(#wax)"/>
+    <circle cx="85" cy="85" r="52" fill="none" stroke="#3a0609" stroke-width="5" opacity=".7"/>
+    <text x="85" y="114" text-anchor="middle" font-family="Corm" font-weight="600" font-size="86" fill="#3a0609" opacity=".75">I</text></svg>
+  <!-- the centre, all inside the safe area -->
+  <div style="position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+    <div style="font:800 30px Mont;letter-spacing:12px;color:var(--gold)">TRUE INHERITANCE STORIES</div>
+    <div style="font:600 168px/1 Corm;color:var(--cream);margin:14px 0 6px;text-shadow:0 6px 30px rgba(0,0,0,.7)">Inheritology</div>
+    <div style="font:italic 400 44px EBG;color:rgba(243,231,207,.9)">Real wills. Famous fortunes. Who got the money, and why.</div>
+  </div>
+</div>
+
+<!-- VIDEO WATERMARK 150x150 (transparent) -->
+<div id="mark" class="art" style="width:150px;height:150px">
+  <svg viewBox="0 0 800 800" width="150" height="150">
+    <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2d68c"/><stop offset=".5" stop-color="#c9a24a"/><stop offset="1" stop-color="#8a6a2a"/></linearGradient></defs>
+    <circle cx="400" cy="400" r="380" fill="#120d08"/>
+    <circle cx="400" cy="400" r="340" fill="none" stroke="url(#g2)" stroke-width="30"/>
+    <text x="400" y="510" text-anchor="middle" font-family="Corm" font-weight="600" font-size="420" fill="url(#g2)">I</text>
+    <g fill="url(#g2)"><rect x="378" y="515" width="44" height="95" rx="6"/><rect x="422" y="563" width="46" height="20"/><rect x="422" y="592" width="32" height="17"/></g>
+  </svg>
+</div>
+</body></html>

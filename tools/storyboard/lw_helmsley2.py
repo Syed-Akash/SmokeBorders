@@ -1,4 +1,4 @@
-"""The Last Word, episode 1 (Leona Helmsley's will), rebuilt 7 Dec 2026 in the owner's reference style:
+"""Inheritology (was The Last Word), episode 1 (Leona Helmsley's will), rebuilt 7 Dec 2026 in the owner's reference style:
 short punchy narration (Eric voice), documents and objects on a lit desk, people cut out of real photos under a spotlight,
 props that pop in, dark tags and big yellow words, maps only where geography matters; real music and soft matched sounds.
 Facts: lastword/helmsley/FACTS.md (sources listed in the story). Will text on screen is only wording quoted in the record.
@@ -117,7 +117,7 @@ intro = [
  B("But the dog was the small part. There were billions more.", ST(bg={"img": "helmsleybldg", "dark": .5}, props=[SO("cash", x=.5, y=.66, s=.75, at=.8, n=6)], tags=[BIG("$5–8 BILLION", 1.6, y=.18)])),
  B("And she had written down exactly where she wanted them to go.", T([P("1. the care of dogs", "2. medical care for poor people", "(the trust's first mission statement, 2003, summarised)", font="serif", title="MISSION STATEMENT", w=1150)])),
  B("Almost none of it went there.", ST(tags=[BIG("ALMOST NONE OF IT WENT THERE.", .2, y=.45)], push=.04)),
- B("This is The Last Word. We read real wills, line by line. Then we follow the money.", T([P(W_OPEN, head=True, w=1150, sign={"name": "Leona M. Helmsley", "date": "July 15, 2005", "at": 1.6})])),
+ B("This is Inheritology. We read real wills, line by line. Then we follow the money.", T([P(W_OPEN, head=True, w=1150, sign={"name": "Leona M. Helmsley", "date": "July 15, 2005", "at": 1.6})])),
  B("Tonight: Leona Helmsley. The Queen of Mean.", ST(bg={"img": "parklane", "dark": .55}, figs=[LEO(label="LEONA HELMSLEY")], tags=[BIG("THE QUEEN OF MEAN", 1.4, y=.17)])),
  B("And at the end, you decide who was right. Her, or the people who spent her money.", ST(bg={"img": "mausoleum", "dark": .5}, tags=[TAG("YOU DECIDE", 1.0, y=.2)], push=.08)),
  {"do": [{"logo": 1}], "pause": 3.0},
@@ -380,13 +380,13 @@ ch.append({"title": "The Last Word", "years": "", "mood": "grief", "beats": [
  B("And inside, there's a book. Where every year, two grandsons are meant to sign their names. To prove they came to see their father.", T([{"k": "book", "x": 1600, "y": 950, "w": 1900, "title": "VISITORS", "rows": ["  Visitor's name and date", "  Visitor's name and date"], "at": 2.4}], cam=[[1600, 950, 1.25], [1350, 820, 1.55]], focus=[1300, 800])),
  B("I'd like to know if they still do.", ST(bg={"img": "mausoleum", "dark": .65}, push=.04)),
  B("And I'd like to know what you think. Her trustees chose medical research over dogs. Were they right? Tell me in the comments.", ST(tags=[BIG("WERE THEY RIGHT?", .8, y=.42), TAG("TELL ME IN THE COMMENTS", 4.6, y=.6)], push=.04)),
- B("And tell me whose will we should read next. This has been The Last Word.", T([P(W_OPEN, head=True, w=1150, sign={"name": "Leona M. Helmsley", "date": "July 15, 2005", "at": .6})]), pause=1.6),
+ B("And tell me whose will we should read next. This has been Inheritology.", T([P(W_OPEN, head=True, w=1150, sign={"name": "Leona M. Helmsley", "date": "July 15, 2005", "at": .6})]), pause=1.6),
 ]})
 
 story = {k: OLD[k] for k in ('sources', 'tags', 'about', 'hook', 'keySources') if k in OLD}
 story.update({
  "id": "lw-helmsley", "brand": "lastword", "balls": {}, "narrator": "am_michael", "narratorRef": "tts/ref-eric.wav", "film": True, "era": "1994", "musicEra": "modern",
- "title": "She Left $12 Million to Her Dog. Then the Real Fight Began.",
+ "title": "Leona Helmsley Left $12 Million to Her Dog. Then the Real Fight Began.",
  "question": "Her trustees chose medical research over dogs. Did they keep faith with her, or betray her?",
  "talkNote": "Documents on screen are quoted from the record or labelled as summaries or illustrations; '[...]' marks omitted text.",
  "places": {}, "intro": {"mood": "uneasy", "beats": intro}, "chapters": ch,

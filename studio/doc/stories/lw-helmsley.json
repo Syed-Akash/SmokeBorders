@@ -34,7 +34,9 @@
   "disinherited grandchildren",
   "will contest",
   "true story",
-  "the last word"
+  "inheritology",
+  "inheritance stories",
+  "celebrity estate"
  ],
  "about": "We read the will of Leona Helmsley, the hotel queen of New York, line by line: the mausoleum to be acid washed once a year, the grandsons who must visit their father's grave and sign a register, the $12 million for her Maltese, Trouble, and the two grandchildren cut out 'for reasons which are known to them'. Then we follow the money: the threats against the dog, the 2008 settlement, the budget for a guard, the mission statement about dogs, the court ruling that gave the trustees 'sole discretion', and where billions of dollars actually went.",
  "hook": "In 2005 Leona Helmsley signed a will that left $12 million to her dog, Trouble, and nothing to two of her grandchildren. The dog got the headlines. The billions went somewhere else.",
@@ -50,7 +52,7 @@
  "film": true,
  "era": "1994",
  "musicEra": "modern",
- "title": "She Left $12 Million to Her Dog. Then the Real Fight Began.",
+ "title": "Leona Helmsley Left $12 Million to Her Dog. Then the Real Fight Began.",
  "question": "Her trustees chose medical research over dogs. Did they keep faith with her, or betray her?",
  "talkNote": "Documents on screen are quoted from the record or labelled as summaries or illustrations; '[...]' marks omitted text.",
  "places": {},
@@ -719,7 +721,7 @@
     }
    },
    {
-    "say": "This is The Last Word. We read real wills, line by line. Then we follow the money.",
+    "say": "This is Inheritology. We read real wills, line by line. Then we follow the money.",
     "scene": {
      "shot": "table",
      "bg": "walnut",
@@ -8975,7 +8977,7 @@
      }
     },
     {
-     "say": "And tell me whose will we should read next. This has been The Last Word.",
+     "say": "And tell me whose will we should read next. This has been Inheritology.",
      "scene": {
       "shot": "table",
       "bg": "walnut",
