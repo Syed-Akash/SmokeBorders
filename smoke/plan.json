@@ -40,9 +40,9 @@
      "videoId": "bH24079FO0A"
     }
    ],
-   "oldVideoId": "y2nbDhzbAN8",
+   "oldVideoId": "jXLJSyu6F1Y",
    "channel": "new",
-   "videoId": "jXLJSyu6F1Y"
+   "videoId": "s8FoqUIAzZU"
   },
   {
    "id": "sb-ww2-both-sides",
@@ -64,105 +64,140 @@
    "id": "sb-vice-city",
    "title": "How the Real Vice City Happened — Minute by Minute",
    "publish": "2026-11-24T16:00:00Z",
-   "status": "kit",
+   "status": "uploaded",
    "shorts": [
     {
-     "publish": "2026-11-25T16:00:00Z"
+     "publish": "2026-11-25T16:00:00Z",
+     "videoId": "ojlDD10K0iU",
+     "done": true
     },
     {
-     "publish": "2026-11-26T16:00:00Z"
+     "publish": "2026-11-26T16:00:00Z",
+     "videoId": "1720zQsoOeE",
+     "done": true
     }
    ],
-   "note": "Owner, 19 Nov 2026: GTA 6 release-day topic, ~25 min. Shorts are the stories sb-vice-city-short1/2 (Do you know). Rendered in-session."
+   "note": "Owner, 19 Nov 2026: GTA 6 release-day topic, ~25 min. Shorts are the stories sb-vice-city-short1/2 (Do you know). Rendered in-session.",
+   "videoId": "-enk_d_RQ9k",
+   "idNote": "IDs read from the public channel on 14 Dec 2026 (owner uploaded by hand); Short order by upload date."
   },
   {
    "id": "sb-rome-carthage",
    "title": "Rome vs Carthage: The ENTIRE War From Both Sides",
    "publish": "2026-11-27T16:00:00Z",
-   "status": "kit",
+   "status": "uploaded",
    "audience": "US UK EU",
    "shorts": [
     {
-     "publish": "2026-11-28T16:00:00Z"
+     "publish": "2026-11-28T16:00:00Z",
+     "videoId": "pawuvGhcKNA",
+     "done": true
     },
     {
-     "publish": "2026-11-29T16:00:00Z"
+     "publish": "2026-11-29T16:00:00Z",
+     "videoId": "gfkj4UYq7AU",
+     "done": true
     }
    ],
    "angle": "Hidden person: Hasdrubal the Boetharch's wife, who cursed him for surrendering and threw herself and her children into the burning temple (Appian, Punic Wars). Also: Hannibal's oath at 9 (Polybius). Expand to 30+ minutes before the render.",
    "oldVideoId": "dfkC_dDN5M8",
    "channel": "new",
-   "note": "Owner, 17 Nov 2026: the old channel is deleted; this film-style redo goes on the new channel as a regular episode."
+   "note": "Owner, 17 Nov 2026: the old channel is deleted; this film-style redo goes on the new channel as a regular episode.",
+   "videoId": "MVjUUjt6Oi4",
+   "idNote": "IDs read from the public channel on 14 Dec 2026 (owner uploaded by hand); Short order by upload date."
   },
   {
    "id": "sb-western-front",
    "title": "Your Life on Both Sides of the Western Front",
    "publish": "2026-11-30T16:00:00Z",
-   "status": "kit",
+   "status": "uploaded",
    "audience": "UK AU CA DE",
    "shorts": [
     {
-     "publish": "2026-12-01T16:00:00Z"
+     "publish": "2026-12-01T16:00:00Z",
+     "videoId": "tv0uziu1SMs",
+     "done": true
     },
     {
-     "publish": "2026-12-02T16:00:00Z"
+     "publish": "2026-12-02T16:00:00Z",
+     "videoId": "g7SLVvaXSmU",
+     "done": true
     }
    ],
    "angle": "Find one: a soldier or nurse on each side whose letters survive.",
-   "note": "25 Nov 2026: photos in (14, Commons), FILM CHECK passes (30.4 min, 301 shots, no repeats), storysheets checked; scripted, render started 25 Nov. Shorts are stories sb-western-front-short1/2. 24 Nov 2026: script and storyboard drafted (3,630 words, ~25 min, 150 beats, 26 exchanges; tools/storyboard/western_front.py builds it). Hidden person: Capt. Robert Miles (truce letter, killed 30 Dec 1914). Still to do: photos, the two 'Do you know' Shorts (Trebuchon's soup note; Franz Marc on the artists list), localizations, pacing + storysheet check, then set scripted."
+   "note": "25 Nov 2026: photos in (14, Commons), FILM CHECK passes (30.4 min, 301 shots, no repeats), storysheets checked; scripted, render started 25 Nov. Shorts are stories sb-western-front-short1/2. 24 Nov 2026: script and storyboard drafted (3,630 words, ~25 min, 150 beats, 26 exchanges; tools/storyboard/western_front.py builds it). Hidden person: Capt. Robert Miles (truce letter, killed 30 Dec 1914). Still to do: photos, the two 'Do you know' Shorts (Trebuchon's soup note; Franz Marc on the artists list), localizations, pacing + storysheet check, then set scripted.",
+   "videoId": "wVsP7rATKrc",
+   "idNote": "IDs read from the public channel on 14 Dec 2026 (owner uploaded by hand); Short order by upload date."
   },
   {
    "id": "sb-korea-38th",
    "title": "How Two Men and a Map Split Korea",
    "publish": "2026-12-03T16:00:00Z",
-   "status": "kit",
+   "status": "uploaded",
    "audience": "US CA AU",
    "shorts": [
     {
      "publish": "2026-12-04T16:00:00Z",
-     "story": "sb-korea-38th-short1"
+     "story": "sb-korea-38th-short1",
+     "videoId": "nOS06PjlOAU",
+     "done": true
     },
     {
      "publish": "2026-12-05T16:00:00Z",
-     "story": "sb-korea-38th-short2"
+     "story": "sb-korea-38th-short2",
+     "videoId": "g6nEa8DHhC4",
+     "done": true
     }
    ],
    "note": "Owner, 17 Nov 2026: the old channel is deleted; this film-style redo goes on the new channel as a regular episode. 26 Nov 2026: rendered (34.1 min, Turbo) with two \"Do you know\" Shorts (Bonesteel guards his own line; Japan and Russia's same parallel); kit sent for 3/4/5 Dec.",
    "angle": "Hidden people: Dean Rusk and Charles Bonesteel, two young officers who drew the line in about 30 minutes with a National Geographic map.",
    "oldVideoId": "bWtNC0Mk7hg",
-   "channel": "new"
+   "channel": "new",
+   "videoId": "I9rNPRQ_13U",
+   "idNote": "IDs read from the public channel on 14 Dec 2026 (owner uploaded by hand); Short order by upload date."
   },
   {
    "id": "sb-berlin-wall",
    "title": "The Wall That Opened by MISTAKE",
    "publish": "2026-12-06T16:00:00Z",
-   "status": "kit",
+   "status": "uploaded",
    "audience": "DE US UK",
    "shorts": [
     {
-     "publish": "2026-12-07T16:00:00Z"
+     "publish": "2026-12-07T16:00:00Z",
+     "videoId": "8nn7psNCkYM",
+     "done": true
     },
     {
-     "publish": "2026-12-08T16:00:00Z"
+     "publish": "2026-12-08T16:00:00Z",
+     "videoId": "-RQuM-fIOCQ",
+     "done": true
     }
    ],
-   "angle": "Hidden person: Günter Schabowski and the note he hadn't read; the border guard Harald Jäger who opened the gate."
+   "angle": "Hidden person: Günter Schabowski and the note he hadn't read; the border guard Harald Jäger who opened the gate.",
+   "videoId": "8tQdY6TPMSA",
+   "idNote": "IDs read from the public channel on 14 Dec 2026 (owner uploaded by hand); Short order by upload date."
   },
   {
    "id": "sb-cuban-missile",
    "title": "13 Days From the End of the World: The Cuban Missile Crisis From Both Sides",
    "publish": "2026-12-09T16:00:00Z",
-   "status": "kit",
+   "status": "uploaded",
    "audience": "US",
    "shorts": [
     {
-     "publish": "2026-12-10T16:00:00Z"
+     "publish": "2026-12-10T16:00:00Z",
+     "videoId": "C_z0Xf_2B64",
+     "done": true
     },
     {
-     "publish": "2026-12-11T16:00:00Z"
+     "publish": "2026-12-11T16:00:00Z",
+     "note": "ski-boots Short not on the channel yet (14 Dec)"
     }
    ],
-   "angle": "Hidden person: Vasili Arkhipov, the submarine officer who refused to launch."
+   "angle": "Hidden person: Vasili Arkhipov, the submarine officer who refused to launch.",
+   "videoId": "Q1wrWLHuKOs",
+   "idNote": "IDs read from the public channel on 14 Dec 2026 (owner uploaded by hand); Short order by upload date."
   },
   {
    "id": "sb-ferozepur",
