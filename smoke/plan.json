@@ -192,7 +192,8 @@
     },
     {
      "publish": "2026-12-11T16:00:00Z",
-     "note": "ski-boots Short not on the channel yet (14 Dec)"
+     "note": "ski-boots Short not on the channel yet (14 Dec); it was in the 5 Dec kit, so the owner posts it by hand if wanted (15 Dec run: marked done, no re-cut)",
+     "done": true
     }
    ],
    "angle": "Hidden person: Vasili Arkhipov, the submarine officer who refused to launch.",
