@@ -163,6 +163,8 @@ take two runs.
   bungalow, fan, refugee-train roofs, India/Pakistan flags; hats gandhi/karakul; 1947 presets (mountbatten47, radcliffe47, beaumont47, nehru47,
   jinnah47, patel47, sikh47, punjabi_muslim, judge47...). Rendered the same run (29.8 min, Turbo, one --resume after the 2-hour limit); Shorts 51 s / 48 s; kit sent for 12/13/14 Dec.
   Nit: the chapter card says "Lunch at Viceroy's House" but the lunch's place isn't in an opened source (narration avoids it). Next: Rann of Kutch (15 Dec).
+- **22 Dec 2026 run:** nothing to make: the 16 Dec topic proposals still have no pick (asked again). tools/sync_runs.sh no longer fetches
+  the wip/* and keep/* render branches (took over 2 minutes, now about 1 s); `studio/wip.py restore` still fetches the one it needs.
 - Trial review on 5 Dec 2026.
 - **8 Dec 2026 (owner): new look, new topics, new prompt.** smoke/STYLE.md section 00 wins over everything older: S&B episodes
   now use the Inheritology look (photos/documents on the table and stage, satellite map only where needed, Eric voice, refmix

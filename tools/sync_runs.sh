@@ -5,7 +5,8 @@
 # The GitHub workflow .github/workflows/runs.yml does the same on GitHub, so main also stays current.
 set -u
 cd "$(git rev-parse --show-toplevel)"
-git fetch -q origin '+refs/heads/*:refs/remotes/origin/*' 2>/dev/null || git fetch -q origin
+# Skip wip/* and keep/* (hundreds of MB of saved renders, never merged here; studio/wip.py restore fetches the one it needs).
+git fetch -q origin '+refs/heads/main:refs/remotes/origin/main' '+refs/heads/claude/*:refs/remotes/origin/claude/*' '+refs/heads/ccr-*:refs/remotes/origin/ccr-*' || echo 'FETCH FAILED: working from the existing checkout'
 git merge -q --no-edit origin/main 2>/dev/null || { git merge --abort 2>/dev/null; git merge -q --no-edit -X theirs origin/main; }
 # Only branches that moved in the last 36 hours: old branches can't be deleted (the git proxy refuses), and merging a stale one
 # with "theirs" rolled the plan back twice (12 and 13 Nov 2026: Rome showed as unpublished, uploads were forgotten).
