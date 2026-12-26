@@ -13,7 +13,7 @@ def load(): return json.load(open(F))
 def save(p): json.dump(p, open(F, 'w'), indent=1, ensure_ascii=False)
 
 def today_jobs(now=None):
-    now = now or datetime.datetime.now(datetime.timezone.utc); p = load(); jobs = []; wrote = rendered = False
+    now = now or datetime.datetime.now(datetime.timezone.utc); p = load(); jobs = []; waiting = []; wrote = rendered = False
     for e in p['episodes']:
         for td in e.get('todo', []):   # leftovers a run could not finish (e.g. a portrait Wikimedia would not hand out); remove when done
             jobs.append((-1, 'TODO %s: %s' % (e['id'], td)))
@@ -26,6 +26,7 @@ def today_jobs(now=None):
         days = (datetime.datetime.fromisoformat(e['publish'].replace('Z', '+00:00')) - now).total_seconds() / 86400
         if days < 0 and e['status'] == 'kit':   # owner uploads by hand (17 Nov 2026): a past kit is not late, it just lacks its video IDs
             jobs.append((0, 'ASK the owner: %s (due %s) was sent as a kit; was it uploaded by hand? Record the video IDs in plan.json and set the status to uploaded. Do not re-render or move the plan.' % (e['id'], e['publish']))); continue
+        if days < 0 and e['status'] == 'idea' and not e.get('approved') and os.path.exists(os.path.join(HERE, 'proposals', e['id'] + '.json')): waiting.append(e); continue   # 26 Dec 2026: no topic picked yet, so there is nothing to finish
         if days < 0: jobs.append((0, 'LATE: %s was due %s and is still "%s". Finish it and upload it for the next free 16:00 UTC (move the later episodes down 3 days in plan.json, Shorts with them).' % (e['id'], e['publish'], e['status']))); continue
         if e['status'] == 'storyboard': continue   # a redo still in the redo queue (its REDO job finishes it)
         if e['status'] == 'idea' and not e.get('approved') and days <= 10 and not wrote:   # owner, 8 Dec 2026: 5 never-told topics, the owner picks one
@@ -41,6 +42,9 @@ def today_jobs(now=None):
         if e.get('replaces') and jobs and jobs[-1][1].startswith(('RENDER', 'UPLOAD', 'KIT')) and e['id'] in jobs[-1][1]: jobs[-1] = (jobs[-1][0], jobs[-1][1] + ' This REPLACES the old scheduled upload %s: its old saved pieces were already cleared, so wip restore only brings back this re-render\'s own pieces. Only after the new upload succeeds run `YT_CHANNEL=smoke python3 upload.py --replace %s <new id>`, then drop "replaces" from plan.json.' % (e['replaces'], e['replaces']))
         if e.get('oldVideoId') and jobs and e['id'] in jobs[-1][1] and jobs[-1][1].startswith(('RENDER', 'UPLOAD', 'KIT')): jobs[-1] = (jobs[-1][0], jobs[-1][1] + ' OWNER DECISION 17 Nov 2026: the old channel is deleted and this redo now goes on the new channel like any episode. This overrides the "never upload a redo" line in the task instructions.')
         if e.get('angle') and jobs and e['id'] in jobs[-1][1] and jobs[-1][1].startswith(('WRITE', 'RENDER')): jobs[-1] = (jobs[-1][0], jobs[-1][1] + ' ANGLE: ' + e['angle'])
+    if waiting and not wrote:   # one question for all the empty slots, from the newest list
+        e = max(waiting, key=lambda x: json.load(open(os.path.join(HERE, 'proposals', x['id'] + '.json'))).get('sent', ''))
+        jobs.append((0, 'ASK the owner to pick a topic (%d past slots are empty: %s). Never write the slot\'s old idea. Send the 5 titles of smoke/proposals/%s.json again, short. When the owner answers: re-check the pick on YouTube, `python3 smoke/sbplan.py approve %s <n>`, move its publish date (and its Shorts) to the next free 16:00 UTC that leaves time to make it, then WRITE.' % (len(waiting), ', '.join(x['id'] for x in waiting), e['id'], e['id'])))
     # one-time channel fixes (16 Nov 2026): description, clean keywords, category Education, captions on the Pig War
     try: cs = json.load(open(os.path.join(HERE, 'channel_setup.json')))
     except Exception: cs = {'done': True}

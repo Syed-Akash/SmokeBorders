@@ -165,6 +165,8 @@ take two runs.
   Nit: the chapter card says "Lunch at Viceroy's House" but the lunch's place isn't in an opened source (narration avoids it). Next: Rann of Kutch (15 Dec).
 - **22 Dec 2026 run:** nothing to make: the 16 Dec topic proposals still have no pick (asked again). tools/sync_runs.sh no longer fetches
   the wip/* and keep/* render branches (took over 2 minutes, now about 1 s); `studio/wip.py restore` still fetches the one it needs.
+- **26 Dec 2026 run:** nothing to make: still no topic pick (asked again). sbplan.py no longer lists the empty unapproved slots as LATE
+  (it told runs to finish topics the owner never approved); it now gives one ASK line for all of them.
 - Trial review on 5 Dec 2026.
 - **8 Dec 2026 (owner): new look, new topics, new prompt.** smoke/STYLE.md section 00 wins over everything older: S&B episodes
   now use the Inheritology look (photos/documents on the table and stage, satellite map only where needed, Eric voice, refmix
