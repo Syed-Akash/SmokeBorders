@@ -204,14 +204,18 @@
    "id": "sb-ferozepur",
    "title": "Did Mountbatten Move the Border?",
    "publish": "2026-12-12T16:00:00Z",
-   "status": "kit",
+   "status": "uploaded",
    "audience": "South Asia + diaspora, US UK",
    "shorts": [
     {
-     "publish": "2026-12-13T16:00:00Z"
+     "publish": "2026-12-13T16:00:00Z",
+     "videoId": "i48egQ3WnlU",
+     "done": true
     },
     {
-     "publish": "2026-12-14T16:00:00Z"
+     "publish": "2026-12-14T16:00:00Z",
+     "videoId": "DhLrAVLhMqY",
+     "done": true
     }
    ],
    "angle": "August 1947, the Radcliffe line in Punjab: Ferozepur and Zira tehsils, first shown on Pakistan's side, end up in India. Hidden person: Christopher Beaumont, Radcliffe's private secretary, who later said the award was changed after a lunch with Mountbatten (his papers/statements reported in 1992). Mountbatten's side and the historians who doubt it, told fairly; Radcliffe burned his papers.",
@@ -221,7 +225,9 @@
     "The Secretary Who Saw the Map Change",
     "5 Weeks to Split Punjab"
    ],
-   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned."
+   "note": "Strategy reset (owner, 5 Dec 2026, STYLE.md 0): uncrowded two-sided topic, debate question pinned.",
+   "videoId": "i8LSrQr4NdI",
+   "idNote": "IDs read from the public channel on 28 Dec 2026 (owner uploaded by hand, episode shown as 22 Dec); Shorts matched by title."
   },
   {
    "id": "sb-rann-kutch",

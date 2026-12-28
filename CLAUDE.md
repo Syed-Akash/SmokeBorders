@@ -167,6 +167,8 @@ take two runs.
   the wip/* and keep/* render branches (took over 2 minutes, now about 1 s); `studio/wip.py restore` still fetches the one it needs.
 - **26 Dec 2026 run:** nothing to make: still no topic pick (asked again). sbplan.py no longer lists the empty unapproved slots as LATE
   (it told runs to finish topics the owner never approved); it now gives one ASK line for all of them.
+- **28 Dec 2026 run:** Monday review. Ferozepur is live (i8LSrQr4NdI, both Shorts too), recorded as uploaded. Re-check of the 16 Dec topics: Buraimi and
+  Laik Ali now fail the 5K rule, Farakka is weak, Suvadive and Sirima-Shastri remain; pick asked again. WW2 is still not on the channel.
 - Trial review on 5 Dec 2026.
 - **8 Dec 2026 (owner): new look, new topics, new prompt.** smoke/STYLE.md section 00 wins over everything older: S&B episodes
   now use the Inheritology look (photos/documents on the table and stage, satellite map only where needed, Eric voice, refmix

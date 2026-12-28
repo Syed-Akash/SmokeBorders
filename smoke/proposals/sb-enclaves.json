@@ -17,7 +17,12 @@
     "https://en.wikipedia.org/wiki/Buraimi_dispute",
     "https://en.wikipedia.org/wiki/Trucial_Oman_Scouts"
    ],
-   "youtube": "NexLev: 1 result at all (a border-crossing vlog, 17 views); nothing on the 1952 occupation, the bribes or the Geneva walk-out."
+   "youtube": "NexLev: 1 result at all (a border-crossing vlog, 17 views); nothing on the 1952 occupation, the bribes or the Geneva walk-out.",
+   "recheck": {
+    "date": "2026-12-28",
+    "verdict": "dropped",
+    "found": "one 12.2K video (Al Khaleej 24, 3 months old) on the same dispute, plus Atlas Signal (21 views, 4 days): over the 5K limit"
+   }
   },
   {
    "id": "sb-farakka",
@@ -34,7 +39,12 @@
     "https://en.wikipedia.org/wiki/Farakka_Barrage",
     "https://en.wikipedia.org/wiki/Association_for_Protection_of_Democratic_Rights"
    ],
-   "youtube": "NexLev: 1 video on Kapil Bhattacharya (Pine Wire, 1 view, uploaded 13 hours before the check: another small channel found the same angle, so it is clear today but may not stay clear)."
+   "youtube": "NexLev: 1 video on Kapil Bhattacharya (Pine Wire, 1 view, uploaded 13 hours before the check: another small channel found the same angle, so it is clear today but may not stay clear).",
+   "recheck": {
+    "date": "2026-12-28",
+    "verdict": "weak",
+    "found": "Pine Wire's 'He Warned India About Farakka. Was He Right?' (same angle and hook) now 1.2K in 12 days; a search result says the 30-year treaty has just expired, so the subject is in the news (not opened)"
+   }
   },
   {
    "id": "sb-laik-ali",
@@ -51,7 +61,12 @@
     "https://en.wikipedia.org/wiki/Mir_Laiq_Ali",
     "https://en.wikipedia.org/wiki/Annexation_of_Hyderabad"
    ],
-   "youtube": "NexLev: one dedicated video (Hyderabad Deccan Days, 239 views, 1 year); others are general Hyderabad videos (Citizens Archive oral history 62K, not about the escape)."
+   "youtube": "NexLev: one dedicated video (Hyderabad Deccan Days, 239 views, 1 year); others are general Hyderabad videos (Citizens Archive oral history 62K, not about the escape).",
+   "recheck": {
+    "date": "2026-12-28",
+    "verdict": "dropped",
+    "found": "Vigil News, the same escape story, 5.1K (1 year): just over the 5K limit"
+   }
   },
   {
    "id": "sb-suvadive",
@@ -68,7 +83,12 @@
     "https://en.wikipedia.org/wiki/United_Suvadive_Republic",
     "https://en.wikipedia.org/wiki/Abdullah_Afeef"
    ],
-   "youtube": "NexLev: 1 video at all (a general Maldives history part, 186 views); nothing dedicated to Afeef or the republic. Note: the Suvadive Wikipedia page carries a warning about machine-written text, so check facts against the Afeef page and other sources at WRITE."
+   "youtube": "NexLev: 1 video at all (a general Maldives history part, 186 views); nothing dedicated to Afeef or the republic. Note: the Suvadive Wikipedia page carries a warning about machine-written text, so check facts against the Afeef page and other sources at WRITE.",
+   "recheck": {
+    "date": "2026-12-28",
+    "verdict": "open",
+    "found": "2 small dedicated videos (Thaathu Podcasts 754, 1 year; YT Fazaaz on Thinadhoo 1962, 260, 2 months): at the limit of 2, none over 5K"
+   }
   },
   {
    "id": "sb-sirima-shastri",
@@ -85,7 +105,12 @@
     "https://en.wikipedia.org/wiki/Sirima%E2%80%93Shastri_Pact",
     "https://en.wikipedia.org/wiki/Indian_Tamils_of_Sri_Lanka"
    ],
-   "youtube": "NexLev: 2 videos (Indian Culinary Chronicles 491 views, 5 years; a Tamil 'tea history' video 403 views, 7 days); none in English on the pact itself."
+   "youtube": "NexLev: 2 videos (Indian Culinary Chronicles 491 views, 5 years; a Tamil 'tea history' video 403 views, 7 days); none in English on the pact itself.",
+   "recheck": {
+    "date": "2026-12-28",
+    "verdict": "clear",
+    "found": "nothing on the pact by name; only 2 general tea-worker videos (497 and 416 views)"
+   }
   }
  ],
  "reasked": [
@@ -95,6 +120,7 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-28"
  ]
 }
